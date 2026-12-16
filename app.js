@@ -159,7 +159,7 @@ function itemRow(i, opts = {}) {
   const meta = [
     c && !opts.hideCourse ? `<span class="chip" style="--c:${c.color}">${esc(c.code)}</span>` : '',
     `<span>${ic(i.type) || ''} ${TYPES[i.type]?.label || ''}</span>`,
-    i.weight ? `<span>${esc(i.weight)} %</span>` : '',
+    i.weight ? `<span class="wpct">${esc(i.weight)} %</span>` : i.courseId && i.type !== 'perso' ? '<span class="wpct none">? %</span>' : '',
     i.remind || (i.recur && i.recur !== 'none') ? `<span>${esc(persoLabel(i))}</span>` : '',
   ].join('');
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
@@ -705,7 +705,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '20';
+const APP_VERSION = '21';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois

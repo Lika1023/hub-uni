@@ -365,7 +365,7 @@ const passOf = (c) => (Number(c.pass) > 0 ? Number(c.pass) : 50);
 
 function courseGrades(cid) {
   const l = live().filter((i) => i.courseId === cid && i.type !== 'perso' && Number(i.weight) > 0).sort(byDue);
-  const base = l.reduce((a, i) => a + Number(i.weight), 0);
+  const sum = l.reduce((a, i) => a + Number(i.weight), 0), base = sum ? Math.max(sum, 100) : 0; // pondérations manquantes = reste à venir
   const g = l.filter((i) => i.grade !== undefined && i.grade !== null && i.grade !== '');
   const wDone = g.reduce((a, i) => a + Number(i.weight), 0);
   const pts = g.reduce((a, i) => a + (Number(i.grade) * Number(i.weight)) / 100, 0);
@@ -376,7 +376,7 @@ function courseGrades(cid) {
 // Note moyenne requise sur ce qui reste pour atteindre le seuil
 function passInfo(c, g) {
   const p = passOf(c), restW = Math.max(0, g.base - g.wDone);
-  if (!g.base) return { cls: '', txt: 'Ajoute la pondération des évaluations pour calculer.' };
+  if (!g.base) return { cls: '', txt: 'Entre la pondération (%) de chaque évaluation pour calculer ce qu’il te faut.' };
   const need = restW ? (((p * g.base) / 100 - g.pts) / restW) * 100 : null;
   if (restW === 0) return g.pts / g.base * 100 >= p ? { cls: 'ok', txt: `✓ Cours réussi (${(g.pts / g.base * 100).toFixed(1)} %)` } : { cls: 'bad', txt: `✗ Sous le seuil (${(g.pts / g.base * 100).toFixed(1)} %)` };
   if (need <= 0) return { cls: 'ok', need: 0, txt: `✓ Déjà assuré : tu passes même avec 0 sur le reste` };
@@ -393,13 +393,14 @@ function viewNotes() {
     <div class="kpi blue"><div class="kic">✏️</div><b>${rows.reduce((a, r) => a + r.g.l.filter((i) => i.grade !== undefined && i.grade !== '' && i.grade !== null).length, 0)}</b><small>Notes entrées</small><em>sur ${rows.reduce((a, r) => a + r.g.l.length, 0)} évaluations</em></div></div>`;
   h += '<div class="ngrid">';
   for (const { c, g, p } of rows) {
+    const all = live().filter((i) => i.courseId === c.id && i.type !== 'perso').sort(byDue);
     h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
       <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : Math.round(g.avg) + '%'}</span></div></header>
       <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `Moyenne actuelle <b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué`}</p>
       <div class="ntgt"><label>Seuil de passage du cours<input type="number" min="0" max="100" data-pass="${c.id}" value="${passOf(c)}"> %</label></div>
       <p class="nneed ${p.cls}">${esc(p.txt)}</p>
-      <div class="nlist">${g.l.length ? g.l.map((i) => `<div class="nrow"><span class="nt" data-edit="${i.id}">${ic(i.type)} ${esc(i.title)}</span><span class="nw">${esc(i.weight)} %</span>
-        <input type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="note" data-grade="${i.id}" value="${esc(i.grade ?? '')}"></div>`).join('') : '<div class="empty">Aucune évaluation pondérée. Ajoute la pondération dans les livrables.</div>'}</div></section>`;
+      <div class="nlist">${all.length ? all.map((i) => `<div class="nrow"><span class="nt" data-edit="${i.id}">${ic(i.type)} ${esc(i.title)}</span><span class="nw"><input class="wt" type="number" min="0" max="100" step="0.5" inputmode="decimal" placeholder="?" data-weight="${i.id}" value="${esc(i.weight ?? '')}"> %</span>
+        <input type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="note" data-grade="${i.id}" value="${esc(i.grade ?? '')}"></div>`).join('') : '<div class="empty">Aucune évaluation pour ce cours. Ajoute-les dans Évaluations ou avec le script Brio.</div>'}</div></section>`;
   }
   return h + '</div>';
 }
@@ -557,6 +558,10 @@ function extraChange(el) {
   if (d.grade) {
     const it = data.items.find((x) => x.id === d.grade); if (!it) return true;
     it.grade = el.value === '' ? '' : Math.max(0, Math.min(100, Number(el.value))); upsertItem(it); touch(); return true;
+  }
+  if (d.weight) {
+    const it = data.items.find((x) => x.id === d.weight); if (!it) return true;
+    it.weight = el.value === '' ? '' : Math.max(0, Math.min(100, Number(el.value))); upsertItem(it); touch(); return true;
   }
   if (d.pass) {
     const c = data.courses.find((x) => x.id === d.pass); if (!c) return true;

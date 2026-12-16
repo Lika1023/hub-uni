@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.4.0
+// @version      1.4.1
 // @description  Envoie les évaluations et les notes Brio vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -179,8 +179,10 @@
       // Une évaluation déjà passée arrive cochée (modifiable dans le hub)
       if (!ex) { data.items.push({ ...f, done: !!f.due && f.due < today, recur: 'none', updatedAt: now }); added++; continue; }
       const keys = ['title', 'due', 'time', 'weight', 'url', 'courseId'].concat(f.grade != null ? ['grade'] : []);
-      if (keys.some((k) => String(ex[k] ?? '') !== String(f[k] ?? ''))) {
-        keys.forEach((k) => (ex[k] = f[k]));
+      // Une valeur vide lue sur Brio n'efface jamais une valeur déjà connue
+      const ch = keys.filter((k) => String(f[k] ?? '') !== '' && String(ex[k] ?? '') !== String(f[k]));
+      if (ch.length) {
+        ch.forEach((k) => (ex[k] = f[k]));
         if (!ex.notes) ex.notes = f.notes;
         ex.updatedAt = now; updated++;
       }
