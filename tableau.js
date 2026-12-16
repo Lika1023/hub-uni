@@ -253,7 +253,7 @@ function logStudy(min) {
 function pomoLeft() { return pomo.running ? Math.max(0, Math.round((pomo.endAt - Date.now()) / 1000)) : pomo.left; }
 function pomoHtml() {
   const l = pomoLeft(), c = course(pomo.courseId), wk = studyWeek(pomo.courseId);
-  return `<div class="pomo ${pomo.mode}"><div class="ptom">${pomo.mode === 'focus' ? '🍅' : '☕'}</div>
+  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? '🍅' : '☕'}</div>
     <b class="ptime">${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}</b>
     <select data-pomocourse aria-label="Cours"><option value="">Tous les cours</option>${activeCourses().map((x) => `<option value="${x.id}" ${x.id === pomo.courseId ? 'selected' : ''}>${esc(x.code)}</option>`).join('')}</select>
     <small>${esc(c ? c.code : 'Total')} · ${hm(wk)} cette sem.</small>

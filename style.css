@@ -421,3 +421,16 @@ dialog h3{margin:0 0 6px;font-size:18px;font-weight:800}
   .calwrap .month .tag{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:11px;padding:3px 6px;cursor:pointer}
   .calwrap .weekgrid .day{min-height:340px}
 }
+
+/* Pomodoro aux couleurs du cours */
+.pomo{background:color-mix(in srgb,var(--c) 14%,#fff);border:1px solid color-mix(in srgb,var(--c) 25%,#fff)}
+.pomo.pause{background:color-mix(in srgb,var(--c) 7%,#fff)}
+.pomo .ptime{color:color-mix(in srgb,var(--c) 70%,#24304a)}
+.pomo select{background:#fff;color:color-mix(in srgb,var(--c) 70%,#24304a)}
+.pomo .btn:not(.ghost){background:var(--c);box-shadow:0 6px 14px color-mix(in srgb,var(--c) 35%,transparent)}
+.pomo .btn.ghost{background:#fff;color:var(--c)}
+/* Petit anneau de progression dans les cartes cours */
+.ring.sm{width:36px;height:36px}
+.ring.sm span{width:28px;height:28px;font-size:9px}
+.ccard .foot .ring.sm span{background:color-mix(in srgb,var(--c) 14%,#fff)}
+@media (min-width:900px){ .crside{padding-top:58px} }

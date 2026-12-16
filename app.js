@@ -285,19 +285,11 @@ function viewCours() {
     left += `<div class="ccard" style="--c:${c.color}" data-course="${c.id}">
       <div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${open.length}</div>
       <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
-      <div class="foot"><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><span class="go">voir →</span></div></div>`;
+      <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${live().filter((i) => i.courseId === c.id && i.done).length} sur ${live().filter((i) => i.courseId === c.id).length} terminés</span><span class="go">voir →</span></div></div>`;
   });
   left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
 
-  let right = '<div class="box"><h2 style="margin-top:0">Ma progression</h2>';
-  for (const c of activeCourses()) {
-    const p = progress(c.id);
-    const n = live().filter((i) => i.courseId === c.id);
-    right += `<div class="prog" style="--c:${c.color}" data-course="${c.id}"><div class="ic">${esc(c.code.split('-')[0])}</div>
-      <div class="tx"><b>${esc(c.code)}</b><small>${n.filter((i) => i.done).length} sur ${n.length} terminés</small></div>
-      <div class="ring" style="--p:${p};--c:${c.color}"><span>${p}%</span></div></div>`;
-  }
-  right += '</div>';
+  let right = '';
 
   const s = monday(t), counts = [];
   for (let k = 0; k < 7; k++) counts.push(onDay(ymd(addDays(s, k))).filter((i) => i.type !== 'perso'));
@@ -306,7 +298,7 @@ function viewCours() {
     <small>${done} terminé${done > 1 ? 's' : ''} sur ${total}. Continue comme ça.</small></div>
     <div class="bars">${counts.map((l, k) => `<div><i><b style="height:${(l.length / max) * 100}%"></b></i><span>${DOW[k][0]}</span></div>`).join('')}</div></div>`;
 
-  return `<div class="grid2"><div>${left}</div><div class="stack" style="padding-top:8px">${right}</div></div>`;
+  return `<div class="grid2"><div>${left}</div><div class="stack crside">${right}</div></div>`;
 }
 
 function viewCoursDetail(c) {
