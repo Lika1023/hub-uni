@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.3.3
-// @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
+// @version      1.4.0
+// @description  Envoie les évaluations et les notes Brio vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -16,7 +16,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.3.3';
+  const VERSION = '1.4.0';
   // ---------- Config ----------
   const CFG_KEY = 'hubuni.cfg';
   const cfg = () => Object.assign({ owner: 'Lika1023', repo: 'hub-uni-data', token: '' }, GM_getValue(CFG_KEY, {}));
@@ -103,6 +103,35 @@
     }).filter((i, k, arr) => i.title && arr.findIndex((x) => x.id === i.id) === k);
   }
 
+  // ---------- Page Résultats : notes obtenues + seuil de passage ----------
+  const RES_CARD = '.p-element-liste-resultat-evaluations-participant';
+  function extractGrades(doc = document) {
+    return [...doc.querySelectorAll(RES_CARD)].map((card) => {
+      const href = card.querySelector('a[href*="/evaluations/"]')?.getAttribute('href') || '';
+      const evalId = (href.match(/evaluations\/([^/]+)/) || [])[1];
+      const txt = [...card.querySelectorAll('[class*="__text"]')].map((e) => e.textContent.trim()).find((t) => /%/.test(t)) || '';
+      const g = parseFloat(txt.replace(',', '.'));
+      return evalId && !isNaN(g) ? { id: 'brio-' + evalId, grade: g } : null;
+    }).filter(Boolean);
+  }
+  // « La note de passage du cours est D. » + ligne « D / 53,99 - 50 » du barème : seuil = 50
+  function passMark(doc = document) {
+    const t = (doc.querySelector('main')?.innerText || '').replace(/\u00a0/g, ' ');
+    const L = (t.match(/note de passage du cours est\s+([A-E][+-]?)/i) || [])[1];
+    if (!L) return null;
+    const m = t.match(new RegExp('(?:^|\\n)\\s*' + L.replace('+', '\\+') + '\\s*\\n\\s*[\\d,.]+\\s*-\\s*([\\d,.]+)'));
+    const v = m ? parseFloat(m[1].replace(',', '.')) : NaN;
+    return isNaN(v) ? null : v;
+  }
+  async function waitResults() {
+    for (let i = 0; i < 60; i++) {
+      await sleep(250);
+      const n = document.querySelectorAll(RES_CARD).length;
+      if (n && /note de passage|Notes par/i.test(document.querySelector('main')?.innerText || '')) { await sleep(500); return true; }
+    }
+    return document.querySelectorAll(RES_CARD).length > 0;
+  }
+
   // ---------- GitHub (même fichier que l'app) ----------
   function gh(method, body) {
     const c = cfg();
@@ -136,16 +165,20 @@
         const used = data.courses.map((x) => x.color);
         const color = PALETTE.find((p) => !used.includes(p)) || PALETTE[data.courses.length % PALETTE.length];
         data.courses.push({ id: c.id, code: c.code, name: c.name, prof: '', color, session: c.session || '', updatedAt: now });
-      } else if (c.id && c.session) {
+      } else if (c.id) {
         const ex = data.courses.find((x) => x.id === c.id);
-        if (ex && !ex.session) { ex.session = c.session; ex.updatedAt = now; updated++; }
+        if (ex && c.session && !ex.session) { ex.session = c.session; ex.updatedAt = now; updated++; }
+        if (ex && c.pass != null && ex.pass == null) { ex.pass = c.pass; ex.updatedAt = now; updated++; }
       }
+      if (c.pass != null) { const n = data.courses.find((x) => x.id === c.id); if (n && n.pass == null) n.pass = c.pass; }
     }
     for (const f of found) {
       const ex = data.items.find((x) => x.id === f.id);
+      // Note seule (page Résultats) : on ne touche qu'à la note
+      if (f.gradeOnly) { if (ex && ex.grade !== f.grade) { ex.grade = f.grade; ex.updatedAt = now; updated++; } continue; }
       // Une évaluation déjà passée arrive cochée (modifiable dans le hub)
       if (!ex) { data.items.push({ ...f, done: !!f.due && f.due < today, recur: 'none', updatedAt: now }); added++; continue; }
-      const keys = ['title', 'due', 'time', 'weight', 'url', 'courseId'];
+      const keys = ['title', 'due', 'time', 'weight', 'url', 'courseId'].concat(f.grade != null ? ['grade'] : []);
       if (keys.some((k) => String(ex[k] ?? '') !== String(f[k] ?? ''))) {
         keys.forEach((k) => (ex[k] = f[k]));
         if (!ex.notes) ex.notes = f.notes;
@@ -205,7 +238,7 @@
   function nextStep() {
     const j = getJob();
     if (!j) return;
-    if (j.queue.length) location.assign(`${location.origin}${j.queue[0][0]}evaluations/`);
+    if (j.queue.length) location.assign(`${location.origin}${j.queue[0][0]}${j.stage === 'res' ? 'resultats/' : 'evaluations/'}`);
     else location.assign(j.back);
   }
 
@@ -223,10 +256,24 @@
     if (j.queue.length) {
       const [base, code] = j.queue[0];
       const site = siteOf(base);
-      if (siteOf(location.pathname) !== site || !/\/evaluations\/?$/.test(location.pathname)) {
+      const page = j.stage === 'res' ? /\/resultats\/?$/ : /\/evaluations\/?$/;
+      if (siteOf(location.pathname) !== site || !page.test(location.pathname)) {
+        if (j.stage === 'res') { j.stage = ''; j.queue.shift(); j.redirected = 0; setJob(j); nextStep(); return true; }
         // Brio a redirigé ailleurs (connexion) : on retourne à la bonne page
         if (!j.redirected) { j.redirected = 1; setJob(j); nextStep(); }
         else { j.errs.push(code); j.queue.shift(); j.redirected = 0; setJob(j); nextStep(); }
+        return true;
+      }
+      if (j.stage === 'res') {
+        banner(`Hub Uni : notes ${j.total - j.queue.length + 1}/${j.total} ${code}…`);
+        if (await waitResults()) {
+          const grades = new Map(extractGrades().map((g) => [g.id, g.grade]));
+          j.all.forEach((i) => { if (grades.has(i.id)) i.grade = grades.get(i.id); });
+          j.nGrades = (j.nGrades || 0) + grades.size;
+          const p = passMark(), cid = j.courses.length && j.courses[j.courses.length - 1];
+          if (p != null && cid) cid.pass = p;
+        }
+        j.stage = ''; j.queue.shift(); j.redirected = 0; setJob(j); nextStep();
         return true;
       }
       banner(`Hub Uni : lecture ${j.total - j.queue.length + 1}/${j.total} ${code}…`);
@@ -238,7 +285,7 @@
       if (!ok) j.errs.push(code);
       j.all.push(...items); if (course.id) j.courses.push(course);
       (j.counts = j.counts || []).push(`${code || course.code}:${items.length}`);
-      j.queue.shift(); j.redirected = 0; setJob(j);
+      j.stage = 'res'; j.redirected = 0; setJob(j);
       nextStep();
       return true;
     }
@@ -248,7 +295,7 @@
     let msg;
     try {
       if (!j.all.length) msg = `0 évaluation trouvée dans ${j.session || 'cette session'} (${j.total} cours).`;
-      else { const r = await push(j.all, j.courses); msg = `✓ ${j.total} cours · ${j.all.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`; }
+      else { const r = await push(j.all, j.courses); msg = `✓ ${j.total} cours · ${j.all.length} évaluations · ${j.nGrades || 0} notes · ${r.added} ajout(s), ${r.updated} maj`; }
     } catch (e) { msg = '⚠️ ' + e.message; }
     if (j.errs.length) msg += ` · non lus : ${j.errs.join(', ')}`;
     if (!j.all.length && j.counts) msg += ` [${j.counts.join(' ')}]`;
@@ -324,6 +371,15 @@
         const items = extract();
         const r = await push(items, [courseInfo()]);
         return `✓ ${items.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`;
+      });
+    } else if (/^\/sites\/[^/]+\/resultats\/?$/.test(p)) {
+      button('📤 Envoyer mes notes au Hub', async (say) => {
+        say('Lecture…');
+        await waitResults();
+        const g = extractGrades().map((x) => ({ ...x, gradeOnly: true }));
+        const c = courseInfo(); const pm = passMark(); if (pm != null) c.pass = pm;
+        const r = await push(g, c.id ? [c] : []);
+        return `✓ ${g.length} notes · ${r.updated} maj`;
       });
     } else if (/^\/mon-espace\//.test(p)) {
       button(`🔄 Synchroniser ${currentSession() || 'tous les cours'} · v${VERSION}`, async () => { startJob(); return 'Lecture des cours…'; });
