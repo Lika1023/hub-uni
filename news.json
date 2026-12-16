@@ -2,9 +2,177 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Le projet de loi C-39 est officiellement adopté au Sénat",
+   "link": "https://ici.radio-canada.ca/article/info/2307800/projet-loi-c-39-adopte-senat-grand-projet-interet-national",
+   "desc": "Il ne reste que l&#x27;étape de la sanction royale pour que la loi omnibus soit effective.",
+   "ts": 1797445463000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carney-anase-manille.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Braquages de domicile : Doug Ford presse Mark Carney de protéger la légitime défense",
+   "link": "https://ici.radio-canada.ca/article/info/2307736/ontario-vol-domicile-doug-ford-ottawa",
+   "desc": "Sanctions plus fortes et légitime défense&nbsp;: Ottawa devrait modifier le Code criminel, affirme Doug Ford.",
+   "ts": 1797443787000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doug-ford-mark-carney-ottawa.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le Royaume-Uni prévoit faire payer chaque foyer pour financer la BBC",
+   "link": "https://ici.radio-canada.ca/article/info/2307805/royaume-uni-redevance-financement-bbc",
+   "desc": "Le modèle actuel est fondé sur une redevance versée seulement par les foyers équipés d’un téléviseur.",
+   "ts": 1797442943000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bbc-londres.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le tueur de la mosquée de Québec verra sa cote de sécurité révisée",
+   "link": "https://ici.radio-canada.ca/en-bref/90-18241/tuerie-grande-mosquee-quebec-bissonnette-code-securite",
+   "desc": "La Cour supérieure demande aux autorités carcérales de recommencer le processus de révision de la cote de sécurité carcérale d’Alexandre Bissonnette.",
+   "ts": 1797441140000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-2.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Frappe israélienne en Syrie : deux Casques bleus tués « par erreur »",
+   "link": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
+   "desc": "L&#x27;armée israélienne affirme que les circonstances de l&#x27;incident feront l&#x27;objet d&#x27;une enquête approfondie.",
+   "ts": 1797439367000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-onu-casque-bleus-golan-syrie-israel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Kiev et Moscou procèdent à la deuxième phase d’un important échange de prisonniers",
+   "link": "https://ici.radio-canada.ca/article/info/2307745/ukraine-russie-echange-prisonniers-phase-deux",
+   "desc": "Steve Witkoff et Jared Kushner ont tenu des réunions à huis clos avec des délégations des deux camps.",
+   "ts": 1797434408000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prisonnier-guerre-ukrainien-soldat-liberation.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Pierre Lapointe à Québec : de l’intime au grand orchestre",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557322/foret-coeurs-abimes-pierre-lapointe-symphonique",
+   "desc": "Pierre Lapointe sera de passage au Grand Théâtre de Québec cette semaine avec son spectacle Chansons démodées pour ceux qui ont le cœur abîmé et reviendra en février avec le concert symphonique La forêt des cœurs abîmés ",
+   "ts": 1797430099000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/pierre-lapointe-ph-premiere-heure.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Ski de fond : « Au final, c’est l’athlète qui va payer »",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557563/centres-nationaux-ski-fond-a-risque-fermer",
+   "desc": "Le Centre national d’entraînement Pierre-Harvey, à Saint-Ferréol-les-Neiges, ne pourra plus bénéficier du soutien financier de Nordiq Canada en raison d’une réorientation stratégique de l’organisme. Ce changement pourrai",
+   "ts": 1797426786000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bouchard-entraineur-ski-fond-alex-harvey.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Nvidia : Jensen Huang reconnaît d’autres liaisons, selon le New York Times",
+   "link": "https://ici.radio-canada.ca/article/info/2307732/nvidia-huang-femmes-etrangeres-liaisons-new-york-times",
+   "desc": "Il aurait reconnu les faits lors d&#x27;une audition classifiée. On ignore quand ces relations auraient eu lieu.",
+   "ts": 1797425010000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-nvidia.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Prisonniers ukrainiens : « Leur état est effroyable »",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557301/russie-annonce-avoir-echange-500-prisonniers-guerre-chaque-camp",
+   "desc": "Une opération d’échange de prisonniers entre la Russie et l’Ukraine a débuté mardi et se poursuivra dans les prochains jours, avec comme objectif que&nbsp; 3 400 soldats puissent rentrer à la maison. Mercredi matin, 500 ",
+   "ts": 1797422847000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/echange-prisonnier-guerre-ukraine-russie.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Séquestrés, agressés, drogués : des jeunes vulnérables victimes d’incidents alarmants au N.-B.",
+   "link": "https://ici.radio-canada.ca/article/info/2307551/moncton-youth-impact-jeunesse-drogue-violence",
+   "desc": "Des jeunes qui habitaient dans un établissement sécurisé ont été mis en danger lors de fugues.",
+   "ts": 1797417659000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeune-itinerance-rue-dpj.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Itinérance : des refuges aux airs de mini-hôpitaux",
+   "link": "https://ici.radio-canada.ca/article/info/2307637/itinerance-refuges-mini-hopitaux",
+   "desc": "Face à la crise humanitaire causée par l’itinérance, des organismes font plus de prise en charge médicale.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/soins-personnes-itinerantes.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Comment préserver le patrimoine bâti?",
+   "link": "https://ici.radio-canada.ca/article/info/2304180/citation-patrimoine-municipalite-bati-demolition",
+   "desc": "Voici un survol des outils existants pour éviter que des bâtiments qui témoignent du passé disparaissent.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/patrimoine-bati-rimouski-automne-immeubles-patrimoinerimouski45.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Déjà de l’IA dans plus de la moitié des thèses de doctorat au Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
+   "desc": "La part de thèses et de mémoires rédigés ou retouchés par l’IA est passée de 24&nbsp;% à 68&nbsp;% de 2024 à 2026.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/detresse-psychologique-sante-mentale-etudiants.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L'auteur de l'attentat à la mosquée de Québec obtient la révision de sa cote de sécurité",
+   "link": "https://ici.radio-canada.ca/article/info/2307709/alexandre-bissonnette-cote-securite-mosquee-quebec",
+   "desc": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote d&#x27;Alexandre Bissonnette.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Primes en région : grogne parmi les médecins spécialistes au Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique",
+   "desc": "Des médecins déplorent une iniquité entre les spécialités dans la répartition par la FMSQ.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/medical-chirurgie-instrument-medecine-sante-quebec.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Douglas Clark et les seigneurs de l’Arctique : 30 ans à étudier les ours polaires de Wapusk",
+   "link": "https://ici.radio-canada.ca/article/info/recit/17480/ours-polaires-empreintes-churchill-manitoba",
+   "desc": "En trois décennies de recherches, Douglas Clark a vu le monde des ours polaires se transformer.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/empreintes-ours-polaire-churchill-conducteur.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un gars, une fille : toujours sans filtre 30 ans plus tard",
+   "link": "https://ici.radio-canada.ca/article/info/2307706/un-gars-une-fille-30-ans-12e-saison-guy-sylvie",
+   "desc": "Près de 30&nbsp;ans après ses débuts, la série revient le 7&nbsp;janvier pour une 12e&nbsp;saison.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/un-gars-une-fille-saison-12-sylvie-leonard-guy-a-lepage.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Bien manger en 2027 malgré la hausse des prix : les stratégies d’experts à l’épicerie",
+   "link": "https://ici.radio-canada.ca/article/info/2307690/astuces-epicerie-abordable-hausse-prix",
+   "desc": "Ajuster ses habitudes d&#x27;achat permetterait de bien manger sans alourdir son budget.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epicerie-caisse-ontario-client-caissiere.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Chaudière-Appalaches veut élargir son territoire protégé",
+   "link": "https://ici.radio-canada.ca/article/info/2306719/lotbiniere-islet-aires-protegees-conservation",
+   "desc": "Seuls 2&nbsp;% du territoire de Chaudière-Appalaches contribuent à la cible d’aires protégées du Québec.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/foret-seigneurie-lotbiniere-aire-protegee.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 13 G$ d’investissements pour la région de Québec, rappelle Lightbound",
+   "link": "https://ici.radio-canada.ca/article/info/2307687/bilan-joel-lightbound-lieutenant-carney-quebec",
+   "desc": "Joël Lightbound estime «&nbsp;avoir coché beaucoup de cases&nbsp;» en&nbsp;2026.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joel-lightbound-31191.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Xi et Trump conviennent de coopérer dans les puces électroniques, selon Pékin",
    "link": "https://ici.radio-canada.ca/article/info/2307723/xi-trump-cooperation-puces-electroniques",
-   "desc": "Washington multiplie depuis&nbsp;2022 les restrictions l&#x27;exportation de puces de pointe vers la Chine.",
+   "desc": "Washington multiplie depuis 2022 les restrictions sur l&#x27;exportation de puces de pointe vers la Chine.",
    "ts": 1797398677000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg"
   },
@@ -31,14 +199,6 @@
    "desc": "Dune &nbsp; 3 et Avengers &nbsp; : Docteur Doom devraient rapporter environ 500&nbsp;M$&nbsp;US en fin de semaine.",
    "ts": 1797384662000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doomsday-marvel-avengers-movie-trailer.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’action Nvidia perd 50 % de sa valeur depuis son record, Trump défend son soutien à Huang",
-   "link": "https://ici.radio-canada.ca/article/info/2307683/nvidia-bourse-action-chute-jensen-huang",
-   "desc": "La chute est attribuée à la méfiance envers les valeurs de l&#x27;IA et le scandale qui a éclaboussé l&#x27;entreprise.",
-   "ts": 1797383381000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-14561.jpg"
   },
   {
    "cat": "Québec",
@@ -97,22 +257,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parlement-canada-colline-parlementaire-ottawa-rentree-drapeau-edifice-centre-grues-travaux-84407.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Mark Carney vante la diversification des échanges commerciaux lors du G20",
-   "link": "https://ici.radio-canada.ca/article/info/2307499/bresil-canada-mexique-entente-cooperation-strategique",
-   "desc": "Un partenariat Canada-Mexique-Brésil couvrira notamment l&#x27;accès aux minéraux critiques.",
-   "ts": 1797377418000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-g20-sommet-miami-floride.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Ottawa n’a pas effectué 9 G$ de ses dépenses prévues en 2025-2026, selon la DPB",
-   "link": "https://ici.radio-canada.ca/article/info/2307675/ottawa-budget-non-utilise-directrice-parlementaire",
-   "desc": "La directrice parlementaire du budget a voulu comprendre les raisons de cette baisse des dépenses.",
-   "ts": 1797376488000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annette-ryan-directrice-parlementaire-budget-gouvernement-canada.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "122,7 M$ de la famille Weston pour le sport canadien",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2556609/don-1227-millions-dollars-pour-sport-canadien-reaction-dominick-ga",
@@ -127,14 +271,6 @@
    "desc": "Dans un texte de La Presse , on apprenait que plusieurs institutions scolaires montréalaises avaient banni l’argile dans les classes d’arts plastiques depuis le mois de septembre en raison d’une plainte et d’une recomman",
    "ts": 1797373507000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/argile-sauvage-hoya-poterie.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Un agent fédéral américain accusé du meurtre au 2e degré d’Alex Pretti",
-   "link": "https://ici.radio-canada.ca/article/info/2307612/alex-pretti-agent",
-   "desc": "Cet Américain manifestait contre les vastes opérations antimigrants menées à Minneapolis.",
-   "ts": 1797372219000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/minneapolis-alex-pretti.jpg"
   },
   {
    "cat": "Québec",
@@ -153,14 +289,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-marchand-28190.png"
   },
   {
-   "cat": "Grands titres",
-   "title": "Double meurtre : Gavin Chisholm déclaré non criminellement responsable",
-   "link": "https://ici.radio-canada.ca/article/info/2307477/gavin-chisholm-non-criminellement-responsable-meurtres",
-   "desc": "Gavin Chisholm est déclaré non criminellement responsable des meurtres de sa mère et de son frère.",
-   "ts": 1797366432000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gavin-chisholm-verdict-non-criminellement-responsable.jpeg"
-  },
-  {
    "cat": "Québec",
    "title": "Amende de 59 $ au chauffeur qui a écrasé une voiture dans Limoilou",
    "link": "https://ici.radio-canada.ca/article/info/2289154/amende-chauffeur-camion-accident-limoilou",
@@ -169,36 +297,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/camion-limoilou-ecrase-voiture-safex.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
-   "link": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda",
-   "desc": "La société d&#x27;État a enfreint les règles d&#x27;attribution d&#x27;un appel d&#x27;offres, conclut l&#x27;AMP.",
-   "ts": 1797365962000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/technologies-de-linformation.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "En difficultés financières, OÏKOS Construction blâme le moratoire à Lévis",
    "link": "https://ici.radio-canada.ca/article/info/2307520/promoteur-oikos-construction-difficultes-financieres",
    "desc": "Pierre-Yves Charest pointe le moratoire sur la construction à Lévis, qui a plombé les liquidités du groupe.",
    "ts": 1797365625000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/emergence-oikos.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Peu de consensus sur la manière d’abolir la Loi sur les Indiens",
-   "link": "https://ici.radio-canada.ca/article/autochtones/2307587/loi-indiens-abolition-autochtone-apn",
-   "desc": "Réunis à l&#x27;APN, les chefs ne se sont pas entendus sur la suite concernant la Loi sur les Indiens.",
-   "ts": 1797364561000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mandy-gull-masty-apn.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’Ukraine et la Russie effectuent leur plus important échange de prisonniers",
-   "link": "https://ici.radio-canada.ca/article/info/2307575/ukraine-russie-echange-prisonnier",
-   "desc": "Au moins 500&nbsp;prisonniers de guerre de chaque camp, des militaires, ont été échangés.",
-   "ts": 1797364054000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/conflict-war-horizontal-68662.jpg"
   },
   {
    "cat": "Québec",
@@ -215,110 +319,6 @@
    "desc": "La police a des raisons de croire qu&#x27;Alek Gagnon aurait pu faire d&#x27;autres victimes.",
    "ts": 1797358258000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alek-gagnon-suspect-agression.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Des logements subventionnés loin d’être abordables",
-   "link": "https://ici.radio-canada.ca/en-bref/90-18226/habitations-abordables-intermediaires-subventionne-quebec",
-   "desc": "Les habitations «&nbsp;abordables intermédiaires&nbsp;» représentent plus du tiers des logements subventionnés mis en chantier à Québec en&nbsp;2026.",
-   "ts": 1797358123000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-catherine-longpre-33552.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le Port de Québec obtient 300 millions $ d’Ottawa pour la réfection de ses quais",
-   "link": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais",
-   "desc": "Le ministre des Transports du Canada, Steven MacKinnon, en a fait l&#x27;annonce mardi matin.",
-   "ts": 1797348332000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photos-port-quebec-quais-2025-dsc00750.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Immigration : un avocat met en demeure la ministre Gentilcore",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2556500/plan-immigration-reporte-un-avocat-met-en-demeure-mistre-gentilcore",
-   "desc": "L’avocat en droit de l’immigration, Me Maxime Lapointe, a mis en demeure la ministre Catherine Gentilcore en dénonçant notamment la décision du Parti québécois de retarder le dépôt de son plan annuel d’immigration au ret",
-   "ts": 1797340838000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/maxime-lapointe-avocat-ph.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Logements subventionnés à 1700 $ : le FRAPRU s’indigne",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2556209/logement-social-unites-abordables-intermediaires-explosent-a-quebec",
-   "desc": "Les habitations abordables intermédiaires représentent plus du tiers des logements subventionnés mis en chantier à Québec en 2026, selon un texte du journaliste aux affaires municipales Olivier Lemieux. Le loyer d’un 4 ½",
-   "ts": 1797340233000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/veronique-laflamme-frapru-logement-social-amos.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Lévis veut assouplir son moratoire pour accommoder un promoteur",
-   "link": "https://ici.radio-canada.ca/article/info/2307423/moratoire-assouplissement-levis-promoteur-construction",
-   "desc": "La Ville compte autoriser la reconduction d&#x27;un permis de construction arrivé à échéance.",
-   "ts": 1797325200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/centre-des-congres-levis-3758.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les logements « abordables intermédiaires » explosent à Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2307376/logement-social-abordable-intermediaire-quebec",
-   "desc": "«&nbsp;On est en train de travestir complètement la mission du logement social&nbsp;», s’alarme le FRAPRU.",
-   "ts": 1797325200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/chantier-2600-boulevard-morency-1075-chemin-sainte-foy-img2388.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le compte de taxes grimpe de 3,34 % à La Malbaie",
-   "link": "https://ici.radio-canada.ca/article/info/2307360/hausse-taxes-municipales-malbaie-eau",
-   "desc": "L’augmentation des taxes résidentielle équivaut à 107&nbsp;$ pour une maison type évaluée à 270&nbsp;000&nbsp;$.",
-   "ts": 1797298278000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/michel-couturier-maire-malbaie-13033.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La réaction d'Alex Harvey à la victoire d'Antoine Cyr",
-   "link": "https://ici.radio-canada.ca/videos/1-10835587/reaction-alex-harvey-a-victoire-antoine-cyr",
-   "desc": "Le Québécois Antoine Cyr a vécu le plus grand moment de sa carrière sportive dimanche en remportant l’épreuve du 5 km en style libre avec départ groupé par vagues de la Coupe du monde de ski de fond à Davos, en Suisse.",
-   "ts": 1797294656000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/antoine-cyr-ski-de-fond-davos.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Des idées de livres à mettre sous le sapin de Noël",
-   "link": "https://ici.radio-canada.ca/videos/1-10835590/idees-livres-a-mettre-sous-sapin-noel",
-   "desc": "Romans, livres pour enfants, bandes dessinées, les choix ne manquent pas.",
-   "ts": 1797294567000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/librairie-livres-temps-des-fetes.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un autre gel des taxes résidentielles à Saint-Augustin-de-Desmaures",
-   "link": "https://ici.radio-canada.ca/videos/1-10835589/un-autre-gel-taxes-residentielles-a-saint-augustin-desmaures",
-   "desc": "Le maire de Saint-Augustin-de-Desmaures, Sylvain Juneau, confirme que le budget qui sera déposé mardi contiendra un nouveau gel des taxes résidentielles en 2027.",
-   "ts": 1797294486000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sylvain-juneau-maire-saint-augustin-desmaures.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un centre d’innovation de 31 M$ en Beauce",
-   "link": "https://ici.radio-canada.ca/videos/1-10835584/un-centre-innovation-31-m$-en-beauce",
-   "desc": "Un centre d’innovation évalué à 30,8 millions de dollars pour le domaine de la construction verra le jour à Sainte-Marie, en Beauce. Il permettra aux entreprise de faire des tests à grande échelle sur des produits dans l",
-   "ts": 1797294240000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/conference-presse-developpement-economique-nouvelle-beauce.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Explosion du prix des billets d’avion en un an",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2555743/prix-billets-avion-augmente",
-   "desc": "Bien que l&#x27;inflation ait reculé de 3,1&nbsp;% à 2,4&nbsp;% en novembre au Canada, le marché du transport aérien ne s&#x27;essouffle pas. En un an, le prix des billets d&#x27;avion a bondi de 26&nbsp;%, ce qui pourra",
-   "ts": 1797289794000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/american-airlines-boeing-737-max-vol-94596.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Finances et économie : les nouveautés à surveiller en 2027",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2555736/pierre-yves-mcsween-ralentissement-del-inflation",
-   "desc": "Au menu de sa dernière chronique de l&#x27;année, Pierre-Yves McSween explique que le retour de l&#x27;inflation dans la fourchette cible de 1&nbsp;% à 3&nbsp;% est étroitement lié à la baisse de 13,6&nbsp;% qu&#x27;a co",
-   "ts": 1797286382000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/tum-pierre-yves-mcsween-studio-1.jpg"
   }
  ]
 }
