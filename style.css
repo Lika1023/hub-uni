@@ -69,7 +69,7 @@ h2 small{font-weight:500;color:var(--mut);text-transform:none;letter-spacing:0;m
 .calnav button{width:22px;height:22px;border-radius:50%;border:0;background:var(--powder2);color:var(--navy);cursor:pointer;font-size:12px;line-height:1}
 .calnav a{font-weight:500;text-transform:none;color:var(--mut);font-size:12px;margin-left:auto}
 .month{border:1.5px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
-.month .dow,.month .wk{display:grid;grid-template-columns:repeat(7,1fr)}
+.month .dow,.month .wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .month .dow div{font-size:11px;text-transform:uppercase;color:var(--mut);text-align:center;padding:8px 0;border-bottom:1.5px solid var(--line)}
 .month .cell{min-height:64px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:5px;cursor:pointer;position:relative}
 .month .cell:nth-child(7n){border-right:0}
@@ -193,3 +193,10 @@ dialog form{padding:20px;overflow:auto;max-height:90vh}
 dialog h3{margin:0 0 6px;text-transform:uppercase;font-size:16px}
 .toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translateX(-50%);background:var(--navy);color:#fff;padding:8px 16px;border-radius:10px;opacity:0;transition:.25s;pointer-events:none;z-index:9;font-size:13.5px}
 .toast.show{opacity:1}
+
+/* Calendrier universitaire */
+.tag.cal{--c:#2e3a4f;background:#2e3a4f14;font-weight:600}
+.calline{font-size:11.5px;padding:5px 10px;background:#2e3a4f0d;border-bottom:1px solid var(--line);font-weight:600}
+.calrev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.calrev .on{width:18px;height:18px;margin-top:10px;flex:none}
+.calrev select{width:auto}

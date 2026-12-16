@@ -89,7 +89,10 @@ function sessionWeek(d) {
   const w = Math.floor(diffDays(monday(d), s) / 7) + 1;
   return w >= 1 && w <= data.settings.sessionWeeks ? w : null;
 }
-const isOff = (s) => (data.settings.offDays || []).includes(s);
+// Calendrier universitaire : { start, end, label, kind: 'conge' | 'date' }
+const calEntries = (s) => (data.settings.calendar || []).filter((e) => s >= e.start && s <= (e.end || e.start));
+const isOff = (s) => (data.settings.offDays || []).includes(s) || calEntries(s).some((e) => e.kind === 'conge');
+const calIcon = (e) => (e.kind === 'conge' ? '🌴' : '📌');
 
 // ---------- Accès données ----------
 const ic = (t) => (data.settings.icons || {})[t] || TYPES[t]?.icon || '•';
@@ -191,7 +194,7 @@ function viewCalendrier() {
   }
   const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
 
-  h += `<div class="grid2"><div>${seg}${nav}${body}</div><div class="stack">${eventsBox(d)}${todoBox()}</div></div>`;
+  h += `<div class="grid2"><div>${seg}${nav}${body}</div><div class="stack">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
 
@@ -207,7 +210,8 @@ function monthGrid(d) {
       const s = ymd(cur), l = onDay(s);
       const cls = [cur.getMonth() !== d.getMonth() && 'out', s === tS && 'today', s === sS && 'sel', isOff(s) && 'off'].filter(Boolean).join(' ');
       h += `<div class="cell ${cls}" data-day="${s}"><span class="n">${cur.getDate()}</span>
-        <div class="dots">${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
+        <div class="dots">${calEntries(s).filter((e) => e.kind === 'date').map(() => '<i style="--c:#2e3a4f"></i>').join('')}${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
+        ${calEntries(s).map((e) => `<span class="tag cal" title="${esc(e.label)}">${calIcon(e)} ${esc(e.label)}</span>`).join('')}
         ${l.slice(0, 3).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}">${esc(i.title)}</span>`).join('')}
         ${l.length > 3 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 3}</span>` : ''}</div>`;
       cur = addDays(cur, 1);
@@ -222,6 +226,7 @@ function weekGrid(start) {
   for (let k = 0; k < 7; k++) {
     const d = addDays(start, k), s = ymd(d), l = onDay(s);
     h += `<div class="day ${s === ymd(today()) ? 'today' : ''}"><div class="dayh" data-day="${s}">${DOW[k]} <span>${fmt(d)}</span></div>
+      ${calEntries(s).map((e) => `<div class="calline">${calIcon(e)} ${esc(e.label)}</div>`).join('')}
       ${l.length ? l.map((i) => itemRow(i, { noDue: true })).join('') : `<div class="empty">${isOff(s) ? 'Congé 🌴' : '·'}</div>`}</div>`;
   }
   return h + '</div>';
@@ -230,6 +235,8 @@ function weekGrid(start) {
 function eventsBox(d) {
   const l = onDay(ymd(d)).filter((i) => i.type !== 'perso');
   let h = `<div class="box"><span class="pill">événements</span><div style="font-size:12px;color:var(--mut);margin:8px 0 4px">${esc(fmtLong(d))}</div>`;
+  for (const e of calEntries(ymd(d))) h += `<div class="ev" style="--c:#2e3a4f"><div class="ic">${calIcon(e)}</div><div><b>${esc(e.label)}</b><small>${e.kind === 'conge' ? 'Congé' : 'Date importante'}${e.end ? ` · jusqu'au ${esc(fmt(parse(e.end)))}` : ''}</small></div></div>`;
+  if (!l.length && calEntries(ymd(d)).length) return h + '</div>';
   if (!l.length) h += `<div class="empty" style="padding:6px 0">${isOff(ymd(d)) ? 'Congé 🌴' : 'Aucune remise ni examen.'}</div>`;
   for (const i of l) {
     const c = course(i.courseId);
@@ -239,6 +246,17 @@ function eventsBox(d) {
       <a href="#" class="more" data-edit="${i.id}">détails</a></div></div>`;
   }
   return h + '</div>';
+}
+
+function datesBox() {
+  const t = ymd(today());
+  const l = (data.settings.calendar || []).filter((e) => (e.end || e.start) >= t).slice(0, 5);
+  if (!l.length) return '';
+  return `<div class="box"><span class="pill">dates importantes</span>${l.map((e) => {
+    const n = diffDays(parse(e.start), today());
+    return `<div class="ev" style="--c:#2e3a4f;cursor:pointer" data-day="${e.start}"><div class="ic">${calIcon(e)}</div><div style="flex:1"><b>${esc(e.label)}</b>
+      <small>${esc(fmt(parse(e.start)))}${e.end ? ' au ' + esc(fmt(parse(e.end))) : ''}${n > 0 ? ` · dans ${n} j` : n === 0 ? " · aujourd'hui" : ' · en cours'}</small></div></div>`;
+  }).join('')}</div>`;
 }
 
 function todoBox() {
@@ -356,6 +374,13 @@ function viewReglages() {
     <div><label>Nb de semaines</label><input id="sWeeks" type="number" min="1" max="20" value="${esc(s.sessionWeeks)}"></div></div>
     <label>Congés (AAAA-MM-JJ, séparés par des virgules)</label><textarea id="sOff" rows="2">${esc((s.offDays || []).join(', '))}</textarea>
     <div class="btns"><button class="btn" data-act="saveSession">Enregistrer</button></div></div>
+
+    <div class="panel"><h3>🗓️ Calendrier universitaire</h3>
+    <p>Dépose le PDF du calendrier : l'app repère les congés (hachurés) et les dates importantes (📌). Tu vérifies la liste avant d'enregistrer.</p>
+    <div class="btns" style="justify-content:flex-start"><label class="btn" style="margin:0;text-transform:none;letter-spacing:0;font-size:15px;color:#fff">📄 Déposer le PDF<input id="calPdf" type="file" accept="application/pdf" hidden></label>
+    <button class="btn ghost" data-act="addCal">+ ajouter une date</button></div>
+    ${(s.calendar || []).length ? `<div class="list" style="margin-top:12px">${s.calendar.map((e, k) => `<div class="item" style="--c:${e.kind === 'conge' ? '#30a46c' : '#2e3a4f'};cursor:default"><div class="body"><div class="t">${calIcon(e)} ${esc(e.label)}</div><div class="meta">${esc(e.start)}${e.end ? ' au ' + esc(e.end) : ''}</div></div><button class="chk" data-act="delCal" data-k="${k}" aria-label="Supprimer" style="color:var(--bad);border-color:var(--line)">✕</button></div>`).join('')}</div>
+    <div class="btns"><button class="btn bad" data-act="clearCal">Tout effacer</button></div>` : ''}</div>
 
     <div class="panel"><h3>😀 Émojis par type</h3>
     <div class="row" style="flex-wrap:wrap">${Object.entries(TYPES).map(([k, v]) => `<div style="flex:0 0 calc(20% - 8px);min-width:80px"><label>${v.label}</label><input class="emo" data-type="${k}" value="${esc(ic(k))}" maxlength="8" style="text-align:center;font-size:20px"></div>`).join('')}</div>
@@ -520,13 +545,57 @@ function bindEvents() {
         data.settings = { ...data.settings, icons, updatedAt: now() };
         toast('Émojis enregistrés'); return touch();
       }
+      case 'addCal': return reviewCalendar([{ start: ymd(today()), end: '', label: '', kind: 'date' }], 'Ajouter une date');
+      case 'delCal': {
+        const cal = [...(data.settings.calendar || [])]; cal.splice(Number(d.k), 1);
+        data.settings = { ...data.settings, calendar: cal, updatedAt: now() }; return touch();
+      }
+      case 'clearCal':
+        if (!confirm('Effacer tout le calendrier universitaire ?')) return;
+        data.settings = { ...data.settings, calendar: [], updatedAt: now() }; return touch();
       case 'resetIcons': data.settings = { ...data.settings, icons: {}, updatedAt: now() }; toast('Émojis par défaut'); return touch();
     }
   });
-  document.addEventListener('change', (e) => { if (e.target.id === 'imp') importJson(e.target.files[0]); });
+  document.addEventListener('change', (e) => {
+    if (e.target.id === 'imp') importJson(e.target.files[0]);
+    if (e.target.id === 'calPdf' && e.target.files[0]) importCalendarPdf(e.target.files[0]);
+  });
   $('#fab').onclick = () => openItem();
   $('#syncBtn').onclick = () => sync(true);
   $('#sessSel').onchange = (e) => { ui.session = e.target.value; ui.courseId = null; render(); };
+}
+
+async function importCalendarPdf(file) {
+  toast('Lecture du PDF…');
+  try {
+    const found = parseCalendarLines(await readPdfLines(file));
+    if (!found.length) return toast('Aucune date trouvée dans ce PDF');
+    reviewCalendar(found, `${found.length} dates trouvées`);
+  } catch (err) { toast('PDF illisible : ' + err.message); }
+}
+
+// Fenêtre de vérification : cocher, corriger le libellé, le type et les dates
+function reviewCalendar(list, title) {
+  const dlg = $('#dlg'), form = $('#dlgForm');
+  form.innerHTML = `<h3>${esc(title)}</h3><p style="color:var(--mut);font-size:13px;margin:0 0 8px">Décoche ce qui ne t'intéresse pas, corrige au besoin.</p>
+    ${list.map((e, k) => `<div class="calrev" data-k="${k}">
+      <input type="checkbox" class="on" checked>
+      <div style="flex:1;min-width:0"><input class="lb" value="${esc(e.label)}" placeholder="Libellé" required>
+      <div class="row" style="margin-top:6px"><input class="st" type="date" value="${esc(e.start)}"><input class="en" type="date" value="${esc(e.end)}" title="Fin (facultatif)">
+      <select class="kd"><option value="date" ${e.kind === 'date' ? 'selected' : ''}>📌 Date</option><option value="conge" ${e.kind === 'conge' ? 'selected' : ''}>🌴 Congé</option></select></div></div></div>`).join('')}
+    <div class="btns"><span class="sp"></span><button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn">Enregistrer</button></div>`;
+  form.onsubmit = (ev) => {
+    ev.preventDefault();
+    const add = [...form.querySelectorAll('.calrev')].filter((r) => r.querySelector('.on').checked).map((r) => ({
+      start: r.querySelector('.st').value, end: r.querySelector('.en').value, label: r.querySelector('.lb').value.trim(), kind: r.querySelector('.kd').value,
+    })).filter((e) => e.start && e.label);
+    const map = new Map((data.settings.calendar || []).map((e) => [e.start + '|' + e.label, e]));
+    add.forEach((e) => map.set(e.start + '|' + e.label, e));
+    data.settings = { ...data.settings, calendar: [...map.values()].sort((a, b) => a.start.localeCompare(b.start)), updatedAt: now() };
+    dlg.close(); toast(`${add.length} date(s) enregistrée(s)`); touch();
+  };
+  form.onclick = (ev) => { if (ev.target.dataset.act === 'cancel') dlg.close(); };
+  dlg.showModal();
 }
 
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); }
