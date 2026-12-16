@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.1.0
+// @version      1.2.0
 // @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -56,7 +56,9 @@
     const h = (doc.querySelector('header')?.innerText || '').replace(/\s+/g, ' ');
     const code = (h.match(/\b([A-Z]{3}-\d{4})\b/) || [])[1] || '';
     const name = (doc.title.split(' - ')[1] || '').replace(/\s*\|\s*Brio\s*$/, '').trim();
-    return { code, name, id: code.toLowerCase().replace('-', '') };
+    const sm = h.match(/(Hiver|Été|Ete|Automne)\s+20(\d{2})/i);
+    const session = sm ? ({ h: 'H', é: 'E', e: 'E', a: 'A' }[sm[1][0].toLowerCase()]) + sm[2] : '';
+    return { code, name, session, id: code.toLowerCase().replace('-', '') };
   }
 
   // ---------- Extraction d'une page Évaluations ----------
@@ -122,7 +124,10 @@
       if (c.id && !data.courses.some((x) => x.id === c.id)) {
         const used = data.courses.map((x) => x.color);
         const color = PALETTE.find((p) => !used.includes(p)) || PALETTE[data.courses.length % PALETTE.length];
-        data.courses.push({ id: c.id, code: c.code, name: c.name, prof: '', color, updatedAt: now });
+        data.courses.push({ id: c.id, code: c.code, name: c.name, prof: '', color, session: c.session || '', updatedAt: now });
+      } else if (c.id && c.session) {
+        const ex = data.courses.find((x) => x.id === c.id);
+        if (ex && !ex.session) { ex.session = c.session; ex.updatedAt = now; updated++; }
       }
     }
     for (const f of found) {

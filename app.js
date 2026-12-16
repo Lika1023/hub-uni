@@ -23,10 +23,10 @@ const DEFAULT_DATA = () => ({
   version: 1,
   settings: { name: 'Méli', sessionStart: '2027-01-11', sessionWeeks: 15, offDays: OFF_H27, updatedAt: 0 },
   courses: [
-    { id: 'gin3220', code: 'GIN-3220', name: 'Analyse des risques, fiabilité et maintenance', prof: 'Mustapha Nour El Fath', color: '#e5484d', updatedAt: 0 },
-    { id: 'bio1910', code: 'BIO-1910', name: 'Écologie et pollution', prof: 'François Marquis', color: '#30a46c', updatedAt: 0 },
-    { id: 'gif1003', code: 'GIF-1003', name: "Programmation avancée en C++ pour l'ingénierie", prof: 'Thierry Eude', color: '#3e63dd', updatedAt: 0 },
-    { id: 'gin3200', code: 'GIN-3200', name: 'Projets de conception de systèmes industriels', prof: 'Caroline Cloutier', color: '#f76b15', updatedAt: 0 },
+    { id: 'gin3220', code: 'GIN-3220', name: 'Analyse des risques, fiabilité et maintenance', prof: 'Mustapha Nour El Fath', color: '#e5484d', session: 'H27', updatedAt: 0 },
+    { id: 'bio1910', code: 'BIO-1910', name: 'Écologie et pollution', prof: 'François Marquis', color: '#30a46c', session: 'H27', updatedAt: 0 },
+    { id: 'gif1003', code: 'GIF-1003', name: "Programmation avancée en C++ pour l'ingénierie", prof: 'Thierry Eude', color: '#3e63dd', session: 'H27', updatedAt: 0 },
+    { id: 'gin3200', code: 'GIN-3200', name: 'Projets de conception de systèmes industriels', prof: 'Caroline Cloutier', color: '#f76b15', session: 'H27', updatedAt: 0 },
   ],
   items: [],
 });
@@ -42,6 +42,11 @@ const TABS = [['calendrier', 'calendrier'], ['cours', 'cours'], ['restants', 're
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
 data.settings = { ...DEFAULT_DATA().settings, ...data.settings };
+migrate();
+function migrate() {
+  // Les 4 cours de départ sont ceux de l'hiver 2027
+  for (const c of data.courses) if (!c.session && ['gin3220', 'bio1910', 'gif1003', 'gin3200'].includes(c.id)) c.session = 'H27';
+}
 let cfg = load(LS_CFG) || { owner: 'Lika1023', repo: 'hub-uni-data', token: '' };
 let ui = Object.assign({ tab: 'calendrier', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
 ui.sel = null; ui.courseId = null;
@@ -49,7 +54,7 @@ ui.sel = null; ui.courseId = null;
 function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
 function saveLocal() { localStorage.setItem(LS_DATA, JSON.stringify(data)); }
 function saveCfg() { localStorage.setItem(LS_CFG, JSON.stringify(cfg)); }
-function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter })); }
+function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter, session: ui.session })); }
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const now = () => Date.now();
 const $ = (s) => document.querySelector(s);
@@ -87,9 +92,19 @@ function sessionWeek(d) {
 const isOff = (s) => (data.settings.offDays || []).includes(s);
 
 // ---------- Accès données ----------
-const live = () => data.items.filter((i) => !i.deleted);
-const activeCourses = () => data.courses.filter((c) => !c.deleted);
+const ic = (t) => (data.settings.icons || {})[t] || TYPES[t]?.icon || '•';
+
+// ---------- Sessions (H27 = Hiver 2027, A26 = Automne 2026, E27 = Été 2027) ----------
+const SNAME = { H: 'Hiver', E: 'Été', A: 'Automne' };
+const sessLabel = (c) => (c && SNAME[c[0]] ? `${SNAME[c[0]]} 20${c.slice(1)}` : 'Sans session');
+const sessKey = (c) => (c ? Number(c.slice(1)) * 10 + ({ H: 1, E: 2, A: 3 }[c[0]] || 0) : 0);
+const allCourses = () => data.courses.filter((c) => !c.deleted);
+function sessions() { return [...new Set(allCourses().map((c) => c.session || ''))].sort((a, b) => sessKey(b) - sessKey(a)); }
+const inSess = (c) => ui.session === 'all' || (c.session || '') === ui.session;
+const activeCourses = () => allCourses().filter(inSess);
 const course = (id) => data.courses.find((c) => c.id === id && !c.deleted);
+// Éléments visibles : tâches perso toujours, livrables seulement si leur cours est dans la session choisie
+const live = () => data.items.filter((i) => !i.deleted && (!i.courseId || !course(i.courseId) || inSess(course(i.courseId))));
 const colorOf = (i) => (course(i.courseId) || {}).color || '#8b95a7';
 const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '99').localeCompare(b.time || '99');
 const onDay = (s) => live().filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
@@ -136,7 +151,7 @@ function itemRow(i, opts = {}) {
   const r = rel(i);
   const meta = [
     c && !opts.hideCourse ? `<span class="chip" style="--c:${c.color}">${esc(c.code)}</span>` : '',
-    `<span>${TYPES[i.type]?.icon || ''} ${TYPES[i.type]?.label || ''}</span>`,
+    `<span>${ic(i.type) || ''} ${TYPES[i.type]?.label || ''}</span>`,
     i.weight ? `<span>${esc(i.weight)} %</span>` : '',
     i.recur && i.recur !== 'none' ? '<span>🔁</span>' : '',
   ].join('');
@@ -218,7 +233,7 @@ function eventsBox(d) {
   if (!l.length) h += `<div class="empty" style="padding:6px 0">${isOff(ymd(d)) ? 'Congé 🌴' : 'Aucune remise ni examen.'}</div>`;
   for (const i of l) {
     const c = course(i.courseId);
-    h += `<div class="ev" style="--c:${colorOf(i)}"><div class="ic">${TYPES[i.type]?.icon || '•'}</div><div style="flex:1;min-width:0">
+    h += `<div class="ev" style="--c:${colorOf(i)}"><div class="ic">${ic(i.type) || '•'}</div><div style="flex:1;min-width:0">
       <b ${i.done ? 'style="text-decoration:line-through;opacity:.6"' : ''}>${esc(i.title)}</b>
       <small>${[c && c.code, i.time && '🕑 ' + i.time, i.weight && i.weight + ' %'].filter(Boolean).map(esc).join(' · ')}</small>
       <a href="#" class="more" data-edit="${i.id}">détails</a></div></div>`;
@@ -248,7 +263,7 @@ function viewCours() {
     const p = progress(c.id);
     left += `<div class="ccard ${k % 2 ? 'dark' : ''}" style="--c:${c.color}" data-course="${c.id}">
       <div class="code"><i></i>${esc(c.code)}</div><div class="badge">${open.length}</div>
-      <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}${open[0] ? ' · prochain : ' + esc(rel(open[0]).txt) : ''}</div></div>
+      <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
       <div class="foot"><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><span class="go">voir →</span></div></div>`;
   });
   left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
@@ -283,7 +298,7 @@ function viewCoursDetail(c) {
     <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
   for (const [t, label] of [['examen', 'Examens'], ['devoir', 'Devoirs'], ['remise', 'Remises'], ['lecture', 'Lectures'], ['perso', 'Autres']]) {
     const l = all.filter((i) => i.type === t);
-    if (l.length) h += `<h2>${TYPES[t].icon} ${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
+    if (l.length) h += `<h2>${ic(t)} ${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
   }
   if (!all.length) h += '<div class="panel"><p>Aucun livrable pour ce cours.</p></div>';
   return h;
@@ -302,7 +317,7 @@ function viewRestants() {
   }
   h += `<div class="stat" style="--c:#8b95a7"><small>Perso</small><b>${open.filter((i) => !i.courseId).length}</b><small>tâches</small></div></div>`;
   h += '<div class="filters">' + ['tout', ...Object.keys(TYPES)].map((f) =>
-    `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : TYPES[f].icon + ' ' + TYPES[f].label}</button>`).join('') + '</div>';
+    `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('') + '</div>';
 
   const list = open.filter((i) => ui.filter === 'tout' || i.type === ui.filter).sort(byDue);
   const groups = [
@@ -342,6 +357,10 @@ function viewReglages() {
     <label>Congés (AAAA-MM-JJ, séparés par des virgules)</label><textarea id="sOff" rows="2">${esc((s.offDays || []).join(', '))}</textarea>
     <div class="btns"><button class="btn" data-act="saveSession">Enregistrer</button></div></div>
 
+    <div class="panel"><h3>😀 Émojis par type</h3>
+    <div class="row" style="flex-wrap:wrap">${Object.entries(TYPES).map(([k, v]) => `<div style="flex:0 0 calc(20% - 8px);min-width:80px"><label>${v.label}</label><input class="emo" data-type="${k}" value="${esc(ic(k))}" maxlength="8" style="text-align:center;font-size:20px"></div>`).join('')}</div>
+    <div class="btns"><button class="btn ghost" data-act="resetIcons">Par défaut</button><button class="btn" data-act="saveIcons">Enregistrer</button></div></div>
+
     <div class="panel"><h3>🧩 Extracteur Brio</h3>
     <p>Script Tampermonkey qui envoie tes évaluations Brio ici.</p>
     <div class="btns" style="justify-content:flex-start"><a class="btn ghost" href="brio.user.js" style="text-decoration:none">Installer le script</a></div></div>
@@ -358,7 +377,7 @@ function shell() {
   document.body.innerHTML = `<div class="shell">
     <aside class="side">${navBtns}<div class="sp"></div></aside>
     <div class="main">
-      <header class="top"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button>
+      <header class="top"><div class="topl"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button><select id="sessSel" class="sess" aria-label="Session"></select></div>
         <div class="who"><div style="text-align:right"><b id="whoName"></b>étudiante</div><div class="avatar" id="whoInit"></div></div></header>
       <main id="view"></main>
     </div></div>
@@ -369,11 +388,16 @@ function shell() {
 }
 
 function render() {
+  migrate();
+  if (!ui.session || (ui.session !== 'all' && !sessions().includes(ui.session))) ui.session = sessions().includes('H27') ? 'H27' : (sessions()[0] ?? 'all');
   const views = { calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, reglages: viewReglages };
   if (!views[ui.tab]) ui.tab = 'calendrier';
   $('#view').innerHTML = views[ui.tab]();
   document.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === ui.tab));
   $('#fab').style.display = ui.tab === 'reglages' ? 'none' : '';
+  const ss = sessions();
+  $('#sessSel').innerHTML = ss.map((c) => `<option value="${esc(c)}">${esc(sessLabel(c))}</option>`).join('') + '<option value="all">Toutes les sessions</option>';
+  $('#sessSel').value = ui.session;
   const n = data.settings.name || '';
   $('#whoName').textContent = n; $('#whoInit').textContent = (n[0] || '?').toUpperCase();
   saveUi();
@@ -388,7 +412,7 @@ function openItem(id, preset = {}) {
   const courses = { '': 'Aucun (perso)', ...Object.fromEntries(activeCourses().map((c) => [c.id, c.code + ' · ' + c.name])) };
   form.innerHTML = `<h3>${ex ? 'Modifier' : 'Ajouter'}</h3>
     <label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…">
-    <div class="row"><div><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, v.icon + ' ' + v.label])), it.type)}</select></div>
+    <div class="row"><div><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, ic(k) + ' ' + v.label])), it.type)}</select></div>
     <div><label>Cours</label><select name="courseId">${opts(courses, it.courseId || '')}</select></div></div>
     <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
     <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
@@ -417,18 +441,21 @@ function openItem(id, preset = {}) {
 function openCourse(id) {
   const dlg = $('#dlg'), form = $('#dlgForm');
   const ex = id && course(id);
-  const c = ex ? { ...ex } : { id: uid(), code: '', name: '', prof: '', color: '#7c9cff' };
+  const c = ex ? { ...ex } : { id: uid(), code: '', name: '', prof: '', color: '#7c9cff', session: ui.session === 'all' ? '' : ui.session };
   form.innerHTML = `<h3>${ex ? 'Modifier le cours' : 'Nouveau cours'}</h3>
     <div class="row"><div><label>Sigle</label><input name="code" required value="${esc(c.code)}" placeholder="GIN-1000"></div>
     <div style="flex:0 0 90px"><label>Couleur</label><input name="color" type="color" value="${esc(c.color)}"></div></div>
     <label>Nom</label><input name="name" required value="${esc(c.name)}">
-    <label>Enseignant·e</label><input name="prof" value="${esc(c.prof)}">
+    <div class="row"><div><label>Enseignant·e</label><input name="prof" value="${esc(c.prof)}"></div>
+    <div style="flex:0 0 130px"><label>Session</label><input name="session" value="${esc(c.session || '')}" placeholder="H27" list="sessList" pattern="[HEAhea]\\d{2}" title="H27 = Hiver 2027, E27 = Été 2027, A26 = Automne 2026"></div></div>
+    <datalist id="sessList">${sessions().filter(Boolean).map((x) => `<option value="${esc(x)}">${esc(sessLabel(x))}</option>`).join('')}</datalist>
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn">Enregistrer</button></div>`;
   form.onsubmit = (e) => {
     e.preventDefault();
     const f = new FormData(form);
-    for (const k of ['code', 'name', 'prof', 'color']) c[k] = (f.get(k) || '').trim();
+    for (const k of ['code', 'name', 'prof', 'color', 'session']) c[k] = (f.get(k) || '').trim();
+    c.session = c.session.toUpperCase();
     c.updatedAt = now();
     const i = data.courses.findIndex((x) => x.id === c.id);
     if (i >= 0) data.courses[i] = c; else data.courses.push(c);
@@ -487,11 +514,19 @@ function bindEvents() {
         };
         toast('Enregistré'); return touch();
       case 'export': return exportJson();
+      case 'saveIcons': {
+        const icons = {};
+        document.querySelectorAll('.emo').forEach((x) => { if (x.value.trim()) icons[x.dataset.type] = x.value.trim(); });
+        data.settings = { ...data.settings, icons, updatedAt: now() };
+        toast('Émojis enregistrés'); return touch();
+      }
+      case 'resetIcons': data.settings = { ...data.settings, icons: {}, updatedAt: now() }; toast('Émojis par défaut'); return touch();
     }
   });
   document.addEventListener('change', (e) => { if (e.target.id === 'imp') importJson(e.target.files[0]); });
   $('#fab').onclick = () => openItem();
   $('#syncBtn').onclick = () => sync(true);
+  $('#sessSel').onchange = (e) => { ui.session = e.target.value; ui.courseId = null; render(); };
 }
 
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); }
