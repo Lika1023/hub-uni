@@ -1,4 +1,4 @@
-/* Hub Uni, brique 1 : cours, livrables, semaine, restants, tâches perso, synchro GitHub */
+/* Hub Uni : cours, livrables, calendrier, restants, tâches perso, synchro GitHub */
 'use strict';
 
 // ---------- Constantes ----------
@@ -11,12 +11,17 @@ const TYPES = {
 };
 const RECUR = { none: 'Aucune', daily: 'Chaque jour', weekly: 'Chaque semaine', monthly: 'Chaque mois' };
 const DAYS = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
+const DOW = ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'];
 const MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
-const LS_DATA = 'hubuni.data', LS_CFG = 'hubuni.cfg';
+const MONTHS_L = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const LS_DATA = 'hubuni.data', LS_CFG = 'hubuni.cfg', LS_UI = 'hubuni.ui';
+
+// Congés hiver 2027 (calendrier ULaval) : semaine de lecture + Pâques
+const OFF_H27 = ['2027-03-01', '2027-03-02', '2027-03-03', '2027-03-04', '2027-03-05', '2027-03-26', '2027-03-29'];
 
 const DEFAULT_DATA = () => ({
   version: 1,
-  settings: { sessionStart: '2027-01-11', sessionWeeks: 15, updatedAt: 0 },
+  settings: { name: 'Méli', sessionStart: '2027-01-11', sessionWeeks: 15, offDays: OFF_H27, updatedAt: 0 },
   courses: [
     { id: 'gin3220', code: 'GIN-3220', name: 'Analyse des risques, fiabilité et maintenance', prof: 'Mustapha Nour El Fath', color: '#e5484d', updatedAt: 0 },
     { id: 'bio1910', code: 'BIO-1910', name: 'Écologie et pollution', prof: 'François Marquis', color: '#30a46c', updatedAt: 0 },
@@ -26,14 +31,25 @@ const DEFAULT_DATA = () => ({
   items: [],
 });
 
+const ICONS = {
+  calendrier: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  cours: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.5 3 5 3s5-1.5 5-3v-5"/></svg>',
+  restants: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></svg>',
+  reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
+};
+const TABS = [['calendrier', 'calendrier'], ['cours', 'cours'], ['restants', 'restants'], ['reglages', 'réglages']];
+
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
+data.settings = { ...DEFAULT_DATA().settings, ...data.settings };
 let cfg = load(LS_CFG) || { owner: 'Lika1023', repo: 'hub-uni-data', token: '' };
-let ui = { tab: 'semaine', weekOffset: 0, filter: 'tout', courseId: null };
+let ui = Object.assign({ tab: 'calendrier', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
+ui.sel = null; ui.courseId = null;
 
 function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
 function saveLocal() { localStorage.setItem(LS_DATA, JSON.stringify(data)); }
 function saveCfg() { localStorage.setItem(LS_CFG, JSON.stringify(cfg)); }
+function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter })); }
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const now = () => Date.now();
 const $ = (s) => document.querySelector(s);
@@ -47,7 +63,9 @@ const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); r
 const monday = (d) => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); return addDays(x, -((x.getDay() + 6) % 7)); };
 const today = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
 const fmt = (d) => `${d.getDate()} ${MONTHS[d.getMonth()]}`;
+const fmtLong = (d) => `${DAYS[(d.getDay() + 6) % 7]} ${d.getDate()} ${MONTHS_L[d.getMonth()]}`;
 const diffDays = (a, b) => Math.round((a - b) / 86400000);
+const sel = () => (ui.sel ? parse(ui.sel) : today());
 
 function rel(item) {
   if (!item.due) return { txt: 'sans date', cls: '' };
@@ -66,12 +84,15 @@ function sessionWeek(d) {
   const w = Math.floor(diffDays(monday(d), s) / 7) + 1;
   return w >= 1 && w <= data.settings.sessionWeeks ? w : null;
 }
+const isOff = (s) => (data.settings.offDays || []).includes(s);
 
 // ---------- Accès données ----------
 const live = () => data.items.filter((i) => !i.deleted);
+const activeCourses = () => data.courses.filter((c) => !c.deleted);
 const course = (id) => data.courses.find((c) => c.id === id && !c.deleted);
-const colorOf = (i) => (course(i.courseId) || {}).color || '#8b8d98';
+const colorOf = (i) => (course(i.courseId) || {}).color || '#8b95a7';
 const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '99').localeCompare(b.time || '99');
+const onDay = (s) => live().filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
 
 function touch() { saveLocal(); render(); scheduleSync(); }
 
@@ -94,7 +115,6 @@ function toggleDone(id) {
   if (!it) return;
   it.done = !it.done;
   it.updatedAt = now();
-  // Récurrence : à la complétion, crée l'occurrence suivante (une seule fois)
   if (it.done && it.recur && it.recur !== 'none' && it.due && !it.spawned) {
     it.spawned = true;
     upsertItem({ ...it, id: uid(), due: nextDate(it.due, it.recur), done: false, spawned: false });
@@ -102,7 +122,15 @@ function toggleDone(id) {
   touch();
 }
 
-// ---------- Rendu ----------
+// Progression d'un cours : part de la pondération terminée (sinon part des éléments)
+function progress(cid) {
+  const all = live().filter((i) => i.courseId === cid);
+  const w = all.reduce((s, i) => s + (Number(i.weight) || 0), 0);
+  if (w > 0) return Math.round((all.filter((i) => i.done).reduce((s, i) => s + (Number(i.weight) || 0), 0) / w) * 100);
+  return all.length ? Math.round((all.filter((i) => i.done).length / all.length) * 100) : 0;
+}
+
+// ---------- Composants ----------
 function itemRow(i, opts = {}) {
   const c = course(i.courseId);
   const r = rel(i);
@@ -115,54 +143,170 @@ function itemRow(i, opts = {}) {
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
     <button class="chk" data-toggle="${i.id}" aria-label="Terminé">${i.done ? '✓' : ''}</button>
     <div class="body"><div class="t">${esc(i.title)}</div><div class="meta">${meta}</div></div>
-    <div class="due ${r.cls}">${esc(opts.noDue ? (i.time || '') : r.txt)}</div>
+    ${opts.noDue ? (i.time ? `<div class="due">${esc(i.time)}</div>` : '') : `<div class="due ${r.cls}">${esc(r.txt)}</div>`}
   </div>`;
 }
 
-function viewSemaine() {
-  const start = addDays(monday(today()), ui.weekOffset * 7);
-  const end = addDays(start, 6);
-  const w = sessionWeek(start);
-  const items = live();
-  let h = `<div class="weekbar">
-    <button class="navbtn" data-week="-1">‹</button>
-    <div style="text-align:center"><b>${w ? `Semaine ${w} / ${data.settings.sessionWeeks}` : 'Hors session'}</b>
-    <small>${fmt(start)} au ${fmt(end)}${ui.weekOffset ? ' · <a href="#" data-week="0">aujourd\'hui</a>' : ''}</small></div>
-    <button class="navbtn" data-week="1">›</button></div>`;
+function hello(title, sub) {
+  return `<div class="hello"><h1>${esc(title)}</h1><p>${sub}</p></div>`;
+}
 
-  if (ui.weekOffset === 0) {
-    const late = items.filter((i) => !i.done && i.due && parse(i.due) < start).sort(byDue);
-    if (late.length) h += `<h2>⚠️ En retard</h2><div class="list">${late.map((i) => itemRow(i)).join('')}</div>`;
+// ---------- Vue Calendrier ----------
+function viewCalendrier() {
+  const t = today(), d = sel();
+  const w = sessionWeek(t);
+  const thisWeek = live().filter((i) => !i.done && i.due && parse(i.due) >= monday(t) && parse(i.due) <= addDays(monday(t), 6) && i.type !== 'perso').length;
+  const late = live().filter((i) => !i.done && i.due && parse(i.due) < t).length;
+  const sub = [w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : 'hors session', `${thisWeek} à remettre cette semaine`, late ? `<b style="color:var(--bad)">${late} en retard</b>` : ''].filter(Boolean).join(' · ');
+  let h = hello(`Bonjour, ${data.settings.name || ''}.`, sub);
+
+  const seg = `<div class="seg">${['mois', 'semaine', 'jour'].map((m) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${m}</button>`).join('')}</div>`;
+  let label, body;
+  if (ui.cal === 'mois') {
+    label = `${MONTHS_L[d.getMonth()]} ${d.getFullYear()}`;
+    body = monthGrid(d);
+  } else if (ui.cal === 'semaine') {
+    const s = monday(d), ws = sessionWeek(s);
+    label = `${fmt(s)} au ${fmt(addDays(s, 6))}${ws ? ` · sem. ${ws}` : ''}`;
+    body = weekGrid(s);
+  } else {
+    label = fmtLong(d);
+    const l = onDay(ymd(d));
+    body = `<div class="list">${l.length ? l.map((i) => itemRow(i, { noDue: true })).join('') : `<div class="empty">${isOff(ymd(d)) ? 'Congé 🌴' : 'Rien de prévu'}</div>`}</div>`;
   }
-  for (let k = 0; k < 7; k++) {
-    const d = addDays(start, k), s = ymd(d);
-    const list = items.filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
-    const isToday = s === ymd(today());
-    h += `<div class="day ${isToday ? 'today' : ''}"><div class="dayh">${DAYS[k]} <span>${fmt(d)}</span></div>
-      ${list.length ? list.map((i) => itemRow(i, { noDue: true })).join('') : '<div class="empty">Rien de prévu</div>'}</div>`;
-  }
+  const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
+
+  h += `<div class="grid2"><div>${seg}${nav}${body}</div><div class="stack">${eventsBox(d)}${todoBox()}</div></div>`;
   return h;
 }
 
+function monthGrid(d) {
+  const first = new Date(d.getFullYear(), d.getMonth(), 1);
+  let cur = monday(first);
+  const tS = ymd(today()), sS = ui.sel || tS;
+  let h = `<div class="month"><div class="dow">${DOW.map((x) => `<div>${x}</div>`).join('')}</div>`;
+  for (let wk = 0; wk < 6; wk++) {
+    if (wk > 3 && cur.getMonth() !== d.getMonth()) break;
+    h += '<div class="wk">';
+    for (let k = 0; k < 7; k++) {
+      const s = ymd(cur), l = onDay(s);
+      const cls = [cur.getMonth() !== d.getMonth() && 'out', s === tS && 'today', s === sS && 'sel', isOff(s) && 'off'].filter(Boolean).join(' ');
+      h += `<div class="cell ${cls}" data-day="${s}"><span class="n">${cur.getDate()}</span>
+        <div class="dots">${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
+        ${l.slice(0, 3).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}">${esc(i.title)}</span>`).join('')}
+        ${l.length > 3 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 3}</span>` : ''}</div>`;
+      cur = addDays(cur, 1);
+    }
+    h += '</div>';
+  }
+  return h + '</div>';
+}
+
+function weekGrid(start) {
+  let h = '<div class="weekgrid">';
+  for (let k = 0; k < 7; k++) {
+    const d = addDays(start, k), s = ymd(d), l = onDay(s);
+    h += `<div class="day ${s === ymd(today()) ? 'today' : ''}"><div class="dayh" data-day="${s}">${DOW[k]} <span>${fmt(d)}</span></div>
+      ${l.length ? l.map((i) => itemRow(i, { noDue: true })).join('') : `<div class="empty">${isOff(s) ? 'Congé 🌴' : '·'}</div>`}</div>`;
+  }
+  return h + '</div>';
+}
+
+function eventsBox(d) {
+  const l = onDay(ymd(d)).filter((i) => i.type !== 'perso');
+  let h = `<div class="box"><span class="pill">événements</span><div style="font-size:12px;color:var(--mut);margin:8px 0 4px">${esc(fmtLong(d))}</div>`;
+  if (!l.length) h += `<div class="empty" style="padding:6px 0">${isOff(ymd(d)) ? 'Congé 🌴' : 'Aucune remise ni examen.'}</div>`;
+  for (const i of l) {
+    const c = course(i.courseId);
+    h += `<div class="ev" style="--c:${colorOf(i)}"><div class="ic">${TYPES[i.type]?.icon || '•'}</div><div style="flex:1;min-width:0">
+      <b ${i.done ? 'style="text-decoration:line-through;opacity:.6"' : ''}>${esc(i.title)}</b>
+      <small>${[c && c.code, i.time && '🕑 ' + i.time, i.weight && i.weight + ' %'].filter(Boolean).map(esc).join(' · ')}</small>
+      <a href="#" class="more" data-edit="${i.id}">détails</a></div></div>`;
+  }
+  return h + '</div>';
+}
+
+function todoBox() {
+  const end = addDays(monday(today()), 6);
+  const l = live().filter((i) => i.type === 'perso' && (!i.done || i.due === ymd(today())) && (!i.due || parse(i.due) <= end)).sort(byDue);
+  let h = `<div class="box todo"><div class="boxh"><span class="pill">à faire</span><button class="plus" data-act="addPerso" aria-label="Ajouter une tâche">+</button></div>`;
+  if (!l.length) h += '<div class="empty" style="padding:6px 0">Aucune tâche perso cette semaine.</div>';
+  for (const i of l) {
+    const r = rel(i);
+    h += `<label><input type="checkbox" data-toggle="${i.id}" ${i.done ? 'checked' : ''}><span class="${i.done ? 'done' : ''}" style="flex:1">${esc(i.title)}</span><small class="due ${r.cls}" style="font-size:11.5px">${i.due ? esc(r.txt) : ''}</small></label>`;
+  }
+  return h + '</div>';
+}
+
+// ---------- Vue Cours ----------
+function viewCours() {
+  if (ui.courseId) return viewCoursDetail(course(ui.courseId));
+  const t = today();
+  let left = hello('Activité des cours', `${t.getDate()} ${MONTHS_L[t.getMonth()]} ${t.getFullYear()}`);
+  activeCourses().forEach((c, k) => {
+    const open = live().filter((i) => i.courseId === c.id && !i.done).sort(byDue);
+    const p = progress(c.id);
+    left += `<div class="ccard ${k % 2 ? 'dark' : ''}" style="--c:${c.color}" data-course="${c.id}">
+      <div class="code"><i></i>${esc(c.code)}</div><div class="badge">${open.length}</div>
+      <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}${open[0] ? ' · prochain : ' + esc(rel(open[0]).txt) : ''}</div></div>
+      <div class="foot"><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><span class="go">voir →</span></div></div>`;
+  });
+  left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
+
+  let right = '<div class="box"><h2 style="margin-top:0">Ma progression</h2>';
+  for (const c of activeCourses()) {
+    const p = progress(c.id);
+    const n = live().filter((i) => i.courseId === c.id);
+    right += `<div class="prog" style="--c:${c.color}" data-course="${c.id}"><div class="ic">${esc(c.code.split('-')[0])}</div>
+      <div class="tx"><b>${esc(c.code)}</b><small>${n.filter((i) => i.done).length} sur ${n.length} terminés</small></div>
+      <div class="ring" style="--p:${p}"><span>${p}%</span></div></div>`;
+  }
+  right += '</div>';
+
+  const s = monday(t), counts = [];
+  for (let k = 0; k < 7; k++) counts.push(onDay(ymd(addDays(s, k))).filter((i) => i.type !== 'perso'));
+  const total = counts.flat().length, done = counts.flat().filter((i) => i.done).length, max = Math.max(1, ...counts.map((l) => l.length));
+  right += `<div class="darkcard"><div class="l"><div class="k">Cette semaine</div><div class="v">${total - done} restant${total - done > 1 ? 's' : ''}</div>
+    <small>${done} terminé${done > 1 ? 's' : ''} sur ${total}. Continue comme ça.</small></div>
+    <div class="bars">${counts.map((l, k) => `<div><i><b style="height:${(l.length / max) * 100}%"></b></i><span>${DOW[k][0]}</span></div>`).join('')}</div></div>`;
+
+  return `<div class="grid2"><div>${left}</div><div class="stack" style="padding-top:8px">${right}</div></div>`;
+}
+
+function viewCoursDetail(c) {
+  if (!c) { ui.courseId = null; return viewCours(); }
+  const all = live().filter((i) => i.courseId === c.id).sort(byDue);
+  let h = `<div class="btns" style="justify-content:space-between;margin:0 0 12px"><button class="btn ghost" data-act="back">‹ cours</button>
+    <button class="btn ghost" data-act="editCourse" data-id="${c.id}">modifier</button></div>
+    <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><i></i>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
+    <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>
+    <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
+  for (const [t, label] of [['examen', 'Examens'], ['devoir', 'Devoirs'], ['remise', 'Remises'], ['lecture', 'Lectures'], ['perso', 'Autres']]) {
+    const l = all.filter((i) => i.type === t);
+    if (l.length) h += `<h2>${TYPES[t].icon} ${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
+  }
+  if (!all.length) h += '<div class="panel"><p>Aucun livrable pour ce cours.</p></div>';
+  return h;
+}
+
+// ---------- Vue Restants ----------
 function viewRestants() {
   const open = live().filter((i) => !i.done);
   const t = today(), wkEnd = addDays(monday(t), 6), nxEnd = addDays(wkEnd, 7);
-  // Tableau de bord par cours
-  let h = '<div class="stats">';
-  for (const c of data.courses.filter((c) => !c.deleted)) {
+  let h = hello('Ce qui reste', `${open.length} élément${open.length > 1 ? 's' : ''} à faire`);
+  h += '<div class="stats">';
+  for (const c of activeCourses()) {
     const l = open.filter((i) => i.courseId === c.id).sort(byDue);
     h += `<div class="stat" style="--c:${c.color}" data-course="${c.id}"><small>${esc(c.code)}</small><b>${l.length}</b>
-      <small>${l[0] ? 'Proch. : ' + esc(rel(l[0]).txt) : 'Rien à faire 🎉'}</small></div>`;
+      <small>${l[0] ? 'proch. : ' + esc(rel(l[0]).txt) : 'rien à faire 🎉'}</small></div>`;
   }
-  const perso = open.filter((i) => !i.courseId).length;
-  h += `<div class="stat" style="--c:#8b8d98"><small>Perso</small><b>${perso}</b><small>tâches</small></div></div>`;
-
+  h += `<div class="stat" style="--c:#8b95a7"><small>Perso</small><b>${open.filter((i) => !i.courseId).length}</b><small>tâches</small></div></div>`;
   h += '<div class="filters">' + ['tout', ...Object.keys(TYPES)].map((f) =>
     `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : TYPES[f].icon + ' ' + TYPES[f].label}</button>`).join('') + '</div>';
 
   const list = open.filter((i) => ui.filter === 'tout' || i.type === ui.filter).sort(byDue);
   const groups = [
-    ['⚠️ En retard', (i) => i.due && parse(i.due) < t],
+    ['En retard', (i) => i.due && parse(i.due) < t],
     ['Cette semaine', (i) => i.due && parse(i.due) >= t && parse(i.due) <= wkEnd],
     ['Semaine prochaine', (i) => i.due && parse(i.due) > wkEnd && parse(i.due) <= nxEnd],
     ['Plus tard', (i) => i.due && parse(i.due) > nxEnd],
@@ -173,47 +317,17 @@ function viewRestants() {
     const g = list.filter(fn);
     if (!g.length) continue;
     any = true;
-    h += `<h2>${name} · ${g.length}</h2><div class="list">${g.map((i) => itemRow(i)).join('')}</div>`;
+    h += `<h2>${name}<small>${g.length}</small></h2><div class="list">${g.map((i) => itemRow(i)).join('')}</div>`;
   }
-  if (!any) h += '<div class="panel"><p>Rien à faire. Ajoute un livrable avec le bouton +.</p></div>';
+  if (!any) h += '<div class="panel" style="margin-top:14px"><p>Rien à faire. Ajoute un livrable avec le bouton +.</p></div>';
   return h;
 }
 
-function viewCours() {
-  if (ui.courseId) return viewCoursDetail(course(ui.courseId));
-  let h = '';
-  for (const c of data.courses.filter((c) => !c.deleted)) {
-    const all = live().filter((i) => i.courseId === c.id);
-    const done = all.filter((i) => i.done).length;
-    const pct = all.length ? Math.round((done / all.length) * 100) : 0;
-    h += `<div class="course" style="--c:${c.color}" data-course="${c.id}">
-      <div class="code">${esc(c.code)}</div><div class="name">${esc(c.name)}</div>
-      <div class="sub">${esc(c.prof || '')} · ${all.length - done} restant(s) sur ${all.length}</div>
-      <div class="bar"><i style="width:${pct}%"></i></div></div>`;
-  }
-  h += '<div class="btns"><button class="btn ghost" data-act="addCourse">+ Ajouter un cours</button></div>';
-  return h;
-}
-
-function viewCoursDetail(c) {
-  if (!c) { ui.courseId = null; return viewCours(); }
-  const all = live().filter((i) => i.courseId === c.id).sort(byDue);
-  let h = `<div class="weekbar"><button class="navbtn" data-act="back">‹ Cours</button>
-    <button class="navbtn" data-act="editCourse" data-id="${c.id}">Modifier</button></div>
-    <div class="course" style="--c:${c.color};cursor:default"><div class="code">${esc(c.code)}</div>
-    <div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>`;
-  for (const [t, label] of [['examen', '🎯 Examens'], ['devoir', '📝 Devoirs'], ['remise', '📤 Remises'], ['lecture', '📖 Lectures'], ['perso', '✅ Autres']]) {
-    const l = all.filter((i) => i.type === t);
-    if (l.length) h += `<h2>${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
-  }
-  if (!all.length) h += '<div class="panel"><p>Aucun livrable pour ce cours.</p></div>';
-  return h;
-}
-
+// ---------- Vue Réglages ----------
 function viewReglages() {
   const s = data.settings;
-  return `<div class="panel"><h3>🔄 Synchronisation iPhone + ordi</h3>
-    <p>Tes données sont stockées dans ton dépôt GitHub privé. Colle le même jeton sur chaque appareil.</p>
+  return hello('Réglages', 'synchro, session, sauvegarde') + `<div class="panel"><h3>🔄 Synchronisation iPhone + ordi</h3>
+    <p>Tes données sont dans ton dépôt GitHub privé. Colle le même jeton sur chaque appareil.</p>
     <div class="row"><div><label>Compte</label><input id="cOwner" value="${esc(cfg.owner)}"></div>
     <div><label>Dépôt</label><input id="cRepo" value="${esc(cfg.repo)}"></div></div>
     <label>Jeton GitHub (fine-grained, Contents : Read and write)</label>
@@ -221,37 +335,59 @@ function viewReglages() {
     <p id="syncInfo">${esc(syncState.msg)}</p>
     <div class="btns"><button class="btn" data-act="saveCfg">Enregistrer et synchroniser</button></div></div>
 
-    <div class="panel"><h3>📆 Session</h3>
-    <div class="row"><div><label>Début (lundi semaine 1)</label><input id="sStart" type="date" value="${esc(s.sessionStart)}"></div>
+    <div class="panel"><h3>👤 Profil et session</h3>
+    <label>Prénom affiché</label><input id="sName" value="${esc(s.name)}">
+    <div class="row"><div><label>Début (lundi sem. 1)</label><input id="sStart" type="date" value="${esc(s.sessionStart)}"></div>
     <div><label>Nb de semaines</label><input id="sWeeks" type="number" min="1" max="20" value="${esc(s.sessionWeeks)}"></div></div>
+    <label>Congés (AAAA-MM-JJ, séparés par des virgules)</label><textarea id="sOff" rows="2">${esc((s.offDays || []).join(', '))}</textarea>
     <div class="btns"><button class="btn" data-act="saveSession">Enregistrer</button></div></div>
+
+    <div class="panel"><h3>🧩 Extracteur Brio</h3>
+    <p>Script Tampermonkey qui envoie tes évaluations Brio ici.</p>
+    <div class="btns" style="justify-content:flex-start"><a class="btn ghost" href="brio.user.js" style="text-decoration:none">Installer le script</a></div></div>
 
     <div class="panel"><h3>💾 Sauvegarde</h3>
     <p>Export ou import d'un fichier JSON (secours, hors synchro).</p>
     <div class="btns"><button class="btn ghost" data-act="export">Exporter</button>
-    <label class="btn ghost" style="margin:0;color:var(--txt);font-size:16px">Importer<input id="imp" type="file" accept="application/json" hidden></label></div></div>`;
+    <label class="btn ghost" style="margin:0;text-transform:none;letter-spacing:0;font-size:15px">Importer<input id="imp" type="file" accept="application/json" hidden></label></div></div>`;
+}
+
+// ---------- Rendu ----------
+function shell() {
+  const navBtns = TABS.map(([k, l]) => `<button data-tab="${k}">${ICONS[k]}<span>${l}</span></button>`).join('');
+  document.body.innerHTML = `<div class="shell">
+    <aside class="side">${navBtns}<div class="sp"></div></aside>
+    <div class="main">
+      <header class="top"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button>
+        <div class="who"><div style="text-align:right"><b id="whoName"></b>étudiante</div><div class="avatar" id="whoInit"></div></div></header>
+      <main id="view"></main>
+    </div></div>
+    <button id="fab" class="fab" aria-label="Ajouter">+</button>
+    <nav class="tabs">${navBtns}</nav>
+    <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
+    <div id="toast" class="toast"></div>`;
 }
 
 function render() {
-  const views = { semaine: viewSemaine, restants: viewRestants, cours: viewCours, reglages: viewReglages };
-  const titles = { semaine: 'Ma semaine', restants: 'Restants', cours: 'Mes cours', reglages: 'Réglages' };
+  const views = { calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, reglages: viewReglages };
+  if (!views[ui.tab]) ui.tab = 'calendrier';
   $('#view').innerHTML = views[ui.tab]();
-  $('#title').textContent = titles[ui.tab];
-  document.querySelectorAll('.tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === ui.tab));
+  document.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === ui.tab));
   $('#fab').style.display = ui.tab === 'reglages' ? 'none' : '';
+  const n = data.settings.name || '';
+  $('#whoName').textContent = n; $('#whoInit').textContent = (n[0] || '?').toUpperCase();
+  saveUi();
 }
 
 // ---------- Formulaires ----------
-const dlg = $('#dlg'), form = $('#dlgForm');
-
-function openItem(id) {
+function openItem(id, preset = {}) {
+  const dlg = $('#dlg'), form = $('#dlgForm');
   const ex = id && data.items.find((x) => x.id === id);
-  const it = ex ? { ...ex } : { id: uid(), type: 'devoir', title: '', courseId: ui.courseId || '', due: ymd(today()), time: '', weight: '', notes: '', done: false, recur: 'none' };
-  if (!ex && ui.tab === 'semaine' && ui.weekOffset) it.due = ymd(addDays(monday(today()), ui.weekOffset * 7));
+  const it = ex ? { ...ex } : { id: uid(), type: 'devoir', title: '', courseId: ui.courseId || '', due: ui.sel || ymd(today()), time: '', weight: '', notes: '', done: false, recur: 'none', ...preset };
   const opts = (o, v) => Object.entries(o).map(([k, l]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${l}</option>`).join('');
-  const courses = { '': 'Aucun (perso)', ...Object.fromEntries(data.courses.filter((c) => !c.deleted).map((c) => [c.id, c.code + ' · ' + c.name])) };
+  const courses = { '': 'Aucun (perso)', ...Object.fromEntries(activeCourses().map((c) => [c.id, c.code + ' · ' + c.name])) };
   form.innerHTML = `<h3>${ex ? 'Modifier' : 'Ajouter'}</h3>
-    <label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, Examen intra…">
+    <label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…">
     <div class="row"><div><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, v.icon + ' ' + v.label])), it.type)}</select></div>
     <div><label>Cours</label><select name="courseId">${opts(courses, it.courseId || '')}</select></div></div>
     <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
@@ -259,6 +395,7 @@ function openItem(id) {
     <div class="row"><div><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
     <div><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div></div>
     <label>Notes</label><textarea name="notes" rows="3">${esc(it.notes)}</textarea>
+    ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn" value="ok">Enregistrer</button></div>`;
   form.onsubmit = (e) => {
@@ -278,6 +415,7 @@ function openItem(id) {
 }
 
 function openCourse(id) {
+  const dlg = $('#dlg'), form = $('#dlgForm');
   const ex = id && course(id);
   const c = ex ? { ...ex } : { id: uid(), code: '', name: '', prof: '', color: '#7c9cff' };
   form.innerHTML = `<h3>${ex ? 'Modifier le cours' : 'Nouveau cours'}</h3>
@@ -309,32 +447,52 @@ function openCourse(id) {
 }
 
 // ---------- Événements ----------
-document.addEventListener('click', (e) => {
-  const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-week],[data-filter],[data-course],[data-act]');
-  if (!t || dlg.contains(t)) return;
-  const d = t.dataset;
-  if (d.toggle) { e.stopPropagation(); return toggleDone(d.toggle); }
-  if (d.edit) return openItem(d.edit);
-  if (d.tab) { ui.tab = d.tab; ui.courseId = null; return render(); }
-  if (d.week !== undefined) { e.preventDefault(); ui.weekOffset = d.week === '0' ? 0 : ui.weekOffset + Number(d.week); return render(); }
-  if (d.filter) { ui.filter = d.filter; return render(); }
-  if (d.course) { ui.tab = 'cours'; ui.courseId = d.course; return render(); }
-  switch (d.act) {
-    case 'back': ui.courseId = null; return render();
-    case 'addCourse': return openCourse();
-    case 'editCourse': return openCourse(d.id);
-    case 'saveCfg':
-      cfg = { owner: $('#cOwner').value.trim(), repo: $('#cRepo').value.trim(), token: $('#cToken').value.trim() };
-      saveCfg(); return sync(true);
-    case 'saveSession':
-      data.settings = { sessionStart: $('#sStart').value, sessionWeeks: Number($('#sWeeks').value) || 15, updatedAt: now() };
-      toast('Session enregistrée'); return touch();
-    case 'export': return exportJson();
-  }
-});
-document.addEventListener('change', (e) => { if (e.target.id === 'imp') importJson(e.target.files[0]); });
-$('#fab').onclick = () => openItem();
-$('#syncBtn').onclick = () => sync(true);
+function moveSel(dir) {
+  if (dir === 0) { ui.sel = null; return; }
+  const d = sel();
+  if (ui.cal === 'mois') ui.sel = ymd(new Date(d.getFullYear(), d.getMonth() + dir, 1));
+  else ui.sel = ymd(addDays(d, ui.cal === 'semaine' ? 7 * dir : dir));
+}
+
+function bindEvents() {
+  document.addEventListener('click', (e) => {
+    const dlg = $('#dlg');
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act]');
+    if (!t || dlg.contains(t)) return;
+    const d = t.dataset;
+    if (d.toggle) { e.stopPropagation(); if (t.tagName !== 'INPUT') e.preventDefault(); return toggleDone(d.toggle); }
+    if (d.edit) { e.preventDefault(); return openItem(d.edit); }
+    if (d.tab) { ui.tab = d.tab; ui.courseId = null; window.scrollTo(0, 0); return render(); }
+    if (d.nav !== undefined) { e.preventDefault(); moveSel(Number(d.nav)); return render(); }
+    if (d.cal) { ui.cal = d.cal; return render(); }
+    if (d.day) { if (ui.sel === d.day && ui.cal === 'mois') ui.cal = 'jour'; ui.sel = d.day; return render(); }
+    if (d.filter) { ui.filter = d.filter; return render(); }
+    if (d.course) { ui.tab = 'cours'; ui.courseId = d.course; window.scrollTo(0, 0); return render(); }
+    switch (d.act) {
+      case 'back': ui.courseId = null; return render();
+      case 'addCourse': return openCourse();
+      case 'editCourse': return openCourse(d.id);
+      case 'addPerso': return openItem(null, { type: 'perso', courseId: '', due: ymd(today()) });
+      case 'saveCfg':
+        cfg = { owner: $('#cOwner').value.trim(), repo: $('#cRepo').value.trim(), token: $('#cToken').value.trim() };
+        saveCfg(); return sync(true);
+      case 'saveSession':
+        data.settings = {
+          ...data.settings,
+          name: $('#sName').value.trim(),
+          sessionStart: $('#sStart').value,
+          sessionWeeks: Number($('#sWeeks').value) || 15,
+          offDays: $('#sOff').value.split(/[\s,;]+/).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x)),
+          updatedAt: now(),
+        };
+        toast('Enregistré'); return touch();
+      case 'export': return exportJson();
+    }
+  });
+  document.addEventListener('change', (e) => { if (e.target.id === 'imp') importJson(e.target.files[0]); });
+  $('#fab').onclick = () => openItem();
+  $('#syncBtn').onclick = () => sync(true);
+}
 
 function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); }
 
@@ -409,7 +567,7 @@ async function sync(manual) {
     const t = new Date();
     setSyncUi('ok', `Synchronisé à ${pad(t.getHours())}:${pad(t.getMinutes())}.`);
     if (manual) toast('Synchronisé');
-    if (!dlg.open && ui.tab !== 'reglages') render();
+    if (!$("#dlg").open && ui.tab !== 'reglages') render();
   } catch (err) {
     setSyncUi('err', 'Erreur : ' + err.message);
     if (manual) toast('Erreur : ' + err.message);
@@ -423,5 +581,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) sync
 
 // ---------- Démarrage ----------
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+shell();
+bindEvents();
 render();
 sync(false);
