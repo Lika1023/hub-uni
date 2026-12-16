@@ -227,6 +227,38 @@ function dayTimeline(d) {
   if (s === ymd(today())) { const n = new Date(); h += `<div class="nowl" style="top:${((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR}px"></div>`; }
   return h + '</div></div>';
 }
+// Événements d'un jour : avec heure (colonnes si chevauchement), toute la journée, rappels sans heure
+function dayEvents(s) {
+  const items = [...onDay(s), ...live().filter((i) => i.remind && i.remind.slice(0, 10) === s && i.due !== s)];
+  const timeOf = (i) => (i.remind && i.remind.slice(0, 10) === s ? i.remind.slice(11, 16) : i.time);
+  const timed = items.filter((i) => timeOf(i)).map((i) => { const st = toMin(timeOf(i)); return { i, st, t: timeOf(i), en: Math.max(st + 25, i.type === 'perso' ? st + 30 : endMin(i, st)) }; }).sort((a, b) => a.st - b.st);
+  const lanes = [];
+  for (const e of timed) { let k = lanes.findIndex((end) => end <= e.st); if (k < 0) { k = lanes.length; lanes.push(0); } lanes[k] = e.en; e.lane = k; }
+  return { timed, nl: Math.max(1, lanes.length), allDay: items.filter((i) => !timeOf(i) && i.type !== 'perso'), rem: items.filter((i) => !timeOf(i) && i.type === 'perso'), cal: calEntries(s) };
+}
+
+// ---------- Vue Semaine : 7 colonnes heure par heure ----------
+function weekTimeline(start) {
+  const days = [...Array(7)].map((_, k) => addDays(start, k)), tS = ymd(today());
+  const ev = days.map((d) => dayEvents(ymd(d)));
+  let h = `<div class="wkv"><div class="wscroll"><div class="whead"><div></div>${days.map((d, k) => `<div class="wh ${ymd(d) === tS ? 'today' : ''} ${isOff(ymd(d)) ? 'off' : ''}" data-day="${ymd(d)}"><small>${DOW_UP[k]}</small><b>${d.getDate()}</b></div>`).join('')}</div>
+    <div class="wall"><div class="wlab">journée</div>${ev.map((e) => `<div class="wad">${e.cal.map((c) => `<span class="adb cal" title="${esc(c.label)}">${calIcon(c)} ${esc(c.label)}</span>`).join('')}
+      ${e.allDay.map((i) => `<span class="adb ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}">${ic(i.type)} ${esc(i.title)}</span>`).join('')}
+      ${e.rem.map((i) => `<span class="adb rem ${i.done ? 'done' : ''}" data-edit="${i.id}" title="${esc(i.title)}"><button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>${esc(i.title)}</span>`).join('')}</div>`).join('')}</div>
+    <div class="tl wtl" id="tl" style="--H:${HOUR}px">`;
+  for (let k = 0; k < 24; k++) h += `<div class="whr"><span>${pad(k)}:00</span>${days.map((d) => `<i data-slot="${ymd(d)}T${pad(k)}:00"></i>`).join('')}</div>`;
+  ev.forEach((e, dk) => {
+    for (const x of e.timed) {
+      const i = x.i, isRem = i.type === 'perso', top = (x.st / 60) * HOUR, ht = Math.max(isRem ? 24 : 40, ((x.en - x.st) / 60) * HOUR - 2);
+      h += `<div class="tev ${isRem ? 'rem' : ''} ${i.done ? 'done' : ''}" style="--c:${colorOf(i)};top:${top}px;height:${ht}px;left:calc(50px + (100% - 50px) / 7 * (${dk} + ${x.lane / e.nl}) + 2px);width:calc((100% - 50px) / 7 / ${e.nl} - 4px)" data-edit="${i.id}" title="${esc(i.title)}">
+        ${isRem ? `<button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>` : ''}<div><b>${esc(i.title)}</b><small>${esc(x.t)}${course(i.courseId) ? ' · ' + esc(course(i.courseId).code) : ''}</small></div></div>`;
+    }
+  });
+  const tk = days.findIndex((d) => ymd(d) === tS);
+  if (tk >= 0) { const n = new Date(); h += `<div class="nowl" style="top:${((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR}px;left:calc(50px + (100% - 50px) / 7 * ${tk});right:auto;width:calc((100% - 50px) / 7)"></div>`; }
+  return h + '</div></div></div>';
+}
+
 function afterRender() {
   const tl = document.getElementById('tl');
   if (!tl) return;

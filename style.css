@@ -475,3 +475,32 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .nowl{position:absolute;left:52px;right:0;height:2px;background:var(--bad);z-index:2;pointer-events:none}
 .nowl::before{content:"";position:absolute;left:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--bad)}
 @media (min-width:900px){ .dayv{grid-template-columns:300px minmax(0,1fr)} }
+
+/* Vue Semaine heure par heure */
+.wkv{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow-x:auto}
+.wscroll{min-width:720px}
+.whead,.wall,.whr{display:grid;grid-template-columns:50px repeat(7,minmax(0,1fr))}
+.whead{padding:10px 0 6px;border-bottom:1px solid var(--line)}
+.wh{text-align:center;cursor:pointer;line-height:1.1;padding:4px 0;border-radius:12px;margin:0 3px}
+.wh small{display:block;font-size:10.5px;font-weight:700;color:var(--mut)}
+.wh b{font-size:18px;font-weight:800}
+.wh.today{background:var(--acc);color:#fff}
+.wh.today small{color:#dfe7ff}
+.wh.off{background:repeating-linear-gradient(135deg,#fff,#fff 5px,#f1f4fa 5px,#f1f4fa 10px)}
+.wall{border-bottom:1px solid var(--line);min-height:34px}
+.wlab{font-size:10px;font-weight:700;color:var(--mut);padding:8px 4px;text-align:right}
+.wad{display:flex;flex-direction:column;gap:3px;padding:4px 2px;border-left:1px solid var(--line);min-width:0}
+.wad .adb{font-size:11px;padding:3px 6px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.wad .adb.rem{background:#fff;border:1.5px dashed #c9d3e6;display:flex;gap:4px;align-items:center}
+.wad .adb .pchk{width:14px;height:14px;border-radius:4px;flex:none}
+.wtl{border-radius:0 0 var(--r) var(--r);box-shadow:none;overflow-y:auto;overflow-x:hidden}
+.whr{height:var(--H);border-top:1px solid var(--line);position:relative}
+.whr:first-child{border-top:0}
+.whr span{font-size:10.5px;font-weight:700;color:var(--mut);text-align:right;padding-right:6px;transform:translateY(-7px)}
+.whr:first-child span{transform:none}
+.whr i{border-left:1px solid var(--line);cursor:pointer}
+.whr i:hover{background:#f7f9fe}
+.wtl .tev{padding:3px 5px;font-size:11px}
+.wtl .tev b{font-size:11px}
+.wtl .tev small{font-size:10px}
+.calnav{text-transform:none}.calnav span::first-letter{text-transform:uppercase}.calnav span{display:inline-block}

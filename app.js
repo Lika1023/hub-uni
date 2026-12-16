@@ -189,14 +189,14 @@ function viewCalendrier() {
   } else if (ui.cal === 'semaine') {
     const s = monday(d), ws = sessionWeek(s);
     label = `${fmt(s)} au ${fmt(addDays(s, 6))}${ws ? ` · sem. ${ws}` : ''}`;
-    body = weekGrid(s);
+    body = weekTimeline(s);
   } else {
     label = fmtLong(d);
     body = dayTimeline(d);
   }
   const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
 
-  h += ui.cal === 'jour' ? `<div>${seg}${nav}${body}</div>` : `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
+  h += ui.cal !== 'mois' ? `<div>${seg}${nav}${body}</div>` : `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
 
@@ -702,7 +702,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '14';
+const APP_VERSION = '15';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
