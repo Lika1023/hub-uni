@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.3.2
+// @version      1.3.3
 // @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -16,6 +16,7 @@
 (function () {
   'use strict';
 
+  const VERSION = '1.3.3';
   // ---------- Config ----------
   const CFG_KEY = 'hubuni.cfg';
   const cfg = () => Object.assign({ owner: 'Lika1023', repo: 'hub-uni-data', token: '' }, GM_getValue(CFG_KEY, {}));
@@ -251,7 +252,7 @@
     } catch (e) { msg = '⚠️ ' + e.message; }
     if (j.errs.length) msg += ` · non lus : ${j.errs.join(', ')}`;
     if (!j.all.length && j.counts) msg += ` [${j.counts.join(' ')}]`;
-    banner(msg);
+    banner(msg + ` · v${VERSION}`);
     setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 12000);
     return false;
   }
@@ -325,7 +326,7 @@
         return `✓ ${items.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`;
       });
     } else if (/^\/mon-espace\//.test(p)) {
-      button(`🔄 Synchroniser ${currentSession() || 'tous les cours'}`, async () => { startJob(); return 'Lecture des cours…'; });
+      button(`🔄 Synchroniser ${currentSession() || 'tous les cours'} · v${VERSION}`, async () => { startJob(); return 'Lecture des cours…'; });
     } else {
       document.getElementById('hubuni-btn')?.remove();
     }
