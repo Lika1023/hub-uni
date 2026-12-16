@@ -365,7 +365,10 @@ function viewReglages() {
 
     <div class="panel"><h3>👤 Profil et session</h3>
     <div class="row"><div><label>Prénom affiché</label><input id="sName" value="${esc(s.name)}"></div>
-    <div style="flex:0 0 110px"><label>Mascotte</label><input id="sMasc" value="${esc(s.mascot || '🐳')}" maxlength="4"></div></div>
+    <div style="flex:0 0 110px"><label>Mascotte (émoji)</label><input id="sMasc" value="${esc(s.mascot || '🐳')}" maxlength="4"></div></div>
+    <label>Image de mascotte</label><div class="mascrow"><div class="mmasc" style="display:grid!important">${mascot()}</div>
+    <label class="btn ghost" style="margin:0;font-size:14px">Choisir une image<input id="mascFile" type="file" accept="image/*" hidden></label>
+    ${s.mascotImg ? '<button class="btn ghost" data-act="delMascot">Retirer</button>' : ''}</div>
     <div class="row"><div><label>Début (lundi sem. 1)</label><input id="sStart" type="date" value="${esc(s.sessionStart)}"></div>
     <div><label>Nb de semaines</label><input id="sWeeks" type="number" min="1" max="20" value="${esc(s.sessionWeeks)}"></div></div>
     <label>Congés (AAAA-MM-JJ, séparés par des virgules)</label><textarea id="sOff" rows="2">${esc((s.offDays || []).join(', '))}</textarea>
@@ -425,7 +428,7 @@ function render() {
     el.value = ui.session;
   }
   const n = data.settings.name || '';
-  $('#sideMasc').textContent = mascot(); $('#sideHello').textContent = `Salut ${n} ! 👋`;
+  $('#sideMasc').innerHTML = mascot(); $('#sideHello').textContent = `Salut ${n} ! 👋`;
   renderPomo(); checkReminders();
   saveUi();
 }

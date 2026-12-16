@@ -5,7 +5,23 @@
 const DOW_UP = ['LUN', 'MAR', 'MER', 'JEU', 'VEN', 'SAM', 'DIM'];
 const DOW_SHORT = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
 const dowOf = (d) => (d.getDay() + 6) % 7;
-const mascot = () => data.settings.mascot || '🐳';
+const mascot = () => (data.settings.mascotImg && /^data:image\//.test(data.settings.mascotImg) ? `<img class="mimg" src="${data.settings.mascotImg}" alt="">` : esc(data.settings.mascot || '🐳'));
+
+// Image de mascotte : recadrée en carré 256 px (JPEG), gardée dans les données privées synchronisées
+function readMascot(file) {
+  if (!file || !file.type.startsWith('image/')) return toast('Choisis une image');
+  const img = new Image(), url = URL.createObjectURL(file);
+  img.onload = () => {
+    const S = 256, c = document.createElement('canvas'); c.width = c.height = S;
+    const k = Math.min(img.width, img.height), x = (img.width - k) / 2, y = (img.height - k) / 2;
+    const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, S, S); g.drawImage(img, x, y, k, k, 0, 0, S, S);
+    URL.revokeObjectURL(url);
+    data.settings = { ...data.settings, mascotImg: c.toDataURL('image/jpeg', 0.85), updatedAt: now() };
+    toast('Mascotte mise à jour'); touch();
+  };
+  img.onerror = () => toast('Image illisible');
+  img.src = url;
+}
 const shortProf = (p) => { if (!p) return ''; const w = p.trim().split(/\s+/); return w.length > 1 ? `${w[0][0]}. ${w.slice(1).join(' ')}` : p; };
 const hm = (min) => (min >= 60 ? `${Math.floor(min / 60)} h ${pad(min % 60)}` : `${min} min`);
 
@@ -362,6 +378,7 @@ function extraClick(t, d) {
     case 'notifs': openNotifs(); return true;
     case 'notifOn': askNotif(); return true;
     case 'add': openItem(); return true;
+    case 'delMascot': { const s = { ...data.settings, updatedAt: now() }; delete s.mascotImg; data.settings = s; touch(); return true; }
     case 'pomoGo': case 'pomoReset': pomoAct(d.act); return true;
     case 'saveScale': {
       const sc = scale().map((x, k) => [x[0], Number(document.querySelector(`[data-scale="${k}"]`).value) || 0, x[2]]);
@@ -382,6 +399,7 @@ function extraChange(el) {
     if (d.target) c.target = el.value; else c.credits = Number(el.value) || 0;
     c.updatedAt = now(); touch(); return true;
   }
+  if (el.id === 'mascFile') { readMascot(el.files[0]); return true; }
   if (d.pomocourse !== undefined) { pomo.courseId = el.value; savePomo(); renderPomo(); return true; }
   return false;
 }
