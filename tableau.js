@@ -35,6 +35,25 @@ function persoLabel(i) {
   return i.due ? rel(i).txt : '';
 }
 
+// ---------- Couleurs des cours dans les menus déroulants ----------
+// Pastille émoji la plus proche (iPhone n'affiche pas les couleurs d'options) + couleur réelle sur ordi
+function colorDot(hex) {
+  const n = parseInt((hex || '#888').slice(1), 16), r = (n >> 16) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, dl = mx - mn;
+  if (dl < 0.12) return l > 0.6 ? '⚪' : '⚫';
+  let h = mx === r ? ((g - b) / dl) % 6 : mx === g ? (b - r) / dl + 2 : (r - g) / dl + 4; h = (h * 60 + 360) % 360;
+  if (h < 15 || h >= 345) return '🔴';
+  if (h < 45) return l < 0.4 ? '🟤' : '🟠';
+  if (h < 70) return '🟡';
+  if (h < 165) return '🟢';
+  if (h < 255) return '🔵';
+  if (h < 300) return '🟣';
+  return '🩷';
+}
+function courseOptions(sel, none) {
+  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${colorDot(c.color)} ${esc(c.code)}${none ? ' · ' + esc(c.name) : ''}</option>`).join('');
+}
+
 // ---------- Tableau de bord ----------
 function viewAccueil() {
   const t = today(), s = monday(t), e = addDays(s, 6), w = sessionWeek(t);
@@ -170,6 +189,52 @@ function miniCal() {
     ${next ? `<p class="mnext">${calIcon(next)} ${esc(fmt(parse(next.start)))} · ${esc(next.label)}</p>` : ''}</div>`;
 }
 
+// ---------- Vue Jour : heure par heure, rappels intégrés (style Calendrier Apple) ----------
+const HOUR = 56;
+const toMin = (hhmm) => { const [h, m] = String(hhmm).split(':').map(Number); return h * 60 + (m || 0); };
+// Fin d'un examen : « de 10 h 30 à 12 h 20 » dans le texte Brio
+function endMin(i, start) {
+  const m = (i.notes || '').replace(/ /g, ' ').match(/de\s+(\d{1,2})\s*h\s*(\d{2})?\s+à\s+(\d{1,2})\s*h\s*(\d{2})?/i);
+  if (m && toMin(`${m[1]}:${m[2] || 0}`) === start) return toMin(`${m[3]}:${m[4] || 0}`);
+  return start + (i.type === 'remise' || i.type === 'perso' ? 30 : 60);
+}
+function dayTimeline(d) {
+  const s = ymd(d), all = onDay(s);
+  // Rappels perso avec heure de rappel ce jour-là, même si l'échéance est un autre jour
+  const remOnly = live().filter((i) => i.remind && i.remind.slice(0, 10) === s && i.due !== s);
+  const timeOf = (i) => (i.remind && i.remind.slice(0, 10) === s ? i.remind.slice(11, 16) : i.time);
+  const items = [...all, ...remOnly];
+  const timed = items.filter((i) => timeOf(i)).map((i) => { const st = toMin(timeOf(i)); return { i, st, en: Math.max(st + 25, i.type === 'perso' ? st + 30 : endMin(i, st)) }; }).sort((a, b) => a.st - b.st);
+  // Colonnes pour les chevauchements
+  const lanes = [];
+  for (const e of timed) { let k = lanes.findIndex((end) => end <= e.st); if (k < 0) { k = lanes.length; lanes.push(0); } lanes[k] = e.en; e.lane = k; }
+  const nl = Math.max(1, lanes.length);
+  const allDay = items.filter((i) => !timeOf(i) && i.type !== 'perso');
+  const rem = items.filter((i) => !timeOf(i) && i.type === 'perso');
+  const cal = calEntries(s);
+  let h = '<div class="dayv">';
+  h += `<div class="dtop">${cal.map((e) => `<div class="adb cal">${calIcon(e)} ${esc(e.label)}</div>`).join('')}
+    ${allDay.map((i) => `<div class="adb ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}"><button class="chk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>${ic(i.type)} ${esc(i.title)}${course(i.courseId) ? ` <small>${esc(course(i.courseId).code)}</small>` : ''}</div>`).join('')}
+    <div class="remh"><b>🔔 Rappels</b><button class="plus" data-act="addPerso" aria-label="Ajouter un rappel">+</button></div>
+    ${rem.length ? rem.map((i) => `<div class="remr ${i.done ? 'done' : ''}" data-edit="${i.id}"><button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button><span>${esc(i.title)}</span><small>${esc(persoLabel(i))}</small></div>`).join('') : '<div class="empty" style="padding:4px 2px">Aucun rappel sans heure.</div>'}</div>`;
+  h += `<div class="tl" id="tl" style="--H:${HOUR}px">`;
+  for (let k = 0; k < 24; k++) h += `<div class="hr" data-slot="${s}T${pad(k)}:00"><span>${pad(k)}:00</span></div>`;
+  for (const e of timed) {
+    const top = (e.st / 60) * HOUR, ht = Math.max(e.i.type === 'perso' ? 26 : 44, ((e.en - e.st) / 60) * HOUR - 2), i = e.i, isRem = i.type === 'perso';
+    h += `<div class="tev ${isRem ? 'rem' : ''} ${i.done ? 'done' : ''}" style="--c:${colorOf(i)};top:${top}px;height:${ht}px;left:calc(58px + (100% - 62px) * ${e.lane / nl});width:calc((100% - 62px) / ${nl} - 4px)" data-edit="${i.id}">
+      ${isRem ? `<button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>` : ''}<div><b>${isRem ? '' : ic(i.type) + ' '}${esc(i.title)}</b><small>${esc(timeOf(i))}${!isRem && e.en > e.st + 30 ? ' à ' + pad(Math.floor(e.en / 60)) + ':' + pad(e.en % 60) : ''}${course(i.courseId) ? ' · ' + esc(course(i.courseId).code) : ''}</small></div></div>`;
+  }
+  if (s === ymd(today())) { const n = new Date(); h += `<div class="nowl" style="top:${((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR}px"></div>`; }
+  return h + '</div></div>';
+}
+function afterRender() {
+  const tl = document.getElementById('tl');
+  if (!tl) return;
+  const first = tl.querySelector('.tev'), n = new Date();
+  const target = ui.sel && ui.sel !== ymd(today()) ? (first ? first.offsetTop - HOUR : 7 * HOUR) : Math.max(0, (n.getHours() - 1) * HOUR);
+  tl.scrollTop = Math.min(target, 7 * HOUR + (first ? first.offsetTop : 0));
+}
+
 // ---------- Tâches perso ----------
 function viewPerso() {
   const t = today(), tS = ymd(t), end = addDays(monday(t), 6);
@@ -237,6 +302,7 @@ function viewNotes() {
 
 // ---------- Pomodoro ----------
 const POMO = { focus: 25, pause: 5 };
+const pDur = (m) => (m === 'focus' ? Number(pomo.fm) || POMO.focus : Number(pomo.pm) || POMO.pause);
 let pomo = { mode: 'focus', left: POMO.focus * 60, running: false, endAt: 0, courseId: '' };
 try { Object.assign(pomo, JSON.parse(localStorage.getItem('hubuni.pomo')) || {}); } catch { /* état neuf */ }
 const savePomo = () => localStorage.setItem('hubuni.pomo', JSON.stringify(pomo));
@@ -255,7 +321,9 @@ function pomoHtml() {
   const l = pomoLeft(), c = course(pomo.courseId), wk = studyWeek(pomo.courseId);
   return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? '🍅' : '☕'}</div>
     <b class="ptime">${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}</b>
-    <select data-pomocourse aria-label="Cours"><option value="">Tous les cours</option>${activeCourses().map((x) => `<option value="${x.id}" ${x.id === pomo.courseId ? 'selected' : ''}>${esc(x.code)}</option>`).join('')}</select>
+    <select data-pomocourse aria-label="Cours" class="csel">${'<option value="">Tous les cours</option>' + courseOptions(pomo.courseId)}</select>
+    <div class="pdur"><label>Focus<select data-pomomin="fm" ${pomo.running ? 'disabled' : ''}>${[15, 20, 25, 30, 40, 45, 50, 60, 75, 90, 120].map((m) => `<option value="${m}" ${m === pDur('focus') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label>
+    <label>Pause<select data-pomomin="pm" ${pomo.running ? 'disabled' : ''}>${[5, 10, 15, 20, 30].map((m) => `<option value="${m}" ${m === pDur('pause') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label></div>
     <small>${esc(c ? c.code : 'Total')} · ${hm(wk)} cette sem.</small>
     <div class="pbtns"><button class="btn" data-act="pomoGo">${pomo.running ? 'Pause' : 'Démarrer'}</button><button class="btn ghost" data-act="pomoReset" aria-label="Réinitialiser">↺</button></div></div>`;
 }
@@ -265,8 +333,8 @@ function pomoAct(a) {
     if (pomo.running) { pomo.left = pomoLeft(); pomo.running = false; }
     else { pomo.running = true; pomo.endAt = Date.now() + pomo.left * 1000; }
   } else if (a === 'pomoReset') {
-    if (pomo.mode === 'focus') logStudy(Math.floor((POMO.focus * 60 - pomoLeft()) / 60));
-    pomo.mode = 'focus'; pomo.running = false; pomo.left = POMO.focus * 60;
+    if (pomo.mode === 'focus') logStudy(Math.floor((pDur('focus') * 60 - pomoLeft()) / 60));
+    pomo.mode = 'focus'; pomo.running = false; pomo.left = pDur('focus') * 60;
   }
   savePomo(); renderPomo();
 }
@@ -275,9 +343,9 @@ setInterval(() => {
   const l = pomoLeft();
   document.querySelectorAll('.ptime').forEach((el) => (el.textContent = `${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}`));
   if (l > 0) return;
-  if (pomo.mode === 'focus') { logStudy(POMO.focus); notify('🍅 Focus terminé', 'Prends 5 minutes de pause.'); pomo.mode = 'pause'; }
-  else { notify('☕ Pause terminée', 'On repart pour 25 minutes ?'); pomo.mode = 'focus'; }
-  pomo.running = false; pomo.left = POMO[pomo.mode] * 60; savePomo(); renderPomo();
+  if (pomo.mode === 'focus') { logStudy(pDur('focus')); notify('🍅 Focus terminé', `Prends ${pDur('pause')} minutes de pause.`); pomo.mode = 'pause'; }
+  else { notify('☕ Pause terminée', `On repart pour ${pDur('focus')} minutes ?`); pomo.mode = 'focus'; }
+  pomo.running = false; pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo();
 }, 1000);
 
 // ---------- Notifications ----------
@@ -366,6 +434,7 @@ function extraClick(t, d) {
   if (d.mini) { const b = ui.mini ? parse(ui.mini) : today(); ui.mini = ymd(new Date(b.getFullYear(), b.getMonth() + Number(d.mini), 1)); render(); return true; }
   if (d.mday) { ui.tab = 'calendrier'; ui.cal = 'jour'; ui.sel = d.mday; window.scrollTo(0, 0); render(); return true; }
   if (d.calgo) { ui.tab = 'calendrier'; ui.cal = d.calgo; window.scrollTo(0, 0); render(); return true; }
+  if (d.slot) { openItem(null, { due: d.slot.split('T')[0], time: d.slot.split('T')[1], type: 'perso', courseId: '' }); return true; }
   if (d.week) { ui.tab = 'calendrier'; ui.cal = 'semaine'; ui.sel = d.week; window.scrollTo(0, 0); render(); return true; }
   switch (d.act) {
     case 'search': openSearch(); return true;
@@ -389,5 +458,6 @@ function extraChange(el) {
   }
   if (el.id === 'mascFile') { readMascot(el.files[0]); return true; }
   if (d.pomocourse !== undefined) { pomo.courseId = el.value; savePomo(); renderPomo(); return true; }
+  if (d.pomomin) { pomo[d.pomomin] = Number(el.value); if (!pomo.running) pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo(); return true; }
   return false;
 }

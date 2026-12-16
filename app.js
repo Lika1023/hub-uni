@@ -192,12 +192,11 @@ function viewCalendrier() {
     body = weekGrid(s);
   } else {
     label = fmtLong(d);
-    const l = onDay(ymd(d));
-    body = `<div class="list">${l.length ? l.map((i) => itemRow(i, { noDue: true })).join('') : `<div class="empty">${isOff(ymd(d)) ? 'Congé 🌴' : 'Rien de prévu'}</div>`}</div>`;
+    body = dayTimeline(d);
   }
   const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
 
-  h += `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
+  h += ui.cal === 'jour' ? `<div>${seg}${nav}${body}</div>` : `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
 
@@ -412,6 +411,7 @@ function render() {
   const views = { accueil: viewAccueil, calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, perso: viewPerso, notes: viewNotes, reglages: viewReglages };
   if (!views[ui.tab]) ui.tab = 'accueil';
   $('#view').innerHTML = views[ui.tab]();
+  afterRender();
   document.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === ui.tab));
   $('#fab').style.display = ui.tab === 'reglages' ? 'none' : '';
   const ss = sessions();
@@ -435,7 +435,7 @@ function openItem(id, preset = {}) {
   form.innerHTML = `<h3>${ex ? 'Modifier' : 'Ajouter'}</h3>
     <label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…">
     <div class="row"><div><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, ic(k) + ' ' + v.label])), it.type)}</select></div>
-    <div><label>Cours</label><select name="courseId">${opts(courses, it.courseId || '')}</select></div></div>
+    <div><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div></div>
     <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
     <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
     <div class="row"><div><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
@@ -446,6 +446,7 @@ function openItem(id, preset = {}) {
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn" value="ok">Enregistrer</button></div>`;
+  form.onchange = (e) => { if (e.target.name === 'courseId') e.target.style.setProperty('--c', (course(e.target.value) || {}).color || '#8b95a7'); };
   form.onsubmit = (e) => {
     e.preventDefault();
     const f = new FormData(form);
