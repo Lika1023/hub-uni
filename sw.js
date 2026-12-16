@@ -1,6 +1,6 @@
 // Cache de l'app (hors ligne). Changer VERSION à chaque mise à jour.
-const VERSION = 'hubuni-v6';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'calendrier.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'brio.user.js'];
+const VERSION = 'hubuni-v7';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'calendrier.js', 'tableau.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'brio.user.js'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION).map((k) => caches.delete(k)))));

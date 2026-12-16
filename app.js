@@ -37,7 +37,8 @@ const ICONS = {
   restants: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></svg>',
   reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
 };
-const TABS = [['calendrier', 'calendrier'], ['cours', 'cours'], ['restants', 'évaluations'], ['reglages', 'réglages']];
+// [clé, libellé, émoji, libellé court iPhone (si dans la barre du bas)]
+const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes et cote', '📊'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
 
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
@@ -48,13 +49,13 @@ function migrate() {
   for (const c of data.courses) if (!c.session && ['gin3220', 'bio1910', 'gif1003', 'gin3200'].includes(c.id)) c.session = 'H27';
 }
 let cfg = load(LS_CFG) || { owner: 'Lika1023', repo: 'hub-uni-data', token: '' };
-let ui = Object.assign({ tab: 'calendrier', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
+let ui = Object.assign({ tab: 'accueil', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
 ui.sel = null; ui.courseId = null;
 
 function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
 function saveLocal() { localStorage.setItem(LS_DATA, JSON.stringify(data)); }
 function saveCfg() { localStorage.setItem(LS_CFG, JSON.stringify(cfg)); }
-function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter, session: ui.session })); }
+function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter, session: ui.session, dash: ui.dash })); }
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const now = () => Date.now();
 const $ = (s) => document.querySelector(s);
@@ -92,7 +93,8 @@ function sessionWeek(d) {
 // Calendrier universitaire : { start, end, label, kind: 'conge' | 'date' }
 const calEntries = (s) => (data.settings.calendar || []).filter((e) => s >= e.start && s <= (e.end || e.start));
 const isOff = (s) => (data.settings.offDays || []).includes(s) || calEntries(s).some((e) => e.kind === 'conge');
-const calIcon = (e) => (e.kind === 'conge' ? '🌴' : '📌');
+const CAL_EMO = [[/rel[aâ]che|lecture/i, '🏖️'], [/p[aâ]ques/i, '🐣'], [/no[eë]l|f[eê]tes/i, '🎄'], [/fin des examens|examens/i, '📝'], [/fin des cours|derni/i, '🏁'], [/d[ée]but|rentr/i, '🎒'], [/inscri|modif|abandon/i, '✍️'], [/paiement|frais|factur/i, '💳']];
+const calIcon = (e) => (CAL_EMO.find(([r]) => r.test(e.label || '')) || [0, e.kind === 'conge' ? '🌴' : '📌'])[1];
 
 // ---------- Accès données ----------
 const ic = (t) => (data.settings.icons || {})[t] || TYPES[t]?.icon || '•';
@@ -132,6 +134,7 @@ function toggleDone(id) {
   const it = data.items.find((x) => x.id === id);
   if (!it) return;
   it.done = !it.done;
+  it.doneAt = it.done ? now() : null;
   it.updatedAt = now();
   if (it.done && it.recur && it.recur !== 'none' && it.due && !it.spawned) {
     it.spawned = true;
@@ -156,7 +159,7 @@ function itemRow(i, opts = {}) {
     c && !opts.hideCourse ? `<span class="chip" style="--c:${c.color}">${esc(c.code)}</span>` : '',
     `<span>${ic(i.type) || ''} ${TYPES[i.type]?.label || ''}</span>`,
     i.weight ? `<span>${esc(i.weight)} %</span>` : '',
-    i.recur && i.recur !== 'none' ? '<span>🔁</span>' : '',
+    i.remind || (i.recur && i.recur !== 'none') ? `<span>${esc(persoLabel(i))}</span>` : '',
   ].join('');
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
     <button class="chk" data-toggle="${i.id}" aria-label="Terminé">${i.done ? '✓' : ''}</button>
@@ -176,8 +179,7 @@ function viewCalendrier() {
   const thisWeek = live().filter((i) => !i.done && i.due && parse(i.due) >= monday(t) && parse(i.due) <= addDays(monday(t), 6) && i.type !== 'perso').length;
   const late = live().filter((i) => !i.done && i.due && parse(i.due) < t).length;
   const sub = [w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : 'hors session', `${thisWeek} à remettre cette semaine`, late ? `<b style="color:var(--bad)">${late} en retard</b>` : ''].filter(Boolean).join(' · ');
-  let h = hello(`Bonjour, ${data.settings.name || ''} ☁️`, sub);
-  h += statsRow();
+  let h = hello('Calendrier', sub);
 
   const seg = `<div class="seg">${['mois', 'semaine', 'jour'].map((m) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${m}</button>`).join('')}</div>`;
   let label, body;
@@ -197,22 +199,6 @@ function viewCalendrier() {
 
   h += `<div class="grid2"><div>${seg}${nav}${body}</div><div class="stack">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
-}
-
-function statsRow() {
-  const t = today(), s = monday(t), e = addDays(s, 6);
-  const ev = live().filter((i) => i.type !== 'perso');
-  const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
-  const late = ev.filter((i) => !i.done && i.due && parse(i.due) < t);
-  const done = ev.filter((i) => i.done);
-  const nextEx = ev.filter((i) => !i.done && i.type === 'examen' && i.due && parse(i.due) >= t).sort(byDue)[0];
-  const card = (tone, icon, label, val, sub) => `<div class="kpi ${tone}"><div class="kic">${icon}</div><div><small>${label}</small><b>${val}</b><em>${sub}</em></div></div>`;
-  return `<div class="kpis">
-    ${card('blue', ic('remise'), 'Cette semaine', week.filter((i) => !i.done).length, `${week.filter((i) => i.done).length} déjà fait${week.filter((i) => i.done).length > 1 ? 's' : ''}`)}
-    ${card('pink', '⏰', 'En retard', late.length, late.length ? 'à rattraper' : 'rien en retard 🎉')}
-    ${card('green', '🏁', 'Terminées', done.length, `sur ${ev.length} évaluations`)}
-    ${card('amber', ic('examen'), 'Prochain examen', nextEx ? esc(rel(nextEx).txt) : '·', nextEx ? esc((course(nextEx.courseId) || {}).code || nextEx.title) : 'aucun à venir')}
-  </div>`;
 }
 
 function monthGrid(d) {
@@ -378,7 +364,8 @@ function viewReglages() {
     <div class="btns"><button class="btn" data-act="saveCfg">Enregistrer et synchroniser</button></div></div>
 
     <div class="panel"><h3>👤 Profil et session</h3>
-    <label>Prénom affiché</label><input id="sName" value="${esc(s.name)}">
+    <div class="row"><div><label>Prénom affiché</label><input id="sName" value="${esc(s.name)}"></div>
+    <div style="flex:0 0 110px"><label>Mascotte</label><input id="sMasc" value="${esc(s.mascot || '🐳')}" maxlength="4"></div></div>
     <div class="row"><div><label>Début (lundi sem. 1)</label><input id="sStart" type="date" value="${esc(s.sessionStart)}"></div>
     <div><label>Nb de semaines</label><input id="sWeeks" type="number" min="1" max="20" value="${esc(s.sessionWeeks)}"></div></div>
     <label>Congés (AAAA-MM-JJ, séparés par des virgules)</label><textarea id="sOff" rows="2">${esc((s.offDays || []).join(', '))}</textarea>
@@ -407,18 +394,19 @@ function viewReglages() {
 
 // ---------- Rendu ----------
 function shell() {
-  const navBtns = TABS.map(([k, l]) => `<button data-tab="${k}">${ICONS[k]}<span>${l}</span></button>`).join('');
+  const navBtns = TABS.map(([k, l, e]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${l}</span></button>`).join('');
+  const mobBtns = TABS.filter((x) => x[3]).map(([k, , e, m]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${m}</span></button>`).join('');
   document.body.innerHTML = `<div class="shell">
-    <aside class="side"><div class="me"><div class="bigav" id="sideInit"></div><b id="sideHello"></b><small>Content de te revoir</small></div>
-      <nav class="sidenav">${navBtns}</nav><div class="sp"></div>
-      <div class="breath">🌱<b>Prends des pauses,</b><small>reste positive ✨</small></div></aside>
+    <aside class="side"><div class="me"><div class="masc" id="sideMasc"></div><b id="sideHello"></b><small>Prête pour la semaine ?</small></div>
+      <select id="sessSel2" class="sess wide" aria-label="Session"></select>
+      <nav class="sidenav">${navBtns}</nav><div class="sp"></div><div id="pomoSide"></div></aside>
     <div class="main">
-      <header class="top"><div class="topl"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button><select id="sessSel" class="sess" aria-label="Session"></select></div>
-        <div class="who"><div style="text-align:right"><b id="whoName"></b>étudiante</div><div class="avatar" id="whoInit"></div></div></header>
+      <header class="top"><div class="topl"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button><select id="sessSel" class="sess mobsess" aria-label="Session"></select></div>
+        <div class="acts"><button data-act="search" title="Rechercher" aria-label="Rechercher">🔍</button><button data-act="notifs" title="Notifications" aria-label="Notifications">🔔<span id="nb" class="nb" hidden></span></button><button data-act="add" class="deskonly" title="Ajouter" aria-label="Ajouter">➕</button></div></header>
       <main id="view"></main>
     </div></div>
     <button id="fab" class="fab" aria-label="Ajouter">+</button>
-    <nav class="tabs">${navBtns}</nav>
+    <nav class="tabs">${mobBtns}</nav>
     <dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
     <div id="toast" class="toast"></div>`;
 }
@@ -426,17 +414,19 @@ function shell() {
 function render() {
   migrate();
   if (!ui.session || (ui.session !== 'all' && !sessions().includes(ui.session))) ui.session = sessions().includes('H27') ? 'H27' : (sessions()[0] ?? 'all');
-  const views = { calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, reglages: viewReglages };
-  if (!views[ui.tab]) ui.tab = 'calendrier';
+  const views = { accueil: viewAccueil, calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, perso: viewPerso, notes: viewNotes, reglages: viewReglages };
+  if (!views[ui.tab]) ui.tab = 'accueil';
   $('#view').innerHTML = views[ui.tab]();
   document.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === ui.tab));
   $('#fab').style.display = ui.tab === 'reglages' ? 'none' : '';
   const ss = sessions();
-  $('#sessSel').innerHTML = ss.map((c) => `<option value="${esc(c)}">${esc(sessLabel(c))}</option>`).join('') + '<option value="all">Toutes les sessions</option>';
-  $('#sessSel').value = ui.session;
+  for (const el of [$('#sessSel'), $('#sessSel2')]) {
+    el.innerHTML = ss.map((c) => `<option value="${esc(c)}">🗓️ ${esc(sessLabel(c))}</option>`).join('') + '<option value="all">🗓️ Toutes les sessions</option>';
+    el.value = ui.session;
+  }
   const n = data.settings.name || '';
-  $('#whoName').textContent = n; $('#whoInit').textContent = (n[0] || '?').toUpperCase();
-  $('#sideInit').textContent = (n[0] || '?').toUpperCase(); $('#sideHello').textContent = `Salut, ${n} 👋`;
+  $('#sideMasc').textContent = mascot(); $('#sideHello').textContent = `Salut ${n} ! 👋`;
+  renderPomo(); checkReminders();
   saveUi();
 }
 
@@ -455,6 +445,8 @@ function openItem(id, preset = {}) {
     <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
     <div class="row"><div><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
     <div><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div></div>
+    <div class="row"><div><label>Rappel (notification)</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
+    ${it.type !== 'perso' ? `<div><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
     <label>Notes</label><textarea name="notes" rows="3">${esc(it.notes)}</textarea>
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
@@ -462,7 +454,8 @@ function openItem(id, preset = {}) {
   form.onsubmit = (e) => {
     e.preventDefault();
     const f = new FormData(form);
-    for (const k of ['title', 'type', 'courseId', 'due', 'time', 'notes', 'recur']) it[k] = (f.get(k) || '').trim();
+    for (const k of ['title', 'type', 'courseId', 'due', 'time', 'notes', 'recur', 'remind']) it[k] = (f.get(k) || '').trim();
+    if (f.has('grade')) it.grade = f.get('grade') === '' ? '' : Number(f.get('grade'));
     it.weight = f.get('weight') ? Number(f.get('weight')) : '';
     if (!it.courseId) it.courseId = null;
     upsertItem(it); dlg.close(); touch();
@@ -484,7 +477,8 @@ function openCourse(id) {
     <div style="flex:0 0 90px"><label>Couleur</label><input name="color" type="color" value="${esc(c.color)}"></div></div>
     <label>Nom</label><input name="name" required value="${esc(c.name)}">
     <div class="row"><div><label>Enseignant·e</label><input name="prof" value="${esc(c.prof)}"></div>
-    <div style="flex:0 0 130px"><label>Session</label><input name="session" value="${esc(c.session || '')}" placeholder="H27" list="sessList" pattern="[HEAhea]\\d{2}" title="H27 = Hiver 2027, E27 = Été 2027, A26 = Automne 2026"></div></div>
+    <div style="flex:0 0 80px"><label>Crédits</label><input name="credits" type="number" min="0" max="12" value="${esc(c.credits ?? 3)}"></div>
+    <div style="flex:0 0 110px"><label>Session</label><input name="session" value="${esc(c.session || '')}" placeholder="H27" list="sessList" pattern="[HEAhea]\\d{2}" title="H27 = Hiver 2027, E27 = Été 2027, A26 = Automne 2026"></div></div>
     <datalist id="sessList">${sessions().filter(Boolean).map((x) => `<option value="${esc(x)}">${esc(sessLabel(x))}</option>`).join('')}</datalist>
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn">Enregistrer</button></div>`;
@@ -492,7 +486,7 @@ function openCourse(id) {
     e.preventDefault();
     const f = new FormData(form);
     for (const k of ['code', 'name', 'prof', 'color', 'session']) c[k] = (f.get(k) || '').trim();
-    c.session = c.session.toUpperCase();
+    c.session = c.session.toUpperCase(); c.credits = Number(f.get('credits')) || 0;
     c.updatedAt = now();
     const i = data.courses.findIndex((x) => x.id === c.id);
     if (i >= 0) data.courses[i] = c; else data.courses.push(c);
@@ -522,9 +516,11 @@ function bindEvents() {
   document.addEventListener('click', (e) => {
     const dlg = $('#dlg');
     if (e.target.closest('.swatch')) return;
-    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act]');
+    if (e.target.closest('select,input:not([type=checkbox])')) return;
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
+    if (!d.toggle && !d.edit && extraClick(t, d)) { e.preventDefault(); return; }
     if (d.toggle) { e.stopPropagation(); if (t.tagName !== 'INPUT') e.preventDefault(); return toggleDone(d.toggle); }
     if (d.edit) { e.preventDefault(); return openItem(d.edit); }
     if (d.tab) { ui.tab = d.tab; ui.courseId = null; window.scrollTo(0, 0); return render(); }
@@ -546,6 +542,7 @@ function bindEvents() {
         data.settings = {
           ...data.settings,
           name: $('#sName').value.trim(),
+          mascot: $('#sMasc').value.trim() || '🐳',
           sessionStart: $('#sStart').value,
           sessionWeeks: Number($('#sWeeks').value) || 15,
           offDays: $('#sOff').value.split(/[\s,;]+/).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x)),
@@ -571,6 +568,7 @@ function bindEvents() {
     }
   });
   document.addEventListener('change', (e) => {
+    if (extraChange(e.target)) return;
     if (e.target.id === 'imp') importJson(e.target.files[0]);
     if (e.target.id === 'calPdf' && e.target.files[0]) importCalendarPdf(e.target.files[0]);
     if (e.target.dataset.colorfor) {
@@ -578,9 +576,9 @@ function bindEvents() {
       if (c) { c.color = e.target.value; c.updatedAt = now(); touch(); }
     }
   });
-  $('#fab').onclick = () => openItem();
+  $('#fab').onclick = () => (ui.tab === 'perso' ? openItem(null, { type: 'perso', courseId: '', due: ymd(today()) }) : openItem());
   $('#syncBtn').onclick = () => sync(true);
-  $('#sessSel').onchange = (e) => { ui.session = e.target.value; ui.courseId = null; render(); };
+  $('#sessSel').onchange = $('#sessSel2').onchange = (e) => { ui.session = e.target.value; ui.courseId = null; render(); };
 }
 
 async function importCalendarPdf(file) {
@@ -639,6 +637,7 @@ function merge(local, remote) {
     settings: (remote.settings?.updatedAt || 0) > (local.settings?.updatedAt || 0) ? remote.settings : local.settings,
     courses: mergeList(local.courses, remote.courses),
     items: mergeList(local.items, remote.items),
+    study: mergeList(local.study, remote.study),
   };
 }
 
