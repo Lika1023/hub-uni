@@ -525,3 +525,34 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .newsi b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.3}
 
 .newsh .seg button{text-transform:none}
+
+/* Sport */
+.newsh .seg{flex-wrap:wrap}
+.spg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin-bottom:12px}
+.spc{background:#fff;border-radius:18px;padding:14px;box-shadow:var(--sh2);display:flex;flex-direction:column;gap:4px;min-width:0}
+.spc.big{background:linear-gradient(135deg,#eaf0ff,#f6f8ff)}
+.spc .lbl{font-size:11.5px;font-weight:800;color:var(--acc);margin-bottom:4px}
+.spc .lbl i{color:var(--mut);font-style:normal;font-weight:600}
+.spc .when{font-size:16px;font-weight:800}
+.vs{display:flex;align-items:center;justify-content:space-around;gap:8px;margin:4px 0 6px}
+.vs>span{font-weight:800;color:var(--mut)}
+.tm{display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.tm img{width:46px;height:46px}
+.tm b{font-size:14px}
+.tm small{font-size:11px;color:var(--mut)}
+.tv{display:inline-block;margin-top:6px;background:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;color:var(--navy);align-self:flex-start}
+.res{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:13px;text-decoration:none;color:var(--txt)}
+.res:first-of-type{border-top:0}
+.res .op{flex:1;min-width:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.res small{color:var(--mut);font-size:11.5px;white-space:nowrap}
+.res a{font-size:11.5px;font-weight:800;color:var(--acc);text-decoration:none;white-space:nowrap}
+.res .tvs{font-size:11px;color:var(--mut);font-weight:700;max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.res .sc{font-weight:800;font-variant-numeric:tabular-nums}
+.res .sc.live{color:var(--bad)}
+.wl{width:24px;height:24px;flex:none;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:800;background:#eef2f8;color:var(--navy)}
+.res.w .wl{background:#e7f8f0;color:#1f8a5c}
+.res.l .wl{background:#ffe9ec;color:#c63b4c}
+.wl.p1{background:#fff2c6;color:#9a6b00}.wl.p2{background:#eef1f5}.wl.p3{background:#f8e5d6;color:#8a4b1f}
+.res .op{flex:0 1 auto;min-width:58px}
+.res small{flex:1;text-align:right;overflow:hidden;text-overflow:ellipsis}
+.res .sc{white-space:nowrap}

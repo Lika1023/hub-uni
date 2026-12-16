@@ -274,13 +274,69 @@ async function loadNews(force) {
   try { const r = await fetch('news.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) { news = { ...(await r.json()), at: Date.now() }; if (ui.tab === 'accueil' && !$('#dlg').open) render(); } } catch { /* hors ligne */ }
 }
 function ago(ts) { const m = Math.round((Date.now() - ts) / 60000); return m < 60 ? `il y a ${Math.max(1, m)} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : fmt(new Date(ts)); }
-function newsBox() {
-  const cats = [...new Set(news.items.map((n) => n.cat))], f = ui.newsCat || 'Tout';
-  const l = news.items.filter((n) => f === 'Tout' || n.cat === f).slice(0, 6);
-  return `<div class="newsh"><h2>📰 Actualité du jour</h2><div class="seg sm">${['Tout', ...cats].map((c) => `<button data-newscat="${esc(c)}" class="${f === c ? 'on' : ''}">${esc(c)}</button>`).join('')}</div></div>
-    ${l.length ? `<div class="news">${l.map((n) => `<a class="newsi" href="${esc(n.link)}" target="_blank" rel="noopener">${n.img ? `<img src="${esc(n.img)}" alt="" loading="lazy">` : ''}<div><small>${esc(n.cat)} · ${esc(n.ts ? ago(n.ts) : '')}</small><b>${esc(n.title)}</b></div></a>`).join('')}</div>` : '<div class="panel"><p>Les nouvelles arrivent bientôt (mises à jour aux 2 heures).</p></div>'}`;
+let sports = null;
+async function loadSports() {
+  try { const r = await fetch('sports.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) { sports = await r.json(); if (ui.tab === 'accueil' && !$('#dlg').open) render(); } } catch { /* hors ligne */ }
 }
-setInterval(() => loadNews(), 30 * 60 * 1000);
+const DOWL = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
+function when(iso) {
+  const d = new Date(iso), t = today(), n = diffDays(new Date(d.getFullYear(), d.getMonth(), d.getDate()), t);
+  const day = n === 0 ? "aujourd'hui" : n === 1 ? 'demain' : n === -1 ? 'hier' : `${DOWL[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]}`;
+  return `${day} ${pad(d.getHours())} h ${pad(d.getMinutes())}`;
+}
+const inDays = (iso) => { const d = new Date(iso); return diffDays(new Date(d.getFullYear(), d.getMonth(), d.getDate()), today()); };
+function newsList(l, n = 6) {
+  return l && l.length ? `<div class="news">${l.slice(0, n).map((x) => `<a class="newsi" href="${esc(x.link)}" target="_blank" rel="noopener">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy">` : ''}<div><small>${esc(x.cat || x.src || '')}${x.ts ? ' · ' + esc(ago(x.ts)) : ''}</small><b>${esc(x.title)}</b></div></a>`).join('')}</div>` : '<div class="panel"><p>Les nouvelles arrivent bientôt (mises à jour aux 2 heures).</p></div>';
+}
+const tvChips = (l, note) => (l && l.length ? `<span class="tv">📺 ${l.map(esc).join(', ')}${note ? ` <i>${note}</i>` : ''}</span>` : '');
+function teamBox(t) { return `<div class="tm">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : ''}<b>${esc(t.abbrev || '')}</b><small>${esc(t.name || '')}</small></div>`; }
+
+function habPane() {
+  const h = sports?.hab; if (!h) return newsList([]);
+  const nx = h.next[0], rec = h.record;
+  let o = '<div class="spg">';
+  if (nx) o += `<div class="spc big"><small class="lbl">Prochain match${inDays(nx.start) >= 0 ? ` · dans ${inDays(nx.start) === 0 ? "quelques heures" : inDays(nx.start) + ' j'}` : ''}</small>
+    <div class="vs">${teamBox(nx.away)}<span>@</span>${teamBox(nx.home)}</div><b class="when">${esc(when(nx.start))}</b>${tvChips(nx.tv)}
+    <a class="more" href="${esc(nx.link)}" target="_blank" rel="noopener">Centre du match ›</a></div>`;
+  o += `<div class="spc"><small class="lbl">Derniers matchs${rec ? ` · fiche ${rec.w}-${rec.l}-${rec.otl} (${rec.pts} pts)` : ''}</small>
+    ${h.last.map((g) => { const me = g.home.abbrev === 'MTL' ? g.home : g.away, op = g.home.abbrev === 'MTL' ? g.away : g.home, win = me.score > op.score;
+      return `<div class="res ${win ? 'w' : 'l'}"><span class="wl">${win ? 'V' : g.period && g.period !== 'REG' ? 'DP' : 'D'}</span><span class="sc">${me.score}-${op.score}</span><span class="op">${g.home.abbrev === 'MTL' ? 'vs' : '@'} ${esc(op.abbrev)}${g.period && g.period !== 'REG' ? ` (${esc(g.period === 'OT' ? 'prol.' : 'TB')})` : ''}</span><small>${esc(when(g.start).replace(/ \d+ h \d+$/, ''))}</small>
+        ${g.recap ? `<a href="${esc(g.recap)}" target="_blank" rel="noopener">▶ Résumé</a>` : `<a href="${esc(g.link)}" target="_blank" rel="noopener">Sommaire</a>`}</div>`; }).join('')}</div>`;
+  o += `<div class="spc"><small class="lbl">À venir</small>${h.next.slice(1, 6).map((g) => { const home = g.home.abbrev === 'MTL', op = home ? g.away : g.home;
+      return `<div class="res"><span class="op">${home ? 'vs' : '@'} ${esc(op.abbrev)}</span><small>${esc(when(g.start))}</small><span class="tvs">${esc(g.tv.join(', '))}</span></div>`; }).join('')}</div>`;
+  return o + '</div>' + newsList(sports.news?.hockey);
+}
+function f1Pane() {
+  const f = sports?.f1 || {};
+  let o = '<div class="spg">';
+  if (f.next) {
+    const S = { FirstPractice: 'Essais 1', SecondPractice: 'Essais 2', ThirdPractice: 'Essais 3', SprintQualifying: 'Qualif. sprint', Sprint: 'Sprint', Qualifying: 'Qualifications' };
+    o += `<div class="spc big"><small class="lbl">Prochain Grand Prix · manche ${esc(f.next.round)}</small><b class="when">🏁 ${esc(f.next.name)}</b><small>${esc(f.next.place)}</small>
+      ${Object.entries(f.next.sessions || {}).sort((a, b) => a[1].localeCompare(b[1])).map(([k, v]) => `<div class="res"><span class="op">${esc(S[k] || k)}</span><small>${esc(when(v))}</small></div>`).join('')}
+      <div class="res"><span class="op"><b>Course</b></span><small><b>${esc(when(f.next.start))}</b></small></div></div>`;
+  } else o += '<div class="spc big"><small class="lbl">Prochain Grand Prix</small><b class="when">🏁 Saison terminée</b><small>Le calendrier de la prochaine saison s’affichera dès sa publication.</small></div>';
+  if (f.last) o += `<div class="spc"><small class="lbl">Dernier GP · ${esc(f.last.name)}</small>${f.last.podium.map((p) => `<div class="res"><span class="wl p${p.pos}">${p.pos}</span><span class="op">${esc(p.driver)}</span><small>${esc(p.team)}</small></div>`).join('')}</div>`;
+  if (f.standings) o += `<div class="spc"><small class="lbl">Classement des pilotes</small>${f.standings.map((p) => `<div class="res"><span class="wl">${p.pos}</span><span class="op">${esc(p.driver)}</span><small>${esc(p.pts)} pts</small></div>`).join('')}</div>`;
+  return o + '</div>' + newsList(sports?.news?.f1);
+}
+function nflPane() {
+  const g = sports?.nfl?.games || [];
+  const up = g.filter((x) => x.state !== 'post').slice(0, 6), done = g.filter((x) => x.state === 'post').slice(-6).reverse();
+  const row = (x) => `<a class="res" href="${esc(x.link)}" target="_blank" rel="noopener"><span class="op">${esc(x.away?.abbrev)} @ ${esc(x.home?.abbrev)}</span>${x.state === 'post' ? `<span class="sc">${esc(x.away?.score)}-${esc(x.home?.score)}</span>` : x.state === 'in' ? `<span class="sc live">${esc(x.detail)}</span>` : `<small>${esc(when(x.start))}</small>`}<span class="tvs">${esc((x.tv || []).join(', '))}</span></a>`;
+  return `<div class="spg"><div class="spc"><small class="lbl">NFL · semaine ${esc(sports?.nfl?.week || '')} · à venir <i>(télé É.-U.)</i></small>${up.map(row).join('') || '<div class="empty">Aucun match à venir</div>'}</div>
+    <div class="spc"><small class="lbl">Résultats</small>${done.map(row).join('') || '<div class="empty">Pas encore de résultat</div>'}</div></div>` + newsList(sports?.news?.football);
+}
+function newsBox() {
+  const tabs = [['actu', '📰 Actualité'], ['hab', '🏒 Canadiens'], ['f1', '🏎️ F1'], ['foot', '🏈 Football']];
+  const tab = ui.newsTab || 'actu';
+  let body;
+  if (tab === 'actu') {
+    const cats = [...new Set(news.items.map((n) => n.cat))], f = ui.newsCat || 'Tout';
+    body = (cats.length > 1 ? `<div class="filters" style="margin:0 0 10px">${['Tout', ...cats].map((c) => `<button data-newscat="${esc(c)}" class="${f === c ? 'on' : ''}">${esc(c)}</button>`).join('')}</div>` : '') + newsList(news.items.filter((n) => f === 'Tout' || n.cat === f));
+  } else body = { hab: habPane, f1: f1Pane, foot: nflPane }[tab]();
+  return `<div class="newsh"><h2>Nouvelles et sport</h2><div class="seg sm">${tabs.map(([k, n]) => `<button data-newstab="${k}" class="${tab === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>${body}`;
+}
+setInterval(() => { loadNews(); loadSports(); }, 30 * 60 * 1000);
 
 // ---------- Tâches perso ----------
 function viewPerso() {
@@ -482,6 +538,7 @@ function extraClick(t, d) {
   if (d.mday) { ui.tab = 'calendrier'; ui.cal = 'jour'; ui.sel = d.mday; window.scrollTo(0, 0); render(); return true; }
   if (d.calgo) { ui.tab = 'calendrier'; ui.cal = d.calgo; window.scrollTo(0, 0); render(); return true; }
   if (d.slot) { openItem(null, { due: d.slot.split('T')[0], time: d.slot.split('T')[1], type: 'perso', courseId: '' }); return true; }
+  if (d.newstab) { ui.newsTab = d.newstab; render(); return true; }
   if (d.newscat) { ui.newsCat = d.newscat; render(); return true; }
   if (d.week) { ui.tab = 'calendrier'; ui.cal = 'semaine'; ui.sel = d.week; window.scrollTo(0, 0); render(); return true; }
   switch (d.act) {
