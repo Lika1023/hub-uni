@@ -1,15 +1,13 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.2.0
+// @version      1.3.0
 // @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_xmlhttpRequest
 // @grant        GM_registerMenuCommand
-// @grant        GM_openInTab
-// @grant        window.close
 // @connect      api.github.com
 // @downloadURL  https://lika1023.github.io/hub-uni/brio.user.js
 // @updateURL    https://lika1023.github.io/hub-uni/brio.user.js
@@ -159,7 +157,7 @@
 
   // ---------- Parcours de tous les cours ----------
   // Brio interdit les iframes et sa navigation interne laisse parfois l'ancienne page :
-  // on ouvre chaque page Évaluations dans un onglet de fond, qui lit et se ferme.
+  // on charge chaque page Évaluations pour de vrai, l'une après l'autre, dans le même onglet.
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const siteOf = (path) => (path.match(/^\/sites\/([^/]+)/) || [])[1];
 
@@ -175,35 +173,70 @@
     return false;
   }
 
-  async function readInTab(base, code) {
-    const site = siteOf(base);
-    const key = 'hubuni.res.' + site;
-    GM_setValue(key, null);
-    GM_setValue('hubuni.pending', site);
-    const tab = GM_openInTab(location.origin + base + 'evaluations/?hubuni=1&code=' + encodeURIComponent(code || ''), { active: false, insert: true });
-    for (let i = 0; i < 120; i++) {
-      await sleep(250);
-      const r = GM_getValue(key, null);
-      if (r) { try { tab.close(); } catch (e) {} return r; }
-    }
-    try { tab.close(); } catch (e) {}
-    GM_setValue('hubuni.pending', '');
-    return { items: [], course: { code, id: '', name: '' }, error: 'délai dépassé' };
+  // ---------- Tâche « synchroniser tous les cours » : visite chaque page Évaluations, une par une ----------
+  // État gardé dans Tampermonkey entre les chargements de page : { queue, back, all, courses, errs, session }
+  const JOB = 'hubuni.job';
+  const getJob = () => GM_getValue(JOB, null);
+  const setJob = (j) => GM_setValue(JOB, j);
+
+  function startJob() {
+    const sites = listSites();
+    if (!sites.length) throw new Error('Aucun cours trouvé sur cette page');
+    setJob({ queue: sites, total: sites.length, back: location.href, all: [], courses: [], errs: [], session: currentSession(), started: Date.now() });
+    nextStep();
   }
 
-  // Onglet « travailleur »
-  async function worker() {
-    const q = new URLSearchParams(location.search);
-    const site = siteOf(location.pathname);
-    // Brio a pu rediriger (connexion) vers une autre page du cours : on retourne aux évaluations
-    if (!/\/evaluations\/?$/.test(location.pathname)) { location.replace(`${location.origin}/sites/${site}/evaluations/?hubuni=1&code=${q.get('code') || ''}`); return; }
-    GM_setValue('hubuni.pending', '');
-    const ok = await waitEvaluations(site);
-    const course = courseInfo();
-    if (!course.code && q.get('code')) { course.code = q.get('code'); course.id = course.code.toLowerCase().replace('-', ''); }
-    const items = ok ? extract(document, site).map((i) => ({ ...i, courseId: i.courseId || course.id || null })) : [];
-    GM_setValue('hubuni.res.' + site, { items, course, error: ok ? '' : 'page non chargée' });
-    setTimeout(() => window.close(), 300);
+  function nextStep() {
+    const j = getJob();
+    if (!j) return;
+    if (j.queue.length) location.assign(`${location.origin}${j.queue[0][0]}evaluations/`);
+    else location.assign(j.back);
+  }
+
+  function banner(msg) {
+    let b = document.getElementById('hubuni-banner');
+    if (!b) { b = document.createElement('div'); b.id = 'hubuni-banner'; document.documentElement.appendChild(b); }
+    b.textContent = msg;
+  }
+
+  // Exécuté à chaque chargement de page pendant une tâche
+  async function runJob() {
+    const j = getJob();
+    if (!j) return false;
+    if (Date.now() - j.started > 10 * 60 * 1000) { setJob(null); return false; } // tâche abandonnée
+    if (j.queue.length) {
+      const [base, code] = j.queue[0];
+      const site = siteOf(base);
+      if (siteOf(location.pathname) !== site || !/\/evaluations\/?$/.test(location.pathname)) {
+        // Brio a redirigé ailleurs (connexion) : on retourne à la bonne page
+        if (!j.redirected) { j.redirected = 1; setJob(j); nextStep(); }
+        else { j.errs.push(code); j.queue.shift(); j.redirected = 0; setJob(j); nextStep(); }
+        return true;
+      }
+      banner(`Hub Uni : lecture ${j.total - j.queue.length + 1}/${j.total} ${code}…`);
+      const ok = await waitEvaluations(site);
+      const course = courseInfo();
+      if (!course.code && code) { course.code = code; course.id = code.toLowerCase().replace('-', ''); }
+      if (!course.session && j.session) { const m = j.session.match(/(Hiver|Été|Ete|Automne)\s+20(\d{2})/i); if (m) course.session = ({ h: 'H', é: 'E', e: 'E', a: 'A' }[m[1][0].toLowerCase()]) + m[2]; }
+      const items = ok ? extract(document, site).map((i) => ({ ...i, courseId: i.courseId || course.id || null })) : [];
+      if (!ok) j.errs.push(code);
+      j.all.push(...items); if (course.id) j.courses.push(course);
+      j.queue.shift(); j.redirected = 0; setJob(j);
+      nextStep();
+      return true;
+    }
+    // Retour sur la page des cours : envoi au hub
+    setJob(null);
+    banner('Hub Uni : envoi…');
+    let msg;
+    try {
+      if (!j.all.length) msg = `0 évaluation trouvée dans ${j.session || 'cette session'} (${j.total} cours).`;
+      else { const r = await push(j.all, j.courses); msg = `✓ ${j.total} cours · ${j.all.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`; }
+    } catch (e) { msg = '⚠️ ' + e.message; }
+    if (j.errs.length) msg += ` · non lus : ${j.errs.join(', ')}`;
+    banner(msg);
+    setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 12000);
+    return false;
   }
 
   function listSites() {
@@ -229,7 +262,8 @@
 
   // ---------- UI ----------
   const css = `#hubuni-btn{position:fixed;right:18px;bottom:18px;z-index:99999;background:#3e63dd;color:#fff;border:0;border-radius:24px;padding:10px 16px;font:600 14px system-ui;box-shadow:0 4px 14px #0004;cursor:pointer}
-  #hubuni-btn[disabled]{opacity:.7;cursor:wait}`;
+  #hubuni-btn[disabled]{opacity:.7;cursor:wait}
+  #hubuni-banner{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:99999;background:#2e3a4f;color:#fff;padding:10px 18px;border-radius:12px;font:600 14px system-ui;box-shadow:0 6px 18px #0005;max-width:90vw}`;
   const st = document.createElement('style'); st.textContent = css; document.documentElement.appendChild(st);
 
   function button(label, onClick) {
@@ -274,32 +308,17 @@
         return `✓ ${items.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`;
       });
     } else if (/^\/mon-espace\//.test(p)) {
-      button(`🔄 Synchroniser ${currentSession() || 'tous les cours'}`, async (say) => {
-        const sites = listSites();
-        if (!sites.length) throw new Error('Aucun cours trouvé sur cette page');
-        const all = [], courses = [], errs = [];
-        for (const [i, [base, code]] of sites.entries()) {
-          say(`Lecture ${i + 1}/${sites.length} ${code}…`);
-          const r = await readInTab(base, code);
-          all.push(...r.items); if (r.course.id) courses.push(r.course);
-          if (r.error) errs.push(code);
-        }
-        if (!all.length) return `0 évaluation dans ${currentSession() || 'cette session'} (${sites.length} cours). Choisis une autre session en haut, puis relance.` + (errs.length ? ` ⚠️ ${errs.join(', ')}` : '');
-        say('Envoi…');
-        const r = await push(all, courses);
-        return `✓ ${sites.length} cours · ${all.length} évaluations · ${r.added} ajout(s), ${r.updated} maj` + (errs.length ? ` · ⚠️ ${errs.join(', ')}` : '');
-      });
+      button(`🔄 Synchroniser ${currentSession() || 'tous les cours'}`, async () => { startJob(); return 'Lecture des cours…'; });
     } else {
       document.getElementById('hubuni-btn')?.remove();
     }
   }
 
-  // Brio est une application à page unique : on surveille les changements
-  // Onglet de lecture : paramètre hubuni=1, ou cours en attente si Brio a perdu le paramètre en redirigeant
-  const isWorker = /[?&]hubuni=1/.test(location.search) || (siteOf(location.pathname) && GM_getValue('hubuni.pending', '') === siteOf(location.pathname));
-  if (isWorker) worker();
-  else {
+  // Démarrage : poursuit une tâche en cours, sinon affiche les boutons
+  (async () => {
+    const busy = await runJob();
+    if (busy) return;
     new MutationObserver(() => { route(false); recolor(); }).observe(document.documentElement, { childList: true, subtree: true });
     route(true);
-  }
+  })();
 })();
