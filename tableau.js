@@ -61,11 +61,12 @@ function viewAccueil() {
   const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
   const sub = [fmtLong(t), w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : '', `${week.length} livrable${week.length > 1 ? 's' : ''} cette semaine`].filter(Boolean).join(' · ');
   let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ☁️</h1><p>${esc(sub)}</p></div></div>`;
-  h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button></div>';
+  h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
+  h += `<div class="gmob">${gamesCard()}</div>`;
   const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
     <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
-  const right = `${persoBox()}${miniCal()}${datesBox()}`;
+  const right = `<div class="gdesk">${gamesCard()}</div>${persoBox()}${miniCal()}${datesBox()}`;
   h += `<div class="dash3"><div>${left}</div><div class="stack">${right}</div></div>`;
   return h;
 }

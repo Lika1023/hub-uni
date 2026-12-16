@@ -38,7 +38,7 @@ const ICONS = {
   reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
 };
 // [clé, libellé, émoji, libellé court iPhone (si dans la barre du bas)]
-const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes', '📊'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
+const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes', '📊'], ['jeux', 'Défis du jour', '🧩'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
 
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
@@ -412,7 +412,7 @@ function shell() {
 function render() {
   migrate();
   if (!ui.session || (ui.session !== 'all' && !sessions().includes(ui.session))) ui.session = sessions().includes('H27') ? 'H27' : (sessions()[0] ?? 'all');
-  const views = { accueil: viewAccueil, calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, perso: viewPerso, notes: viewNotes, reglages: viewReglages };
+  const views = { accueil: viewAccueil, calendrier: viewCalendrier, restants: viewRestants, cours: viewCours, perso: viewPerso, notes: viewNotes, jeux: viewJeux, reglages: viewReglages };
   if (!views[ui.tab]) ui.tab = 'accueil';
   $('#view').innerHTML = views[ui.tab]();
   afterRender();
@@ -516,13 +516,14 @@ function bindEvents() {
     const dlg = $('#dlg');
     if (e.target.closest('.swatch')) return;
     if (e.target.closest('select,input:not([type=checkbox])')) return;
-    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab]');
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab],[data-game],[data-qa],[data-key],[data-cw],[data-cwgo]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
+    if (gameClick(t, d)) { e.preventDefault(); return; }
     if (!d.toggle && !d.edit && extraClick(t, d)) { e.preventDefault(); return; }
     if (d.toggle) { e.stopPropagation(); if (t.tagName !== 'INPUT') e.preventDefault(); return toggleDone(d.toggle); }
     if (d.edit) { e.preventDefault(); return openItem(d.edit); }
-    if (d.tab) { ui.tab = d.tab; ui.courseId = null; window.scrollTo(0, 0); return render(); }
+    if (d.tab) { ui.tab = d.tab; ui.courseId = null; ui.game = null; window.scrollTo(0, 0); return render(); }
     if (d.nav !== undefined) { e.preventDefault(); moveSel(Number(d.nav)); return render(); }
     if (d.cal) { ui.cal = d.cal; return render(); }
     if (d.day) { if (ui.sel === d.day && ui.cal === 'mois') ui.cal = 'jour'; ui.sel = d.day; return render(); }
@@ -640,6 +641,7 @@ function merge(local, remote) {
     courses: mergeList(local.courses, remote.courses),
     items: mergeList(local.items, remote.items),
     study: mergeList(local.study, remote.study),
+    games: mergeList(local.games, remote.games),
   };
 }
 
@@ -703,7 +705,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '19';
+const APP_VERSION = '20';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
