@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.3.0
+// @version      1.3.1
 // @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -63,19 +63,27 @@
   function extract(doc = document, site = (location.pathname.match(/^\/sites\/([^/]+)/) || [])[1]) {
     const c = courseInfo(doc);
     const y = (() => { const m = (doc.querySelector('header')?.innerText || '').match(/(Hiver|Été|Ete|Automne)\s+(\d{4})/i); return m ? Number(m[2]) : new Date().getFullYear(); })();
-    const cards = [...doc.querySelectorAll('.p-element-liste-evaluations')]
-      .filter((card) => !site || (card.querySelector('.p-element-liste-evaluations__nom')?.getAttribute('href') || '').startsWith(`/sites/${site}/`));
+    let cards = [...doc.querySelectorAll('.p-element-liste-evaluations')]
+      .filter((card) => !site || (card.querySelector('.p-element-liste-evaluations__nom, a')?.getAttribute('href') || '').startsWith(`/sites/${site}/`));
+    // Secours si Brio change ses classes : carte = bloc autour du lien qui contient « Pondération »
+    if (!cards.length && site) {
+      cards = [...doc.querySelectorAll(`a[href^="/sites/${site}/evaluations/${site}-"]`)].map((a) => {
+        let el = a; for (let k = 0; k < 6 && el.parentElement && !/Pond[ée]ration/.test(el.innerText); k++) el = el.parentElement;
+        return el;
+      });
+    }
     return cards.map((card) => {
-      const a = card.querySelector('.p-element-liste-evaluations__nom');
+      const a = card.querySelector('.p-element-liste-evaluations__nom') || card.querySelector('a[href*="/evaluations/"]');
       const title = (a?.innerText || '').trim();
       const href = a?.getAttribute('href') || '';
       const evalId = (href.match(/evaluations\/([^/]+)/) || [])[1] || title;
       // Le texte caché (accessibilité) contient parfois l'année complète : on le préfère
       const hidden = [...card.querySelectorAll('.p-element-liste-evaluations__dates-conteneur .m-u--visually-hidden')].map((e) => e.textContent).join(' ');
-      const visible = card.querySelector('.p-date-evaluation__dates-effectives')?.textContent || '';
+      const visible = card.querySelector('.p-date-evaluation__dates-effectives')?.textContent
+        || ((card.innerText.split(/D[ée]roulement\s*:?/)[1] || '').split('\n').map((x) => x.trim()).filter(Boolean)[0] || '');
       const dateText = (hidden || visible).replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
       const { due, time } = parseDates(dateText, y);
-      const w = parseFloat((card.querySelector('.p-element-liste-evaluations__ponderation')?.textContent || '').replace(',', '.').replace(/[^\d.]/g, ''));
+      const w = parseFloat((card.querySelector('.p-element-liste-evaluations__ponderation')?.textContent || (card.innerText.match(/Pond[ée]ration\s*:?\s*([\d.,]+)\s*%/) || [])[1] || '').replace(',', '.').replace(/[^\d.]/g, ''));
       return {
         id: 'brio-' + evalId,
         source: 'brio',
@@ -161,16 +169,19 @@
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const siteOf = (path) => (path.match(/^\/sites\/([^/]+)/) || [])[1];
 
-  // Attend que les cartes du bon cours soient affichées (ou 6 s sans carte = aucune évaluation)
+  // Attend que les cartes du bon cours soient affichées.
+  // Brio montre « pas encore d'évaluation » pendant le chargement : on ne le croit qu'après 15 s.
+  const evalLinks = (site) => document.querySelectorAll(`a[href^="/sites/${site}/evaluations/${site}-"]`);
   async function waitEvaluations(site) {
-    for (let i = 0; i < 80; i++) {
+    let seen = 0;
+    for (let i = 0; i < 100; i++) {
       await sleep(250);
-      const has = document.querySelector(`.p-element-liste-evaluations a[href^="/sites/${site}/"]`);
-      const none = i > 24 && /pas encore d.évaluation/i.test(document.querySelector('main')?.innerText || '');
-      const hdrOk = /[A-Z]{3}-\d{4}/.test(document.querySelector('header')?.innerText || '') || i > 24;
-      if ((has || none) && hdrOk) { await sleep(400); return true; }
+      const n = evalLinks(site).length;
+      if (n && n === seen) { await sleep(600); return true; } // nombre de cartes stable
+      seen = n;
+      if (!n && i >= 60 && /pas encore d.évaluation/i.test(document.querySelector('main')?.innerText || '')) return true;
     }
-    return false;
+    return evalLinks(site).length > 0;
   }
 
   // ---------- Tâche « synchroniser tous les cours » : visite chaque page Évaluations, une par une ----------
@@ -221,6 +232,7 @@
       const items = ok ? extract(document, site).map((i) => ({ ...i, courseId: i.courseId || course.id || null })) : [];
       if (!ok) j.errs.push(code);
       j.all.push(...items); if (course.id) j.courses.push(course);
+      (j.counts = j.counts || []).push(`${code || course.code}:${items.length}`);
       j.queue.shift(); j.redirected = 0; setJob(j);
       nextStep();
       return true;
@@ -234,6 +246,7 @@
       else { const r = await push(j.all, j.courses); msg = `✓ ${j.total} cours · ${j.all.length} évaluations · ${r.added} ajout(s), ${r.updated} maj`; }
     } catch (e) { msg = '⚠️ ' + e.message; }
     if (j.errs.length) msg += ` · non lus : ${j.errs.join(', ')}`;
+    if (!j.all.length && j.counts) msg += ` [${j.counts.join(' ')}]`;
     banner(msg);
     setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 12000);
     return false;
