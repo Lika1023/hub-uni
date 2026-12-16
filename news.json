@@ -2,18 +2,26 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Le projet de loi C-39 est officiellement adopté au Sénat",
+   "title": "La loi fédérale sur les projets d’intérêt national sanctionnée",
    "link": "https://ici.radio-canada.ca/article/info/2307800/projet-loi-c-39-adopte-senat-grand-projet-interet-national",
-   "desc": "Il ne reste que l&#x27;étape de la sanction royale pour que la loi omnibus soit effective.",
-   "ts": 1797445463000,
+   "desc": "Des assouplissements réglementaires permettront d&#x27;accélérer des projets d&#x27;infrastructure.",
+   "ts": 1797449484000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carney-anase-manille.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Fin de l’anglais intensif sur la Rive-Sud de Québec : la décision repoussée d’un an",
+   "link": "https://ici.radio-canada.ca/article/info/2307834/fin-anglais-intensif-navigateurs-decision",
+   "desc": "Des actions seront mises en place pour accentuer le recrutement d&#x27;enseignants d&#x27;anglais.",
+   "ts": 1797448697000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-services-scolaire-des-navigateurs-cssdn.jpg"
   },
   {
    "cat": "Grands titres",
    "title": "Braquages de domicile : Doug Ford presse Mark Carney de protéger la légitime défense",
    "link": "https://ici.radio-canada.ca/article/info/2307736/ontario-vol-domicile-doug-ford-ottawa",
    "desc": "Sanctions plus fortes et légitime défense&nbsp;: Ottawa devrait modifier le Code criminel, affirme Doug Ford.",
-   "ts": 1797443787000,
+   "ts": 1797447503000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doug-ford-mark-carney-ottawa.jpg"
   },
   {
@@ -311,14 +319,6 @@
    "desc": "Les employés sont plongés dans une crise après le congédiement du directeur général Alain Branchaud.",
    "ts": 1797359348000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/conference-de-presse-de-snap-societe-pour-la-nature-et-les-parcs-du-canada-section-quebec-sur-la-photo-gauche-a-droite-alain-branchaud-pdg-de-snap-quebec-photo-prise-a-montreal-quebec-le-13-janv-8681.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Contacts sexuels envers des mineurs : un accusé aurait pu faire d’autres victimes",
-   "link": "https://ici.radio-canada.ca/article/info/2307543/alek-gagnon-victimes-agressions-sexuels-snapchat",
-   "desc": "La police a des raisons de croire qu&#x27;Alek Gagnon aurait pu faire d&#x27;autres victimes.",
-   "ts": 1797358258000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alek-gagnon-suspect-agression.png"
   }
  ]
 }
