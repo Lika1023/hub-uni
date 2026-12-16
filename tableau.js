@@ -42,7 +42,7 @@ function viewAccueil() {
   const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
   const sub = [fmtLong(t), w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : '', `${week.length} livrable${week.length > 1 ? 's' : ''} cette semaine`].filter(Boolean).join(' · ');
   let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ☁️</h1><p>${esc(sub)}</p></div></div>`;
-  h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes et cote</button><button data-tab="calendrier">🗓️ Calendrier</button></div>';
+  h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button></div>';
   h += statsRow();
   const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
     <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}`;
@@ -191,10 +191,8 @@ function viewPerso() {
   return h;
 }
 
-// ---------- Notes et cote ----------
-const DEFAULT_SCALE = [['A+', 90, 4.33], ['A', 85, 4], ['A-', 80, 3.67], ['B+', 77, 3.33], ['B', 73, 3], ['B-', 70, 2.67], ['C+', 65, 2.33], ['C', 60, 2], ['C-', 57, 1.67], ['D+', 54, 1.33], ['D', 50, 1], ['E', 0, 0]];
-const scale = () => data.settings.scale || DEFAULT_SCALE;
-const coteOf = (p) => scale().find((x) => p >= x[1]) || scale()[scale().length - 1];
+// ---------- Notes : seuil de passage propre à chaque cours ----------
+const passOf = (c) => (Number(c.pass) > 0 ? Number(c.pass) : 50);
 
 function courseGrades(cid) {
   const l = live().filter((i) => i.courseId === cid && i.type !== 'perso' && Number(i.weight) > 0).sort(byDue);
@@ -206,39 +204,35 @@ function courseGrades(cid) {
   return { l, base, wDone, pts, avg };
 }
 
+// Note moyenne requise sur ce qui reste pour atteindre le seuil
+function passInfo(c, g) {
+  const p = passOf(c), restW = Math.max(0, g.base - g.wDone);
+  if (!g.base) return { cls: '', txt: 'Ajoute la pondération des évaluations pour calculer.' };
+  const need = restW ? (((p * g.base) / 100 - g.pts) / restW) * 100 : null;
+  if (restW === 0) return g.pts / g.base * 100 >= p ? { cls: 'ok', txt: `✓ Cours réussi (${(g.pts / g.base * 100).toFixed(1)} %)` } : { cls: 'bad', txt: `✗ Sous le seuil (${(g.pts / g.base * 100).toFixed(1)} %)` };
+  if (need <= 0) return { cls: 'ok', need: 0, txt: `✓ Déjà assuré : tu passes même avec 0 sur le reste` };
+  if (need > 100) return { cls: 'bad', need, txt: `✗ Il faudrait ${need.toFixed(0)} % sur les ${restW} % restants` };
+  return { cls: need >= 75 ? 'warn' : '', need, txt: `Il te faut ${need.toFixed(0)} % de moyenne sur les ${restW} % restants pour passer` };
+}
+
 function viewNotes() {
-  const cs = activeCourses();
-  const rows = cs.map((c) => ({ c, g: courseGrades(c.id) }));
-  const withAvg = rows.filter((r) => r.g.avg !== null);
-  const cr = (c) => Number(c.credits) || 3;
-  const tot = withAvg.reduce((a, r) => a + cr(r.c), 0);
-  const mean = tot ? withAvg.reduce((a, r) => a + r.g.avg * cr(r.c), 0) / tot : null;
-  const gpa = tot ? withAvg.reduce((a, r) => a + coteOf(r.g.avg)[2] * cr(r.c), 0) / tot : null;
-  let h = hello('Notes et cote', mean === null ? 'Entre tes notes pour voir ta moyenne et ta cote projetée' : `Moyenne projetée ${mean.toFixed(1)} % · cote ${gpa.toFixed(2)} / 4,33`);
-  h += `<div class="kpis three"><div class="kpi blue"><div class="kic">📊</div><b>${mean === null ? '·' : mean.toFixed(1) + ' %'}</b><small>Moyenne projetée</small><em>pondérée par crédits</em></div>
-    <div class="kpi violet"><div class="kic">🎓</div><b>${gpa === null ? '·' : gpa.toFixed(2)}</b><small>Cote de session</small><em>sur 4,33</em></div>
-    <div class="kpi green"><div class="kic">✏️</div><b>${rows.reduce((a, r) => a + r.g.l.filter((i) => i.grade !== undefined && i.grade !== '' && i.grade !== null).length, 0)}</b><small>Notes entrées</small><em>sur ${rows.reduce((a, r) => a + r.g.l.length, 0)} évaluations</em></div></div>`;
+  const rows = activeCourses().map((c) => ({ c, g: courseGrades(c.id) })).map((r) => ({ ...r, p: passInfo(r.c, r.g) }));
+  const sure = rows.filter((r) => r.p.cls === 'ok').length;
+  let h = hello('Notes', 'Ce qu’il te faut pour passer chaque cours');
+  h += `<div class="kpis three"><div class="kpi green"><div class="kic">✅</div><b>${sure} / ${rows.length}</b><small>Cours assurés</small><em>seuil atteint</em></div>
+    <div class="kpi pink"><div class="kic">🎯</div><b>${rows.filter((r) => r.p.cls === 'warn' || r.p.cls === 'bad').length}</b><small>À surveiller</small><em>75 % et plus requis</em></div>
+    <div class="kpi blue"><div class="kic">✏️</div><b>${rows.reduce((a, r) => a + r.g.l.filter((i) => i.grade !== undefined && i.grade !== '' && i.grade !== null).length, 0)}</b><small>Notes entrées</small><em>sur ${rows.reduce((a, r) => a + r.g.l.length, 0)} évaluations</em></div></div>`;
   h += '<div class="ngrid">';
-  for (const { c, g } of rows) {
-    const cote = g.avg !== null ? coteOf(g.avg) : null;
-    const tgt = scale().find((x) => x[0] === (c.target || 'A')) || scale()[1];
-    const restW = Math.max(0, g.base - g.wDone);
-    const need = restW ? ((tgt[1] * g.base) / 100 - g.pts) / restW * 100 : null;
-    const needTxt = !g.base ? '' : restW === 0 ? (g.avg >= tgt[1] ? `✓ objectif ${tgt[0]} atteint` : `objectif ${tgt[0]} manqué`) : need <= 0 ? `✓ objectif ${tgt[0]} déjà assuré` : need > 100 ? `objectif ${tgt[0]} hors d'atteinte (${need.toFixed(0)} % requis)` : `il te faut ${need.toFixed(0)} % sur les ${restW} % restants pour ${tgt[0]}`;
+  for (const { c, g, p } of rows) {
     h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
-      <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : cote[0]}</span></div></header>
-      <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `<b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué · projection ${cote[0]}`}</p>
-      <div class="ntgt"><label>Objectif<select data-target="${c.id}">${scale().slice(0, -1).map((x) => `<option ${x[0] === tgt[0] ? 'selected' : ''}>${x[0]}</option>`).join('')}</select></label>
-      <label>Crédits<input type="number" min="0" max="12" data-credits="${c.id}" value="${cr(c)}"></label></div>
-      ${needTxt ? `<p class="nneed">🎯 ${esc(needTxt)}</p>` : ''}
+      <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : Math.round(g.avg) + '%'}</span></div></header>
+      <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `Moyenne actuelle <b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué`}</p>
+      <div class="ntgt"><label>Seuil de passage du cours<input type="number" min="0" max="100" data-pass="${c.id}" value="${passOf(c)}"> %</label></div>
+      <p class="nneed ${p.cls}">${esc(p.txt)}</p>
       <div class="nlist">${g.l.length ? g.l.map((i) => `<div class="nrow"><span class="nt" data-edit="${i.id}">${ic(i.type)} ${esc(i.title)}</span><span class="nw">${esc(i.weight)} %</span>
         <input type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="note" data-grade="${i.id}" value="${esc(i.grade ?? '')}"></div>`).join('') : '<div class="empty">Aucune évaluation pondérée. Ajoute la pondération dans les livrables.</div>'}</div></section>`;
   }
-  h += '</div>';
-  h += `<div class="panel" style="margin-top:18px"><h3>📏 Barème</h3><p>Seuils en %. Vérifie le barème de chaque plan de cours.</p>
-    <div class="scale">${scale().map((x, k) => `<label>${esc(x[0])}<input type="number" min="0" max="100" data-scale="${k}" value="${x[1]}"></label>`).join('')}</div>
-    <div class="btns"><button class="btn ghost" data-act="resetScale">Par défaut</button><button class="btn" data-act="saveScale">Enregistrer</button></div></div>`;
-  return h;
+  return h + '</div>';
 }
 
 // ---------- Pomodoro ----------
@@ -380,11 +374,6 @@ function extraClick(t, d) {
     case 'add': openItem(); return true;
     case 'delMascot': { const s = { ...data.settings, updatedAt: now() }; delete s.mascotImg; data.settings = s; touch(); return true; }
     case 'pomoGo': case 'pomoReset': pomoAct(d.act); return true;
-    case 'saveScale': {
-      const sc = scale().map((x, k) => [x[0], Number(document.querySelector(`[data-scale="${k}"]`).value) || 0, x[2]]);
-      data.settings = { ...data.settings, scale: sc, updatedAt: now() }; toast('Barème enregistré'); touch(); return true;
-    }
-    case 'resetScale': { const s = { ...data.settings, updatedAt: now() }; delete s.scale; data.settings = s; touch(); return true; }
   }
   return false;
 }
@@ -394,10 +383,9 @@ function extraChange(el) {
     const it = data.items.find((x) => x.id === d.grade); if (!it) return true;
     it.grade = el.value === '' ? '' : Math.max(0, Math.min(100, Number(el.value))); upsertItem(it); touch(); return true;
   }
-  if (d.target || d.credits) {
-    const c = data.courses.find((x) => x.id === (d.target || d.credits)); if (!c) return true;
-    if (d.target) c.target = el.value; else c.credits = Number(el.value) || 0;
-    c.updatedAt = now(); touch(); return true;
+  if (d.pass) {
+    const c = data.courses.find((x) => x.id === d.pass); if (!c) return true;
+    c.pass = Math.max(0, Math.min(100, Number(el.value) || 0)); c.updatedAt = now(); touch(); return true;
   }
   if (el.id === 'mascFile') { readMascot(el.files[0]); return true; }
   if (d.pomocourse !== undefined) { pomo.courseId = el.value; savePomo(); renderPomo(); return true; }

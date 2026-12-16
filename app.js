@@ -38,7 +38,7 @@ const ICONS = {
   reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
 };
 // [clé, libellé, émoji, libellé court iPhone (si dans la barre du bas)]
-const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes et cote', '📊'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
+const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes', '📊'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
 
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
@@ -197,7 +197,7 @@ function viewCalendrier() {
   }
   const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
 
-  h += `<div class="grid2"><div>${seg}${nav}${body}</div><div class="stack">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
+  h += `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
 
@@ -215,8 +215,8 @@ function monthGrid(d) {
       h += `<div class="cell ${cls}" data-day="${s}"><span class="n">${cur.getDate()}</span>
         <div class="dots">${calEntries(s).filter((e) => e.kind === 'date').map(() => '<i style="--c:#4f7cff"></i>').join('')}${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
         ${calEntries(s).map((e) => `<span class="tag cal" title="${esc(e.label)}">${calIcon(e)} ${esc(e.label)}</span>`).join('')}
-        ${l.slice(0, 3).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}">${esc(i.title)}</span>`).join('')}
-        ${l.length > 3 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 3}</span>` : ''}</div>`;
+        ${l.slice(0, 6).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}">${ic(i.type)} ${i.time ? `<b>${esc(i.time)}</b> ` : ''}${esc(i.title)}</span>`).join('')}
+        ${l.length > 6 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 6}</span>` : ''}</div>`;
       cur = addDays(cur, 1);
     }
     h += '</div>';
@@ -480,7 +480,6 @@ function openCourse(id) {
     <div style="flex:0 0 90px"><label>Couleur</label><input name="color" type="color" value="${esc(c.color)}"></div></div>
     <label>Nom</label><input name="name" required value="${esc(c.name)}">
     <div class="row"><div><label>Enseignant·e</label><input name="prof" value="${esc(c.prof)}"></div>
-    <div style="flex:0 0 80px"><label>Crédits</label><input name="credits" type="number" min="0" max="12" value="${esc(c.credits ?? 3)}"></div>
     <div style="flex:0 0 110px"><label>Session</label><input name="session" value="${esc(c.session || '')}" placeholder="H27" list="sessList" pattern="[HEAhea]\\d{2}" title="H27 = Hiver 2027, E27 = Été 2027, A26 = Automne 2026"></div></div>
     <datalist id="sessList">${sessions().filter(Boolean).map((x) => `<option value="${esc(x)}">${esc(sessLabel(x))}</option>`).join('')}</datalist>
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
@@ -489,7 +488,7 @@ function openCourse(id) {
     e.preventDefault();
     const f = new FormData(form);
     for (const k of ['code', 'name', 'prof', 'color', 'session']) c[k] = (f.get(k) || '').trim();
-    c.session = c.session.toUpperCase(); c.credits = Number(f.get('credits')) || 0;
+    c.session = c.session.toUpperCase();
     c.updatedAt = now();
     const i = data.courses.findIndex((x) => x.id === c.id);
     if (i >= 0) data.courses[i] = c; else data.courses.push(c);
