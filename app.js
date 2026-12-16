@@ -354,6 +354,9 @@ function viewReglages() {
     <p id="syncInfo">${esc(syncState.msg)}</p>
     <div class="btns"><button class="btn" data-act="saveCfg">Enregistrer et synchroniser</button></div></div>
 
+    <div class="panel"><h3>⬆️ Version ${APP_VERSION}</h3><p>Si une nouveauté n'apparaît pas, force la mise à jour.</p>
+    <div class="btns"><button class="btn" data-act="forceUpdate">Forcer la mise à jour</button></div></div>
+
     <div class="panel"><h3>👤 Profil et session</h3>
     <div class="row"><div><label>Prénom affiché</label><input id="sName" value="${esc(s.name)}"></div>
     <div style="flex:0 0 110px"><label>Mascotte (émoji)</label><input id="sMasc" value="${esc(s.mascot || '🐳')}" maxlength="4"></div></div>
@@ -526,6 +529,7 @@ function bindEvents() {
     if (d.course) { ui.tab = 'cours'; ui.courseId = d.course; window.scrollTo(0, 0); return render(); }
     switch (d.act) {
       case 'back': ui.courseId = null; return render();
+      case 'forceUpdate': return forceUpdate();
       case 'toggleDone': ui.showDone = !ui.showDone; return render();
       case 'addCourse': return openCourse();
       case 'editCourse': return openCourse(d.id);
@@ -698,7 +702,21 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+const APP_VERSION = '14';
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
+  // Nouvelle version installée : on recharge une fois
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller) { reloaded = true; location.reload(); } });
+}
+async function forceUpdate() {
+  toast('Mise à jour…');
+  try {
+    for (const r of (await navigator.serviceWorker?.getRegistrations()) || []) await r.unregister();
+    for (const k of (await caches?.keys()) || []) await caches.delete(k);
+  } catch { /* rien */ }
+  location.reload();
+}
 shell();
 bindEvents();
 render();
