@@ -516,7 +516,7 @@ function bindEvents() {
     const dlg = $('#dlg');
     if (e.target.closest('.swatch')) return;
     if (e.target.closest('select,input:not([type=checkbox])')) return;
-    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week]');
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
     if (!d.toggle && !d.edit && extraClick(t, d)) { e.preventDefault(); return; }
@@ -703,7 +703,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '17';
+const APP_VERSION = '18';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
@@ -722,3 +722,4 @@ shell();
 bindEvents();
 render();
 sync(false);
+loadNews(true);

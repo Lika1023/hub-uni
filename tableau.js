@@ -64,7 +64,7 @@ function viewAccueil() {
   h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button></div>';
   h += statsRow();
   const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
-    <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}`;
+    <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
   const right = `${persoBox()}${miniCal()}${datesBox()}`;
   h += `<div class="dash3"><div>${left}</div><div class="stack">${right}</div></div>`;
   return h;
@@ -267,6 +267,21 @@ function afterRender() {
   tl.scrollTop = Math.min(target, 7 * HOUR + (first ? first.offsetTop : 0));
 }
 
+// ---------- Actualité (Radio-Canada, mise à jour aux 2 h par GitHub Actions → news.json) ----------
+let news = { items: [], at: 0 };
+async function loadNews(force) {
+  if (!force && Date.now() - news.at < 20 * 60 * 1000) return;
+  try { const r = await fetch('news.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) { news = { ...(await r.json()), at: Date.now() }; if (ui.tab === 'accueil' && !$('#dlg').open) render(); } } catch { /* hors ligne */ }
+}
+function ago(ts) { const m = Math.round((Date.now() - ts) / 60000); return m < 60 ? `il y a ${Math.max(1, m)} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : fmt(new Date(ts)); }
+function newsBox() {
+  const cats = [...new Set(news.items.map((n) => n.cat))], f = ui.newsCat || 'Tout';
+  const l = news.items.filter((n) => f === 'Tout' || n.cat === f).slice(0, 6);
+  return `<div class="newsh"><h2>📰 Actualité du jour</h2><div class="seg sm">${['Tout', ...cats].map((c) => `<button data-newscat="${esc(c)}" class="${f === c ? 'on' : ''}">${esc(c)}</button>`).join('')}</div></div>
+    ${l.length ? `<div class="news">${l.map((n) => `<a class="newsi" href="${esc(n.link)}" target="_blank" rel="noopener">${n.img ? `<img src="${esc(n.img)}" alt="" loading="lazy">` : ''}<div><small>${esc(n.cat)} · ${esc(n.ts ? ago(n.ts) : '')}</small><b>${esc(n.title)}</b></div></a>`).join('')}</div>` : '<div class="panel"><p>Les nouvelles arrivent bientôt (mises à jour aux 2 heures).</p></div>'}`;
+}
+setInterval(() => loadNews(), 30 * 60 * 1000);
+
 // ---------- Tâches perso ----------
 function viewPerso() {
   const t = today(), tS = ymd(t), end = addDays(monday(t), 6);
@@ -467,6 +482,7 @@ function extraClick(t, d) {
   if (d.mday) { ui.tab = 'calendrier'; ui.cal = 'jour'; ui.sel = d.mday; window.scrollTo(0, 0); render(); return true; }
   if (d.calgo) { ui.tab = 'calendrier'; ui.cal = d.calgo; window.scrollTo(0, 0); render(); return true; }
   if (d.slot) { openItem(null, { due: d.slot.split('T')[0], time: d.slot.split('T')[1], type: 'perso', courseId: '' }); return true; }
+  if (d.newscat) { ui.newsCat = d.newscat; render(); return true; }
   if (d.week) { ui.tab = 'calendrier'; ui.cal = 'semaine'; ui.sel = d.week; window.scrollTo(0, 0); render(); return true; }
   switch (d.act) {
     case 'search': openSearch(); return true;
