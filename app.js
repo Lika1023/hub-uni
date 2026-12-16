@@ -403,6 +403,7 @@ async function sync(manual) {
       if (!changed) break;
       const p = await gh('PUT', { message: `Synchro ${new Date().toISOString()}`, content: toB64(JSON.stringify(merged, null, 1)), ...(sha ? { sha } : {}) });
       if (p.ok) break;
+      if (p.status === 404 || p.status === 403) throw new Error(`Dépôt « ${cfg.owner}/${cfg.repo} » introuvable, ou le jeton n'y a pas accès en écriture (${p.status})`);
       if (p.status !== 409 && p.status !== 422) throw new Error(`Écriture refusée (${p.status})`);
     }
     const t = new Date();
