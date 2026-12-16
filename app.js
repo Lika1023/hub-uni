@@ -561,6 +561,8 @@ function bindEvents() {
       case 'resetIcons': data.settings = { ...data.settings, icons: {}, updatedAt: now() }; toast('Émojis par défaut'); return touch();
     }
   });
+  // Évite qu'un défilement à la molette change une note sans le vouloir
+  document.addEventListener('wheel', (e) => { if (e.target.matches?.('input[type=number]') && document.activeElement === e.target) e.target.blur(); }, { passive: true });
   document.addEventListener('change', (e) => {
     if (extraChange(e.target)) return;
     if (e.target.id === 'imp') importJson(e.target.files[0]);
