@@ -37,7 +37,7 @@ const ICONS = {
   restants: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></svg>',
   reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
 };
-const TABS = [['calendrier', 'calendrier'], ['cours', 'cours'], ['restants', 'restants'], ['reglages', 'réglages']];
+const TABS = [['calendrier', 'calendrier'], ['cours', 'cours'], ['restants', 'évaluations'], ['reglages', 'réglages']];
 
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
@@ -176,7 +176,8 @@ function viewCalendrier() {
   const thisWeek = live().filter((i) => !i.done && i.due && parse(i.due) >= monday(t) && parse(i.due) <= addDays(monday(t), 6) && i.type !== 'perso').length;
   const late = live().filter((i) => !i.done && i.due && parse(i.due) < t).length;
   const sub = [w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : 'hors session', `${thisWeek} à remettre cette semaine`, late ? `<b style="color:var(--bad)">${late} en retard</b>` : ''].filter(Boolean).join(' · ');
-  let h = hello(`Bonjour, ${data.settings.name || ''}.`, sub);
+  let h = hello(`Bonjour, ${data.settings.name || ''} ☁️`, sub);
+  h += statsRow();
 
   const seg = `<div class="seg">${['mois', 'semaine', 'jour'].map((m) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${m}</button>`).join('')}</div>`;
   let label, body;
@@ -198,6 +199,22 @@ function viewCalendrier() {
   return h;
 }
 
+function statsRow() {
+  const t = today(), s = monday(t), e = addDays(s, 6);
+  const ev = live().filter((i) => i.type !== 'perso');
+  const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
+  const late = ev.filter((i) => !i.done && i.due && parse(i.due) < t);
+  const done = ev.filter((i) => i.done);
+  const nextEx = ev.filter((i) => !i.done && i.type === 'examen' && i.due && parse(i.due) >= t).sort(byDue)[0];
+  const card = (tone, icon, label, val, sub) => `<div class="kpi ${tone}"><div class="kic">${icon}</div><div><small>${label}</small><b>${val}</b><em>${sub}</em></div></div>`;
+  return `<div class="kpis">
+    ${card('blue', ic('remise'), 'Cette semaine', week.filter((i) => !i.done).length, `${week.filter((i) => i.done).length} déjà fait${week.filter((i) => i.done).length > 1 ? 's' : ''}`)}
+    ${card('pink', '⏰', 'En retard', late.length, late.length ? 'à rattraper' : 'rien en retard 🎉')}
+    ${card('green', '🏁', 'Terminées', done.length, `sur ${ev.length} évaluations`)}
+    ${card('amber', ic('examen'), 'Prochain examen', nextEx ? esc(rel(nextEx).txt) : '·', nextEx ? esc((course(nextEx.courseId) || {}).code || nextEx.title) : 'aucun à venir')}
+  </div>`;
+}
+
 function monthGrid(d) {
   const first = new Date(d.getFullYear(), d.getMonth(), 1);
   let cur = monday(first);
@@ -210,7 +227,7 @@ function monthGrid(d) {
       const s = ymd(cur), l = onDay(s);
       const cls = [cur.getMonth() !== d.getMonth() && 'out', s === tS && 'today', s === sS && 'sel', isOff(s) && 'off'].filter(Boolean).join(' ');
       h += `<div class="cell ${cls}" data-day="${s}"><span class="n">${cur.getDate()}</span>
-        <div class="dots">${calEntries(s).filter((e) => e.kind === 'date').map(() => '<i style="--c:#2e3a4f"></i>').join('')}${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
+        <div class="dots">${calEntries(s).filter((e) => e.kind === 'date').map(() => '<i style="--c:#4f7cff"></i>').join('')}${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
         ${calEntries(s).map((e) => `<span class="tag cal" title="${esc(e.label)}">${calIcon(e)} ${esc(e.label)}</span>`).join('')}
         ${l.slice(0, 3).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}">${esc(i.title)}</span>`).join('')}
         ${l.length > 3 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 3}</span>` : ''}</div>`;
@@ -235,7 +252,7 @@ function weekGrid(start) {
 function eventsBox(d) {
   const l = onDay(ymd(d)).filter((i) => i.type !== 'perso');
   let h = `<div class="box"><span class="pill">événements</span><div style="font-size:12px;color:var(--mut);margin:8px 0 4px">${esc(fmtLong(d))}</div>`;
-  for (const e of calEntries(ymd(d))) h += `<div class="ev" style="--c:#2e3a4f"><div class="ic">${calIcon(e)}</div><div><b>${esc(e.label)}</b><small>${e.kind === 'conge' ? 'Congé' : 'Date importante'}${e.end ? ` · jusqu'au ${esc(fmt(parse(e.end)))}` : ''}</small></div></div>`;
+  for (const e of calEntries(ymd(d))) h += `<div class="ev" style="--c:#4f7cff"><div class="ic">${calIcon(e)}</div><div><b>${esc(e.label)}</b><small>${e.kind === 'conge' ? 'Congé' : 'Date importante'}${e.end ? ` · jusqu'au ${esc(fmt(parse(e.end)))}` : ''}</small></div></div>`;
   if (!l.length && calEntries(ymd(d)).length) return h + '</div>';
   if (!l.length) h += `<div class="empty" style="padding:6px 0">${isOff(ymd(d)) ? 'Congé 🌴' : 'Aucune remise ni examen.'}</div>`;
   for (const i of l) {
@@ -254,7 +271,7 @@ function datesBox() {
   if (!l.length) return '';
   return `<div class="box"><span class="pill">dates importantes</span>${l.map((e) => {
     const n = diffDays(parse(e.start), today());
-    return `<div class="ev" style="--c:#2e3a4f;cursor:pointer" data-day="${e.start}"><div class="ic">${calIcon(e)}</div><div style="flex:1"><b>${esc(e.label)}</b>
+    return `<div class="ev" style="--c:#4f7cff;cursor:pointer" data-day="${e.start}"><div class="ic">${calIcon(e)}</div><div style="flex:1"><b>${esc(e.label)}</b>
       <small>${esc(fmt(parse(e.start)))}${e.end ? ' au ' + esc(fmt(parse(e.end))) : ''}${n > 0 ? ` · dans ${n} j` : n === 0 ? " · aujourd'hui" : ' · en cours'}</small></div></div>`;
   }).join('')}</div>`;
 }
@@ -279,8 +296,8 @@ function viewCours() {
   activeCourses().forEach((c, k) => {
     const open = live().filter((i) => i.courseId === c.id && !i.done).sort(byDue);
     const p = progress(c.id);
-    left += `<div class="ccard ${k % 2 ? 'dark' : ''}" style="--c:${c.color}" data-course="${c.id}">
-      <div class="code"><i></i>${esc(c.code)}</div><div class="badge">${open.length}</div>
+    left += `<div class="ccard" style="--c:${c.color}" data-course="${c.id}">
+      <div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${open.length}</div>
       <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
       <div class="foot"><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><span class="go">voir →</span></div></div>`;
   });
@@ -292,7 +309,7 @@ function viewCours() {
     const n = live().filter((i) => i.courseId === c.id);
     right += `<div class="prog" style="--c:${c.color}" data-course="${c.id}"><div class="ic">${esc(c.code.split('-')[0])}</div>
       <div class="tx"><b>${esc(c.code)}</b><small>${n.filter((i) => i.done).length} sur ${n.length} terminés</small></div>
-      <div class="ring" style="--p:${p}"><span>${p}%</span></div></div>`;
+      <div class="ring" style="--p:${p};--c:${c.color}"><span>${p}%</span></div></div>`;
   }
   right += '</div>';
 
@@ -311,7 +328,7 @@ function viewCoursDetail(c) {
   const all = live().filter((i) => i.courseId === c.id).sort(byDue);
   let h = `<div class="btns" style="justify-content:space-between;margin:0 0 12px"><button class="btn ghost" data-act="back">‹ cours</button>
     <button class="btn ghost" data-act="editCourse" data-id="${c.id}">modifier</button></div>
-    <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><i></i>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
+    <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
     <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>
     <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
   for (const [t, label] of [['examen', 'Examens'], ['devoir', 'Devoirs'], ['remise', 'Remises'], ['lecture', 'Lectures'], ['perso', 'Autres']]) {
@@ -322,37 +339,29 @@ function viewCoursDetail(c) {
   return h;
 }
 
-// ---------- Vue Restants ----------
+// ---------- Vue Évaluations : une colonne par cours ----------
 function viewRestants() {
-  const open = live().filter((i) => !i.done);
-  const t = today(), wkEnd = addDays(monday(t), 6), nxEnd = addDays(wkEnd, 7);
-  let h = hello('Ce qui reste', `${open.length} élément${open.length > 1 ? 's' : ''} à faire`);
-  h += '<div class="stats">';
-  for (const c of activeCourses()) {
-    const l = open.filter((i) => i.courseId === c.id).sort(byDue);
-    h += `<div class="stat" style="--c:${c.color}" data-course="${c.id}"><small>${esc(c.code)}</small><b>${l.length}</b>
-      <small>${l[0] ? 'proch. : ' + esc(rel(l[0]).txt) : 'rien à faire 🎉'}</small></div>`;
-  }
-  h += `<div class="stat" style="--c:#8b95a7"><small>Perso</small><b>${open.filter((i) => !i.courseId).length}</b><small>tâches</small></div></div>`;
+  const t = today();
+  const all = live().filter((i) => ui.filter === 'tout' || i.type === ui.filter);
+  const open = all.filter((i) => !i.done);
+  let h = hello('Évaluations', `${open.length} à faire · ${all.length - open.length} terminée${all.length - open.length > 1 ? 's' : ''}`);
   h += '<div class="filters">' + ['tout', ...Object.keys(TYPES)].map((f) =>
-    `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('') + '</div>';
-
-  const list = open.filter((i) => ui.filter === 'tout' || i.type === ui.filter).sort(byDue);
-  const groups = [
-    ['En retard', (i) => i.due && parse(i.due) < t],
-    ['Cette semaine', (i) => i.due && parse(i.due) >= t && parse(i.due) <= wkEnd],
-    ['Semaine prochaine', (i) => i.due && parse(i.due) > wkEnd && parse(i.due) <= nxEnd],
-    ['Plus tard', (i) => i.due && parse(i.due) > nxEnd],
-    ['Sans date', (i) => !i.due],
-  ];
-  let any = false;
-  for (const [name, fn] of groups) {
-    const g = list.filter(fn);
-    if (!g.length) continue;
-    any = true;
-    h += `<h2>${name}<small>${g.length}</small></h2><div class="list">${g.map((i) => itemRow(i)).join('')}</div>`;
+    `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('')
+    + `<button data-act="toggleDone" class="${ui.showDone ? 'on' : ''}" style="margin-left:auto">${ui.showDone ? '✓ ' : ''}terminées</button></div>`;
+  const cols = activeCourses().map((c) => ({ c, l: all.filter((i) => i.courseId === c.id) }));
+  const perso = all.filter((i) => !i.courseId);
+  if (perso.length) cols.push({ c: { id: '', code: 'Perso', name: 'Tâches personnelles', color: '#8b95a7' }, l: perso });
+  h += '<div class="kanban">';
+  for (const { c, l } of cols) {
+    const show = l.filter((i) => ui.showDone || !i.done).sort((a, b) => a.done - b.done || byDue(a, b));
+    const late = l.filter((i) => !i.done && i.due && parse(i.due) < t).length;
+    h += `<section class="kcol" style="--c:${c.color}"><header ${c.id ? `data-course="${c.id}"` : ''}><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
+      <span class="kcount">${l.filter((i) => !i.done).length}</span></header>
+      ${late ? `<div class="klate">⏰ ${late} en retard</div>` : ''}
+      <div class="kbody">${show.length ? show.map((i) => itemRow(i, { hideCourse: true })).join('') : '<div class="empty">Rien à faire 🎉</div>'}</div></section>`;
   }
-  if (!any) h += '<div class="panel" style="margin-top:14px"><p>Rien à faire. Ajoute un livrable avec le bouton +.</p></div>';
+  h += '</div>';
+  if (!cols.length) h += '<div class="panel"><p>Aucun cours dans cette session.</p></div>';
   return h;
 }
 
@@ -379,7 +388,7 @@ function viewReglages() {
     <p>Dépose le PDF du calendrier : l'app repère les congés (hachurés) et les dates importantes (📌). Tu vérifies la liste avant d'enregistrer.</p>
     <div class="btns" style="justify-content:flex-start"><label class="btn" style="margin:0;text-transform:none;letter-spacing:0;font-size:15px;color:#fff">📄 Déposer le PDF<input id="calPdf" type="file" accept="application/pdf" hidden></label>
     <button class="btn ghost" data-act="addCal">+ ajouter une date</button></div>
-    ${(s.calendar || []).length ? `<div class="list" style="margin-top:12px">${s.calendar.map((e, k) => `<div class="item" style="--c:${e.kind === 'conge' ? '#30a46c' : '#2e3a4f'};cursor:default"><div class="body"><div class="t">${calIcon(e)} ${esc(e.label)}</div><div class="meta">${esc(e.start)}${e.end ? ' au ' + esc(e.end) : ''}</div></div><button class="chk" data-act="delCal" data-k="${k}" aria-label="Supprimer" style="color:var(--bad);border-color:var(--line)">✕</button></div>`).join('')}</div>
+    ${(s.calendar || []).length ? `<div class="list" style="margin-top:12px">${s.calendar.map((e, k) => `<div class="item" style="--c:${e.kind === 'conge' ? '#30a46c' : '#4f7cff'};cursor:default"><div class="body"><div class="t">${calIcon(e)} ${esc(e.label)}</div><div class="meta">${esc(e.start)}${e.end ? ' au ' + esc(e.end) : ''}</div></div><button class="chk" data-act="delCal" data-k="${k}" aria-label="Supprimer" style="color:var(--bad);border-color:var(--line)">✕</button></div>`).join('')}</div>
     <div class="btns"><button class="btn bad" data-act="clearCal">Tout effacer</button></div>` : ''}</div>
 
     <div class="panel"><h3>😀 Émojis par type</h3>
@@ -400,7 +409,9 @@ function viewReglages() {
 function shell() {
   const navBtns = TABS.map(([k, l]) => `<button data-tab="${k}">${ICONS[k]}<span>${l}</span></button>`).join('');
   document.body.innerHTML = `<div class="shell">
-    <aside class="side">${navBtns}<div class="sp"></div></aside>
+    <aside class="side"><div class="me"><div class="bigav" id="sideInit"></div><b id="sideHello"></b><small>Content de te revoir</small></div>
+      <nav class="sidenav">${navBtns}</nav><div class="sp"></div>
+      <div class="breath">🌱<b>Prends des pauses,</b><small>reste positive ✨</small></div></aside>
     <div class="main">
       <header class="top"><div class="topl"><button id="syncBtn" class="sync" title="Synchroniser" aria-label="Synchroniser">⟳</button><select id="sessSel" class="sess" aria-label="Session"></select></div>
         <div class="who"><div style="text-align:right"><b id="whoName"></b>étudiante</div><div class="avatar" id="whoInit"></div></div></header>
@@ -425,6 +436,7 @@ function render() {
   $('#sessSel').value = ui.session;
   const n = data.settings.name || '';
   $('#whoName').textContent = n; $('#whoInit').textContent = (n[0] || '?').toUpperCase();
+  $('#sideInit').textContent = (n[0] || '?').toUpperCase(); $('#sideHello').textContent = `Salut, ${n} 👋`;
   saveUi();
 }
 
@@ -509,6 +521,7 @@ function moveSel(dir) {
 function bindEvents() {
   document.addEventListener('click', (e) => {
     const dlg = $('#dlg');
+    if (e.target.closest('.swatch')) return;
     const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
@@ -522,6 +535,7 @@ function bindEvents() {
     if (d.course) { ui.tab = 'cours'; ui.courseId = d.course; window.scrollTo(0, 0); return render(); }
     switch (d.act) {
       case 'back': ui.courseId = null; return render();
+      case 'toggleDone': ui.showDone = !ui.showDone; return render();
       case 'addCourse': return openCourse();
       case 'editCourse': return openCourse(d.id);
       case 'addPerso': return openItem(null, { type: 'perso', courseId: '', due: ymd(today()) });
@@ -559,6 +573,10 @@ function bindEvents() {
   document.addEventListener('change', (e) => {
     if (e.target.id === 'imp') importJson(e.target.files[0]);
     if (e.target.id === 'calPdf' && e.target.files[0]) importCalendarPdf(e.target.files[0]);
+    if (e.target.dataset.colorfor) {
+      const c = data.courses.find((x) => x.id === e.target.dataset.colorfor);
+      if (c) { c.color = e.target.value; c.updatedAt = now(); touch(); }
+    }
   });
   $('#fab').onclick = () => openItem();
   $('#syncBtn').onclick = () => sync(true);
