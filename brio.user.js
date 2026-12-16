@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.3.1
+// @version      1.3.2
 // @description  Envoie les évaluations Brio (examens, remises, devoirs) vers le Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -67,8 +67,12 @@
       .filter((card) => !site || (card.querySelector('.p-element-liste-evaluations__nom, a')?.getAttribute('href') || '').startsWith(`/sites/${site}/`));
     // Secours si Brio change ses classes : carte = bloc autour du lien qui contient « Pondération »
     if (!cards.length && site) {
-      cards = [...doc.querySelectorAll(`a[href^="/sites/${site}/evaluations/${site}-"]`)].map((a) => {
-        let el = a; for (let k = 0; k < 6 && el.parentElement && !/Pond[ée]ration/.test(el.innerText); k++) el = el.parentElement;
+      // On remonte depuis chaque lien tant que le bloc parent ne contient qu'une seule évaluation
+      const sel = `a[href^="/sites/${site}/evaluations/${site}-"]`;
+      const hrefOf = (x) => (x.getAttribute('href') || '').replace(/\/$/, '');
+      cards = [...doc.querySelectorAll(sel)].map((a) => {
+        let el = a;
+        while (el.parentElement && el.parentElement !== doc.body && new Set([...el.parentElement.querySelectorAll(sel)].map(hrefOf)).size === 1) el = el.parentElement;
         return el;
       });
     }
@@ -78,7 +82,7 @@
       const href = a?.getAttribute('href') || '';
       const evalId = (href.match(/evaluations\/([^/]+)/) || [])[1] || title;
       // Le texte caché (accessibilité) contient parfois l'année complète : on le préfère
-      const hidden = [...card.querySelectorAll('.p-element-liste-evaluations__dates-conteneur .m-u--visually-hidden')].map((e) => e.textContent).join(' ');
+      const hidden = [...card.querySelectorAll('.p-element-liste-evaluations__dates-conteneur .m-u--visually-hidden, [class*="dates"] .m-u--visually-hidden')].map((e) => e.textContent).filter((t, k, a) => a.indexOf(t) === k).join(' ');
       const visible = card.querySelector('.p-date-evaluation__dates-effectives')?.textContent
         || ((card.innerText.split(/D[ée]roulement\s*:?/)[1] || '').split('\n').map((x) => x.trim()).filter(Boolean)[0] || '');
       const dateText = (hidden || visible).replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
@@ -95,7 +99,7 @@
         url: href ? location.origin + href : '',
         notes: dateText,
       };
-    }).filter((i) => i.title);
+    }).filter((i, k, arr) => i.title && arr.findIndex((x) => x.id === i.id) === k);
   }
 
   // ---------- GitHub (même fichier que l'app) ----------
