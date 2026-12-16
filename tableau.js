@@ -2,9 +2,9 @@
    Chargé avant app.js ; utilise ses fonctions globales au moment de l'appel. */
 'use strict';
 
-const DOW_UP = ['LUN', 'MAR', 'MER', 'JEU', 'VEN', 'SAM', 'DIM'];
-const DOW_SHORT = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
-const dowOf = (d) => (d.getDay() + 6) % 7;
+const DOW_UP = ['DIM', 'LUN', 'MAR', 'MER', 'JEU', 'VEN', 'SAM'];
+const DOW_SHORT = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
+const dowOf = (d) => d.getDay(); // 0 = dimanche
 const mascot = () => (data.settings.mascotImg && /^data:image\//.test(data.settings.mascotImg) ? `<img class="mimg" src="${data.settings.mascotImg}" alt="">` : esc(data.settings.mascot || '🐳'));
 
 // Image de mascotte : recadrée en carré 256 px (JPEG), gardée dans les données privées synchronisées
@@ -84,7 +84,7 @@ function statsRow() {
   return `<div class="kpis">
     ${card('blue', '📌', week.length, 'À faire cette semaine', byType || 'semaine tranquille', 'data-dash="semaine"')}
     ${card('pink', '⚠️', late.length, 'En retard', late.length ? esc(late[0].title) : 'rien en retard 🎉', 'data-tab="restants"')}
-    ${card('green', '🏆', done.length, 'Terminés', `+${doneWeek} depuis lundi`, 'data-tab="restants"')}
+    ${card('green', '🏆', done.length, 'Terminés', `+${doneWeek} depuis dimanche`, 'data-tab="restants"')}
     ${card('violet', ic('examen'), nextEx ? (exDays === 0 ? "auj." : exDays + ' j') : '·', 'Prochain examen', nextEx ? esc(((course(nextEx.courseId) || {}).code || '') + ' · ' + nextEx.title) : 'aucun à venir', 'data-dash="examens"')}
   </div>`;
 }
@@ -177,7 +177,7 @@ function miniCal() {
   for (let k = 0; k < 42; k++) {
     if (k === 35 && cur.getMonth() !== base.getMonth()) break;
     const s = ymd(cur), n = onDay(s).filter((i) => !i.done).length, cal = calEntries(s).length;
-    const cls = [cur.getMonth() !== base.getMonth() && 'out', s === tS && 'today', dowOf(cur) > 4 && 'we', isOff(s) && 'off'].filter(Boolean).join(' ');
+    const cls = [cur.getMonth() !== base.getMonth() && 'out', s === tS && 'today', cur.getDay() % 6 === 0 && 'we', isOff(s) && 'off'].filter(Boolean).join(' ');
     cells += `<button class="${cls}" data-mday="${s}">${cur.getDate()}${n || cal ? `<i style="--c:${n ? colorOf(onDay(s).find((i) => !i.done)) : 'var(--acc)'}"></i>` : ''}</button>`;
     cur = addDays(cur, 1);
   }
@@ -185,7 +185,7 @@ function miniCal() {
   return `<div class="box mini"><div class="boxh"><h2 style="text-transform:capitalize">${MONTHS_L[base.getMonth()]} ${base.getFullYear()}</h2>
     <div class="mnav"><button data-mini="-1" aria-label="Mois précédent">‹</button><button data-mini="1" aria-label="Mois suivant">›</button></div></div>
     <div class="seg xs">${[['mois', 'M'], ['semaine', 'S'], ['jour', 'J']].map(([k, n]) => `<button data-calgo="${k}" title="Vue ${k}">${n}</button>`).join('')}</div>
-    <div class="mgrid">${['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((x) => `<span>${x}</span>`).join('')}${cells}</div>
+    <div class="mgrid">${['D', 'L', 'M', 'M', 'J', 'V', 'S'].map((x) => `<span>${x}</span>`).join('')}${cells}</div>
     ${next ? `<p class="mnext">${calIcon(next)} ${esc(fmt(parse(next.start)))} · ${esc(next.label)}</p>` : ''}</div>`;
 }
 
