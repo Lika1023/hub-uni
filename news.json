@@ -1,11 +1,131 @@
 {
  "items": [
   {
+   "cat": "Québec",
+   "title": "Début de St-Roch XP hors-série",
+   "link": "https://ici.radio-canada.ca/videos/1-10837650/debut-st-roch-xp-hors-serie",
+   "desc": "BLEU FEU prolonge son festival St-Roch XP en inaugurant mercredi soir une séquence de trois spectacles gratuits en formule hors-série.",
+   "ts": 1797467985000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bellavance-st-roch-xp-bleufeu.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Cyberattaques : Ottawa conseille aux Canadiens de garder de l'argent comptant",
+   "link": "https://ici.radio-canada.ca/videos/1-10837643/cyberattaques-ottawa-conseille-aux-canadiens-garder-argent-comptant",
+   "desc": "Ottawa recommande aux Canadiens de conserver de l'argent comptant et de prévoir une trousse d'urgence en vue de possibles cyberattaques. Pour décortiquer ces recommandations, Louis-Simon Lapointe s’est entretenu avec Éri",
+   "ts": 1797467829000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-lapointe-eric-parent-president-eva-technologies.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Policier happé : 45 mois de prison pour un chauffard qui a tenté 141 fois son examen",
+   "link": "https://ici.radio-canada.ca/article/info/2307952/conduite-dangereuse-policier-moto-quebec",
+   "desc": "L&#x27;automobiliste de 72&nbsp;ans a gravement blessé un policier à moto près du Centre Vidéotron en&nbsp;2025.",
+   "ts": 1797462937000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/police-quebec-spvq-generique-moto.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Accord Canada-Inde : qu’est-ce que ça change réellement?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557798/comprendre-alliances-commerciales",
+   "desc": "Dans le cadre du segment hebdomadaire Comprendre, C’est encore mieux l’après-midi s’est intéressé aux alliances commerciales et leurs implications au niveau des marchés internationaux. Pour décortiquer l’enjeu, Yan Cimon",
+   "ts": 1797462538000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/poignee-main.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Charles Pellerin s’ouvre sur la masculinité positive",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557802/gentilhomme-charles-pellerin-en-rodage-a-quebec-ce-soir",
+   "desc": "Charles Pellerin prépare son deuxième one-man-show , Gentilhomme , qui porte sur la masculinité positive, ses anciennes relations amoureuses, ainsi que sa nouvelle réalité de papa. Il était au micro de Guillaume Dumas qu",
+   "ts": 1797462538000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/charles-pellerin-ceml.jpg"
+  },
+  {
    "cat": "Grands titres",
-   "title": "La loi fédérale sur les projets d’intérêt national sanctionnée",
+   "title": "Le gouvernement albertain répond à une faille de cybersécurité",
+   "link": "https://ici.radio-canada.ca/article/info/2307921/incident-cybersecurite-alberta-gouvernement",
+   "desc": "L’ampleur et l’impact de l’incident sont en cours d&#x27;évaluation.&nbsp;",
+   "ts": 1797462021000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Tirs contre un consulat et des synagogues : le SCRS pointe l’Iran",
+   "link": "https://ici.radio-canada.ca/article/info/2307850/fusillades-toronto-scrs-enquete-iran",
+   "desc": "Le directeur du Service canadien du renseignement se garde toutefois d&#x27;accuser formellement l&#x27;Iran.",
+   "ts": 1797461490000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-shooting-us-consulate.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Inexactitudes dans son CV : la ministre Anne Nguyen défend son parcours scolaire",
+   "link": "https://ici.radio-canada.ca/article/info/2307849/ministre-anne-nguyen-inexactitudes-cv-defense-parcours",
+   "desc": "Selon La &nbsp; Presse , son parcours scolaire ne serait peut-être pas aussi prestigieux qu’elle le laissait croire.",
+   "ts": 1797460366000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-69374.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dune 3 : un film « très enivrant à faire », dit Denis Villeneuve",
+   "link": "https://ici.radio-canada.ca/article/info/2307933/dune-troisieme-partie-entrevue-denis-villeneuve",
+   "desc": "Le cinéaste est à Montréal pour présenter la conclusion de la saga Dune, en salles vendredi.",
+   "ts": 1797460174000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/denis-villeneuve-dune-3-entrevue-radio-canada.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Redécoupage : le DGEQ invite les élus à agir maintenant s’ils veulent changer les critères",
+   "link": "https://ici.radio-canada.ca/article/info/2307797/carte-electorale-quebec-criteres-cre",
+   "desc": "Les prochaines élections seront suivies d&#x27;un autre cycle de révision de la carte électorale, rappelle-t-il.",
+   "ts": 1797456084000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-francois-blanchet-dgeq-34448.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Frappe israélienne en Syrie : quatre Casques bleus tués « par erreur »",
+   "link": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
+   "desc": "L&#x27;armée israélienne affirme que les circonstances de l&#x27;incident feront l&#x27;objet d&#x27;une enquête approfondie.",
+   "ts": 1797454960000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-onu-casque-bleus-golan-syrie-israel.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "La fermeture de l’unité de psychiatrie de l’Hôpital de Thetford annulée",
+   "link": "https://ici.radio-canada.ca/article/info/2307874/maintien-services-hospitalisation-psychiatrie-thetford-mines",
+   "desc": "Santé Québec Chaudière-Appalaches renonce à la convertir en résidence à assistance continue en santé mentale.",
+   "ts": 1797453485000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-thetford-mines-cisss-chaudiere-appalaches.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quand l’impression 3D brouille les lignes de l’artisanat",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10837288/quand-impression-3d-brouille-lignes-artisanat",
+   "desc": "Les objets fabriqués à partir d’imprimantes&nbsp;3D sont de plus en plus fréquents dans les marchés de Noël. Où tracer la ligne de l’artisanat avec l’arrivée des nouvelles technologies?",
+   "ts": 1797453000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "« Une aberration » : des organismes ne veulent plus de logements abordables intermédiaires",
+   "link": "https://ici.radio-canada.ca/article/info/2307812/logement-crise-intermediaire-abordable-sociaux",
+   "desc": "Ce type d&#x27;appartement peut être loué à 150&nbsp;% du prix du loyer médian.",
+   "ts": 1797451294000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/images-generiques-de-logements-a-louer-a-montreal-crise-logement-itinerance-a-louer-logement-vides-etc-sur-la-photo-photo-prise-a-montreal-quebec-le-26-juin-2026-20260626-photo-ivanoh-demersradi-15214.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le projet de l’Espace Hubert-Reeves est abandonné dans Charlevoix",
+   "link": "https://ici.radio-canada.ca/article/info/2307863/abandon-espace-hubert-reeves-charlevoix",
+   "desc": "Il manquait environ 2&nbsp;M$ pour compléter le montage financier du projet évalué à 20&nbsp;M$.",
+   "ts": 1797451229000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/espace-hubert-reeves-ehr-observatoire-geosphere-charlevoix.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "C-39 : la loi fédérale sur les projets dits d’intérêt national sanctionnée",
    "link": "https://ici.radio-canada.ca/article/info/2307800/projet-loi-c-39-adopte-senat-grand-projet-interet-national",
    "desc": "Des assouplissements réglementaires permettront d&#x27;accélérer des projets d&#x27;infrastructure.",
-   "ts": 1797449484000,
+   "ts": 1797451026000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carney-anase-manille.jpg"
   },
   {
@@ -15,14 +135,6 @@
    "desc": "Des actions seront mises en place pour accentuer le recrutement d&#x27;enseignants d&#x27;anglais.",
    "ts": 1797448697000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-services-scolaire-des-navigateurs-cssdn.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Braquages de domicile : Doug Ford presse Mark Carney de protéger la légitime défense",
-   "link": "https://ici.radio-canada.ca/article/info/2307736/ontario-vol-domicile-doug-ford-ottawa",
-   "desc": "Sanctions plus fortes et légitime défense&nbsp;: Ottawa devrait modifier le Code criminel, affirme Doug Ford.",
-   "ts": 1797447503000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doug-ford-mark-carney-ottawa.jpg"
   },
   {
    "cat": "Grands titres",
@@ -39,14 +151,6 @@
    "desc": "La Cour supérieure demande aux autorités carcérales de recommencer le processus de révision de la cote de sécurité carcérale d’Alexandre Bissonnette.",
    "ts": 1797441140000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-2.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Frappe israélienne en Syrie : deux Casques bleus tués « par erreur »",
-   "link": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
-   "desc": "L&#x27;armée israélienne affirme que les circonstances de l&#x27;incident feront l&#x27;objet d&#x27;une enquête approfondie.",
-   "ts": 1797439367000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-onu-casque-bleus-golan-syrie-israel.jpg"
   },
   {
    "cat": "Grands titres",
@@ -106,14 +210,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Comment préserver le patrimoine bâti?",
-   "link": "https://ici.radio-canada.ca/article/info/2304180/citation-patrimoine-municipalite-bati-demolition",
-   "desc": "Voici un survol des outils existants pour éviter que des bâtiments qui témoignent du passé disparaissent.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/patrimoine-bati-rimouski-automne-immeubles-patrimoinerimouski45.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Déjà de l’IA dans plus de la moitié des thèses de doctorat au Québec",
    "link": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
    "desc": "La part de thèses et de mémoires rédigés ou retouchés par l’IA est passée de 24&nbsp;% à 68&nbsp;% de 2024 à 2026.",
@@ -127,38 +223,6 @@
    "desc": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote d&#x27;Alexandre Bissonnette.",
    "ts": 1797411600000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Primes en région : grogne parmi les médecins spécialistes au Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique",
-   "desc": "Des médecins déplorent une iniquité entre les spécialités dans la répartition par la FMSQ.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/medical-chirurgie-instrument-medecine-sante-quebec.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Douglas Clark et les seigneurs de l’Arctique : 30 ans à étudier les ours polaires de Wapusk",
-   "link": "https://ici.radio-canada.ca/article/info/recit/17480/ours-polaires-empreintes-churchill-manitoba",
-   "desc": "En trois décennies de recherches, Douglas Clark a vu le monde des ours polaires se transformer.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/empreintes-ours-polaire-churchill-conducteur.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Un gars, une fille : toujours sans filtre 30 ans plus tard",
-   "link": "https://ici.radio-canada.ca/article/info/2307706/un-gars-une-fille-30-ans-12e-saison-guy-sylvie",
-   "desc": "Près de 30&nbsp;ans après ses débuts, la série revient le 7&nbsp;janvier pour une 12e&nbsp;saison.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/un-gars-une-fille-saison-12-sylvie-leonard-guy-a-lepage.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Bien manger en 2027 malgré la hausse des prix : les stratégies d’experts à l’épicerie",
-   "link": "https://ici.radio-canada.ca/article/info/2307690/astuces-epicerie-abordable-hausse-prix",
-   "desc": "Ajuster ses habitudes d&#x27;achat permetterait de bien manger sans alourdir son budget.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epicerie-caisse-ontario-client-caissiere.jpg"
   },
   {
    "cat": "Québec",
@@ -177,38 +241,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joel-lightbound-31191.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Xi et Trump conviennent de coopérer dans les puces électroniques, selon Pékin",
-   "link": "https://ici.radio-canada.ca/article/info/2307723/xi-trump-cooperation-puces-electroniques",
-   "desc": "Washington multiplie depuis 2022 les restrictions sur l&#x27;exportation de puces de pointe vers la Chine.",
-   "ts": 1797398677000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Accident d’avion mortel à LaGuardia : deux contrôleurs aériens congédiés",
-   "link": "https://ici.radio-canada.ca/article/info/2307704/accident-avion-laguardia",
-   "desc": "Les pilotes canadiens Antoine Forest et Mackenzie Gunther y ont perdu la vie.",
-   "ts": 1797388675000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-canada-laguardia.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Sommet du G20 : Trump dit que Poutine veut la paix, mais doute de Zelensky",
-   "link": "https://ici.radio-canada.ca/article/info/2307567/sommet-g20-trump-rejet-regulation-ia",
-   "desc": "Le sommet organisé en Floride a été happé par les tensions autour de la guerre en Ukraine.",
-   "ts": 1797387108000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-g20-20485.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Un week-end record en vue dans les cinémas grâce à « Dunesday »",
-   "link": "https://ici.radio-canada.ca/article/info/2307700/week-end-record-cinemas-dunesday",
-   "desc": "Dune &nbsp; 3 et Avengers &nbsp; : Docteur Doom devraient rapporter environ 500&nbsp;M$&nbsp;US en fin de semaine.",
-   "ts": 1797384662000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doomsday-marvel-avengers-movie-trailer.png"
-  },
-  {
    "cat": "Québec",
    "title": "Une baisse de taxes pour plus de la moitié des contribuables de Baie-Saint-Paul",
    "link": "https://ici.radio-canada.ca/article/info/2307590/hausse-taxes-municipales-baie-saint-paul",
@@ -225,14 +257,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/remparts-quebec-kornei-korneyev-entrainement.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Le recours à l’aide médicale à mourir en hausse de 8 % au Canada",
-   "link": "https://ici.radio-canada.ca/article/info/2307689/aide-medicale-mourir-augmentation",
-   "desc": "Un rapport de Santé Canada indique que 17&nbsp;953&nbsp;personnes y ont eu recours en&nbsp;2025.",
-   "ts": 1797380761000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-medicale-mourir-amm.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Deux artistes de Québec réunis dans le spectacle hommage « Bee Gees Celebration »",
    "link": "https://ici.radio-canada.ca/videos/1-10836575/deux-artistes-quebec-reunis-dans-spectacle-hommage-bee-gees-celebration",
@@ -241,28 +265,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bee-gees-celebration.png"
   },
   {
-   "cat": "Grands titres",
-   "title": "Événements météo extrêmes au pays : les changements climatiques officiellement en cause",
-   "link": "https://ici.radio-canada.ca/article/info/2307661/phenomenes-meteo-rechauffement-climatique-canada",
-   "desc": "Environnement Canada fait le point sur les 10&nbsp;évènements météorologiques les plus marquants de l'année.",
-   "ts": 1797379360000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/outages-utility-disruptions-british-columbia.png"
-  },
-  {
    "cat": "Québec",
    "title": "Les postes vacants en hausse dans la Capitale-Nationale",
    "link": "https://ici.radio-canada.ca/videos/1-10836574/postes-vacants-en-hausse-dans-capitale-nationale",
    "desc": "Selon Québec International, 18 065 postes sont vacants dans la grande région de Québec. Le président et chef de la direction de la Chambre de commerce et d'industrie de Québec, Frédérik Boisvert, explique les conséquence",
    "ts": 1797379277000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-frederik-boisvert-chambre-commerce-industrie-quebec.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Argent comptant et trousse d’urgence : voici les conseils d’Ottawa en vue de cyberattaques",
-   "link": "https://ici.radio-canada.ca/article/info/2307632/chine-russie-cyberattaque",
-   "desc": "Le gouvernement a publié son «&nbsp;Plan d&#x27;action pour renforcer la cyberrésilience du Canada&nbsp;».",
-   "ts": 1797377774000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parlement-canada-colline-parlementaire-ottawa-rentree-drapeau-edifice-centre-grues-travaux-84407.jpg"
   },
   {
    "cat": "Québec",
@@ -311,14 +319,6 @@
    "desc": "Pierre-Yves Charest pointe le moratoire sur la construction à Lévis, qui a plombé les liquidités du groupe.",
    "ts": 1797365625000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/emergence-oikos.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "En pleine crise, les employés de la SNAP Québec veulent se syndiquer",
-   "link": "https://ici.radio-canada.ca/article/info/2307546/snap-quebec-processus-syndicat-alain-branchaud",
-   "desc": "Les employés sont plongés dans une crise après le congédiement du directeur général Alain Branchaud.",
-   "ts": 1797359348000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/conference-de-presse-de-snap-societe-pour-la-nature-et-les-parcs-du-canada-section-quebec-sur-la-photo-gauche-a-droite-alain-branchaud-pdg-de-snap-quebec-photo-prise-a-montreal-quebec-le-13-janv-8681.jpg"
   }
  ]
 }
