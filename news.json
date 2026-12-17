@@ -2,11 +2,147 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Trump met son veto à une loi pour la transparence dans l’affaire Epstein",
-   "link": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein",
-   "desc": "La loi visait à contraindre son administration à divulguer davantage de documents.",
-   "ts": 1797486145000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-maison-blanche-96385.jpg"
+   "title": "Dossier Epstein : la Chambre inflige un revers cinglant à Trump en rejetant son veto",
+   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
+   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
+   "ts": 1797525083000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeffrey-epstein-documents-departement-americain-de-la-justice.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nvidia : le secrétaire au Commerce Howard Lutnick dans la ligne de mire des élus",
+   "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+   "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
+   "ts": 1797522714000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le transporteur aérien Transat lance un avertissement à propos de sa survie",
+   "link": "https://ici.radio-canada.ca/article/info/2308012/air-transat-survie-carburant",
+   "desc": "La compagnie continue de subir les conséquences des prix élevés du kérosène.",
+   "ts": 1797519517000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-transat-53112.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Joe Bocan en spectacle piano-voix spécial Noël",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558394/joe-bocan-en-spectacle-au-grand-theatre",
+   "desc": "Joe Bocan sera en spectacle jeudi soir au Grand Théâtre pour présenter un numéro de piano-voix spécial Noël. L’artiste était au micro d’Alexandre Duval pour en discuter.",
+   "ts": 1797516511000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/joe-bocan-premiere-heure.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "CV d’Anne Nguyen : « On ne peut pas s’inventer un diplôme », dit le PCQ",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558746/maite-blanchette-vezina-au-sujet-affaire-anne-nguyen",
+   "desc": "Pour discuter du dossier d’Anne Nguyen, la ministre déléguée à l’Intelligence artificielle et au Numérique qui aurait inventé des diplômes d’études supérieures et des expériences de gestion, Maïté Blanchette Vézina, dépu",
+   "ts": 1797516009000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "IA : le Canada multiplie les alliances pour s’émanciper de la Silicon Valley",
+   "link": "https://ici.radio-canada.ca/article/info/2307604/canada-partenariats-ia-europe-inde-australie",
+   "desc": "Le Canada a déjà signé des partenariats avec plusieurs pays européens, l&#x27;Inde et l&#x27;Australie.",
+   "ts": 1797515741000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-5049.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Poursuites de 53 M$ : Blaney justifie l’absence de provisions",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558373/bilan-2026-ville-levis",
+   "desc": "Un an après son arrivée en poste à la tête de Lévis, le maire Steven Blaney était sur les ondes de Première heure pour y faire son premier bilan.",
+   "ts": 1797512992000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-prosperite-levis-61413.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Québec plafonne l’augmentation des droits de scolarité à 3 %",
+   "link": "https://ici.radio-canada.ca/article/info/2307977/quebec-plafonne-augmentation-droits-scolarite",
+   "desc": "Le gouvernement devait agir à l’approche de l’expiration d’une loi adoptée en&nbsp;2022.",
+   "ts": 1797505394000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-mcgill-montreal-automne-etudiant-ecole-enseignement-superieur-campus.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
+   "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
+   "desc": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domestic-politics-51798.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La ministre Anne Nguyen a menti sur ses formations et expériences",
+   "link": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
+   "desc": "Des CV consultés par Radio-Canada prouvent qu’elle a inventé des diplômes et des réalisations.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les supermarchés en état d’alerte face aux cyberattaques",
+   "link": "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
+   "desc": "Des pirates ont fait augmenter la température de réfrigérateurs en Europe cet automne.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/comptoir-viandes-epicerie-refrigerateur.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud",
+   "link": "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud",
+   "desc": "Deux millions de personnes ont besoin d’aide humanitaire dans cette région du monde.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/secheresse-el-nino-fidji-pacifique.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Consignaction : Québec repousse l’échéance pour atteindre 400 lieux de retour",
+   "link": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
+   "desc": "L&#x27;organisme aura quatre mois de plus, soit jusqu&#x27;au 15&nbsp;juillet, pour compléter son réseau.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-retour-consigne-recuperatrices.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La périlleuse intersaison de Ferrari",
+   "link": "https://ici.radio-canada.ca/article/sports/2307906/la-perilleuse-intersaison-de-ferrari",
+   "desc": "Un peu moins de trois mois nous séparent (déjà) du début de la saison 2027 de formule 1.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ferrari-abou-dhabi-2026.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le portrait de la violence à l’école doit être manipulé avec prudence, selon une experte",
+   "link": "https://ici.radio-canada.ca/article/info/2307938/violence-ecole-portrait-ministere-experte",
+   "desc": "Québec a rendu public un portrait détaillé des incidents de violence recensés dans les écoles québécoises.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violence-ecole-augmentation-nouvelle-ecosse.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’impression 3D, l’IA et la contrefaçon s’incrustent dans les marchés d’artisans",
+   "link": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
+   "desc": "Le Conseil des métiers d’art du Québec se questionne sur de possibles cas de plagiat.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Steven Blaney regarde en avant",
+   "link": "https://ici.radio-canada.ca/article/info/2307974/steven-blaney-maire-levis-bilan-moratoire-budget",
+   "desc": "Après une première année de mandat en dents de scie, le maire de Lévis préfère se projeter dans le temps.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-entrevue-bilan-fin-annee-levis.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "La mobilisation beauceronne derrière les Jeux du Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2307342/jeux-quebec-saint-georges-beauce",
+   "desc": "Dans près de 200&nbsp;jours, 3500&nbsp;athlètes débarqueront à Saint-Georges pour la 61 e &nbsp;finale des Jeux du Québec.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeux-quebec-saint-georges-mascotte.jpg"
   },
   {
    "cat": "Grands titres",
@@ -49,7 +185,7 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-lapointe-eric-parent-president-eva-technologies.png"
   },
   {
-   "cat": "Québec",
+   "cat": "Grands titres",
    "title": "Policier happé : 45 mois de prison pour un chauffard qui a tenté 141 fois son examen",
    "link": "https://ici.radio-canada.ca/article/info/2307952/conduite-dangereuse-policier-moto-quebec",
    "desc": "L&#x27;automobiliste de 72&nbsp;ans a gravement blessé un policier à moto près du Centre Vidéotron en&nbsp;2025.",
@@ -74,14 +210,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Le gouvernement albertain répond à une faille de cybersécurité",
-   "link": "https://ici.radio-canada.ca/article/info/2307921/incident-cybersecurite-alberta-gouvernement",
-   "desc": "L’ampleur et l’impact de l’incident sont en cours d&#x27;évaluation.&nbsp;",
-   "ts": 1797462021000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Tirs contre un consulat et des synagogues : le SCRS pointe l’Iran",
    "link": "https://ici.radio-canada.ca/article/info/2307850/fusillades-toronto-scrs-enquete-iran",
    "desc": "Le directeur du Service canadien du renseignement se garde toutefois d&#x27;accuser formellement l&#x27;Iran.",
@@ -90,35 +218,11 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Inexactitudes dans son CV : la ministre Anne Nguyen défend son parcours scolaire",
-   "link": "https://ici.radio-canada.ca/article/info/2307849/ministre-anne-nguyen-inexactitudes-cv-defense-parcours",
-   "desc": "Selon La &nbsp; Presse , son parcours scolaire ne serait peut-être pas aussi prestigieux qu’elle le laissait croire.",
-   "ts": 1797460366000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-69374.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Dune 3 : un film « très enivrant à faire », dit Denis Villeneuve",
    "link": "https://ici.radio-canada.ca/article/info/2307933/dune-troisieme-partie-entrevue-denis-villeneuve",
    "desc": "Le cinéaste est à Montréal pour présenter la conclusion de la saga Dune, en salles vendredi.",
    "ts": 1797460174000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/denis-villeneuve-dune-3-entrevue-radio-canada.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Redécoupage : le DGEQ invite les élus à agir maintenant s’ils veulent changer les critères",
-   "link": "https://ici.radio-canada.ca/article/info/2307797/carte-electorale-quebec-criteres-cre",
-   "desc": "Les prochaines élections seront suivies d&#x27;un autre cycle de révision de la carte électorale, rappelle-t-il.",
-   "ts": 1797456084000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-francois-blanchet-dgeq-34448.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Frappe israélienne en Syrie : quatre Casques bleus tués « par erreur »",
-   "link": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
-   "desc": "L&#x27;armée israélienne affirme que les circonstances de l&#x27;incident feront l&#x27;objet d&#x27;une enquête approfondie.",
-   "ts": 1797454960000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-onu-casque-bleus-golan-syrie-israel.jpg"
   },
   {
    "cat": "Québec",
@@ -130,8 +234,8 @@
   },
   {
    "cat": "Québec",
-   "title": "Quand l’impression 3D brouille les lignes de l’artisanat",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10837288/quand-impression-3d-brouille-lignes-artisanat",
+   "title": "L’impression 3D a-t-elle sa place dans les marchés d’artisans?",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10837288/impression-3d-a-t-elle-sa-place-dans-marches-artisans",
    "desc": "Les objets fabriqués à partir d’imprimantes&nbsp;3D sont de plus en plus fréquents dans les marchés de Noël. Où tracer la ligne de l’artisanat avec l’arrivée des nouvelles technologies?",
    "ts": 1797453000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
@@ -153,14 +257,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/espace-hubert-reeves-ehr-observatoire-geosphere-charlevoix.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "C-39 : la loi fédérale sur les projets dits d’intérêt national sanctionnée",
-   "link": "https://ici.radio-canada.ca/article/info/2307800/projet-loi-c-39-adopte-senat-grand-projet-interet-national",
-   "desc": "Des assouplissements réglementaires permettront d&#x27;accélérer des projets d&#x27;infrastructure.",
-   "ts": 1797451026000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carney-anase-manille.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Fin de l’anglais intensif sur la Rive-Sud de Québec : la décision repoussée d’un an",
    "link": "https://ici.radio-canada.ca/article/info/2307834/fin-anglais-intensif-navigateurs-decision",
@@ -169,28 +265,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-services-scolaire-des-navigateurs-cssdn.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Le Royaume-Uni prévoit faire payer chaque foyer pour financer la BBC",
-   "link": "https://ici.radio-canada.ca/article/info/2307805/royaume-uni-redevance-financement-bbc",
-   "desc": "Le modèle actuel est fondé sur une redevance versée seulement par les foyers équipés d’un téléviseur.",
-   "ts": 1797442943000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bbc-londres.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Le tueur de la mosquée de Québec verra sa cote de sécurité révisée",
    "link": "https://ici.radio-canada.ca/en-bref/90-18241/tuerie-grande-mosquee-quebec-bissonnette-code-securite",
    "desc": "La Cour supérieure demande aux autorités carcérales de recommencer le processus de révision de la cote de sécurité carcérale d’Alexandre Bissonnette.",
    "ts": 1797441140000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-2.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Kiev et Moscou procèdent à la deuxième phase d’un important échange de prisonniers",
-   "link": "https://ici.radio-canada.ca/article/info/2307745/ukraine-russie-echange-prisonniers-phase-deux",
-   "desc": "Steve Witkoff et Jared Kushner ont tenu des réunions à huis clos avec des délégations des deux camps.",
-   "ts": 1797434408000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prisonnier-guerre-ukrainien-soldat-liberation.jpg"
   },
   {
    "cat": "Québec",
@@ -209,52 +289,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bouchard-entraineur-ski-fond-alex-harvey.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Nvidia : Jensen Huang reconnaît d’autres liaisons, selon le New York Times",
-   "link": "https://ici.radio-canada.ca/article/info/2307732/nvidia-huang-femmes-etrangeres-liaisons-new-york-times",
-   "desc": "Il aurait reconnu les faits lors d&#x27;une audition classifiée. On ignore quand ces relations auraient eu lieu.",
-   "ts": 1797425010000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-nvidia.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Prisonniers ukrainiens : « Leur état est effroyable »",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557301/russie-annonce-avoir-echange-500-prisonniers-guerre-chaque-camp",
    "desc": "Une opération d’échange de prisonniers entre la Russie et l’Ukraine a débuté mardi et se poursuivra dans les prochains jours, avec comme objectif que&nbsp; 3 400 soldats puissent rentrer à la maison. Mercredi matin, 500 ",
    "ts": 1797422847000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/echange-prisonnier-guerre-ukraine-russie.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Séquestrés, agressés, drogués : des jeunes vulnérables victimes d’incidents alarmants au N.-B.",
-   "link": "https://ici.radio-canada.ca/article/info/2307551/moncton-youth-impact-jeunesse-drogue-violence",
-   "desc": "Des jeunes qui habitaient dans un établissement sécurisé ont été mis en danger lors de fugues.",
-   "ts": 1797417659000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeune-itinerance-rue-dpj.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Itinérance : des refuges aux airs de mini-hôpitaux",
-   "link": "https://ici.radio-canada.ca/article/info/2307637/itinerance-refuges-mini-hopitaux",
-   "desc": "Face à la crise humanitaire causée par l’itinérance, des organismes font plus de prise en charge médicale.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/soins-personnes-itinerantes.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Déjà de l’IA dans plus de la moitié des thèses de doctorat au Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
-   "desc": "La part de thèses et de mémoires rédigés ou retouchés par l’IA est passée de 24&nbsp;% à 68&nbsp;% de 2024 à 2026.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/detresse-psychologique-sante-mentale-etudiants.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L'auteur de l'attentat à la mosquée de Québec obtient la révision de sa cote de sécurité",
-   "link": "https://ici.radio-canada.ca/article/info/2307709/alexandre-bissonnette-cote-securite-mosquee-quebec",
-   "desc": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote d&#x27;Alexandre Bissonnette.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png"
   },
   {
    "cat": "Québec",
@@ -266,59 +306,19 @@
   },
   {
    "cat": "Québec",
+   "title": "Le tueur de la grande mosquée obtient la révision de sa cote de sécurité",
+   "link": "https://ici.radio-canada.ca/article/info/2307709/alexandre-bissonnette-cote-securite-mosquee-quebec",
+   "desc": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote d&#x27;Alexandre Bissonnette.",
+   "ts": 1797411600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png"
+  },
+  {
+   "cat": "Québec",
    "title": "Plus de 13 G$ d’investissements pour la région de Québec, rappelle Lightbound",
    "link": "https://ici.radio-canada.ca/article/info/2307687/bilan-joel-lightbound-lieutenant-carney-quebec",
    "desc": "Joël Lightbound estime «&nbsp;avoir coché beaucoup de cases&nbsp;» en&nbsp;2026.",
    "ts": 1797411600000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joel-lightbound-31191.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une baisse de taxes pour plus de la moitié des contribuables de Baie-Saint-Paul",
-   "link": "https://ici.radio-canada.ca/article/info/2307590/hausse-taxes-municipales-baie-saint-paul",
-   "desc": "Les propriétaires de résidences situées dans le périmètre urbain subiront cependant des hausses importantes.",
-   "ts": 1797381049000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hausse-taxes-municipales-baiesaintpaul-eau.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Déjà au sommet, les Remparts accueillent du renfort",
-   "link": "https://ici.radio-canada.ca/videos/1-10836589/deja-au-sommet-remparts-accueillent-renfort",
-   "desc": "Les Remparts forment actuellement la meilleure équipe de la ligue. Alors que tous s'attendent à ce qu'ils batissent pour l'an prochain en prévision de la Coupe Memorial, les récents succès de l'équipe forcent la main du ",
-   "ts": 1797380936000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/remparts-quebec-kornei-korneyev-entrainement.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Deux artistes de Québec réunis dans le spectacle hommage « Bee Gees Celebration »",
-   "link": "https://ici.radio-canada.ca/videos/1-10836575/deux-artistes-quebec-reunis-dans-spectacle-hommage-bee-gees-celebration",
-   "desc": "Durant les Fêtes, ils feront revivre les grands succès d'un des groupes emblématiques de l'histoire du disco, les Bee Gees.",
-   "ts": 1797379389000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bee-gees-celebration.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les postes vacants en hausse dans la Capitale-Nationale",
-   "link": "https://ici.radio-canada.ca/videos/1-10836574/postes-vacants-en-hausse-dans-capitale-nationale",
-   "desc": "Selon Québec International, 18 065 postes sont vacants dans la grande région de Québec. Le président et chef de la direction de la Chambre de commerce et d'industrie de Québec, Frédérik Boisvert, explique les conséquence",
-   "ts": 1797379277000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-frederik-boisvert-chambre-commerce-industrie-quebec.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "122,7 M$ de la famille Weston pour le sport canadien",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2556609/don-1227-millions-dollars-pour-sport-canadien-reaction-dominick-ga",
-   "desc": "La famille Weston, qui dirige notamment le détaillant canadien Loblaw, s&#x27;est engagée à verser plus de 122 millions de dollars sur huit ans pour soutenir huit sports d’hiver et deux sports d’été, répartis entre cinq ",
-   "ts": 1797376069000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/dominik-gauthier-persectives-2023-sport-amateur.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Argile bannie : « Je pensais que c’était une blague »",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557032/argile-interdit-au-centre-service-scolaire-montreal",
-   "desc": "Dans un texte de La Presse , on apprenait que plusieurs institutions scolaires montréalaises avaient banni l’argile dans les classes d’arts plastiques depuis le mois de septembre en raison d’une plainte et d’une recomman",
-   "ts": 1797373507000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/argile-sauvage-hoya-poterie.jpg"
   }
  ]
 }
