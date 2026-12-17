@@ -1,28 +1,92 @@
 {
  "items": [
   {
-   "cat": "Grands titres",
-   "title": "Dossier Epstein : la Chambre inflige un revers cinglant à Trump en rejetant son veto",
-   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
-   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
-   "ts": 1797525083000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeffrey-epstein-documents-departement-americain-de-la-justice.jpg"
+   "cat": "Québec",
+   "title": "Duhaime : «C’est historique, je pense qu’on peut le dire»",
+   "link": "https://ici.radio-canada.ca/videos/1-10838654/duhaime-c-est-historique-je-pense-qu-on-peut-dire",
+   "desc": "En entrevue avec Guillaume Dumas, le chef du Parti conservateur Éric Duhaime revient sur la dernière année, marquée notamment par l’entrée de son parti par la grande porte à l’Assemblée nationale.",
+   "ts": 1797545370000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-eric-duhaime-guillaume-dumas.png"
   },
   {
    "cat": "Grands titres",
-   "title": "Affaire Nvidia : le secrétaire au Commerce Howard Lutnick dans la ligne de mire des élus",
-   "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
-   "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
-   "ts": 1797522714000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
+   "title": "Les noms et numéros d’assurance sociale d’Albertains ont été piratés",
+   "link": "https://ici.radio-canada.ca/article/info/2308183/piratage-nas-social-gouvermenent-personnelle",
+   "desc": "Le gouvernement dit ne pas avoir reçu de demande de rançon.",
+   "ts": 1797544535000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ne-ns-power-cyberattaque-96946.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Duhaime a déjà les yeux sur la prochaine élection",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10838643/duhaime-a-deja-yeux-sur-prochaine-election",
+   "desc": "Le chef conservateur Éric Duhaime n’a pas l’intention de faire tomber le gouvernement péquiste dans la prochaine année, mais il admet commencer à préparer la prochaine élection provinciale.",
+   "ts": 1797544280000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-conference-de-presse-pcq-sur-la-photo-eric-duhaime-photo-prise-a-lassemblee-nationale-quebec-canada-le-01-decembre-2026_01122026-photo-sylvain-roy-roussel-cbc-radio-canada-as-5731.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dossier Epstein : le Congrès défie Trump en rejetant son veto",
+   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
+   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
+   "ts": 1797543050000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-85013.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Ann-Renée Desbiens : réaliser un rêve qui semblait hors de portée",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10838544/ann-renee-desbiens-realiser-un-reve-qui-semblait-hors-portee",
+   "desc": "En entrevue avec Bruno Savard, la gardienne de but de la Victoire de Montréal, Ann-Renée Desbiens, revient sur une année fort mouvementée, marquée notamment par la victoire de la Coupe Walter.",
+   "ts": 1797539627000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ann-renee-desbiens-71709.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Québec mise sur des retraites anticipées pour réduire sa fonction publique",
+   "link": "https://ici.radio-canada.ca/article/info/2308036/fonction-publique-quebec-retraite",
+   "desc": "Le gouvernement provincial avance dans sa volonté de réduire la fonction publique.",
+   "ts": 1797535136000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-alain-therrien-photo-prise-a-lassemblee-nationale-le-10-decembre-2026-10122026-credit-photo-sylvain-roy-roussel-cbcradio-canad-51102.jpg"
   },
   {
    "cat": "Grands titres",
    "title": "Le transporteur aérien Transat lance un avertissement à propos de sa survie",
    "link": "https://ici.radio-canada.ca/article/info/2308012/air-transat-survie-carburant",
-   "desc": "La compagnie continue de subir les conséquences des prix élevés du kérosène.",
-   "ts": 1797519517000,
+   "desc": "La compagnie montréalaise continue de subir les conséquences des prix élevés du kérosène.",
+   "ts": 1797535010000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-transat-53112.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Début de St-Roch XP hors-série",
+   "link": "https://ici.radio-canada.ca/videos/1-10837650/debut-st-roch-xp-hors-serie",
+   "desc": "BLEU FEU prolonge son festival St-Roch XP en inaugurant mercredi soir une séquence de trois spectacles gratuits en formule hors-série.",
+   "ts": 1797534470000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bellavance-st-roch-xp-bleufeu.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité",
+   "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+   "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
+   "ts": 1797533148000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Voici les livres les plus empruntés à Québec en 2026",
+   "link": "https://ici.radio-canada.ca/en-bref/90-18260/voici-les-livres-les-plus-empruntes-a-quebec-en-2026",
+   "desc": "La Bibliothèque de Québec relève un engouement pour la lecture locale, à en croire par le palmarès des livres que les abonnés se sont le plus arrachés en 2026.",
+   "ts": 1797532812000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/livres-litterature-bibliotheques-palmares-classement-culture.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le chef de l’ONU « condamne fermement » le tir israélien qui a tué quatre Casques bleus",
+   "link": "https://ici.radio-canada.ca/article/info/2308085/chef-onu-condamnation-tir-israel-mort-casques-bleus-syrie",
+   "desc": "Les quatre victimes népalaises sont mortes mercredi en Syrie.",
+   "ts": 1797532232000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casque-bleu.jpg"
   },
   {
    "cat": "Québec",
@@ -66,19 +130,19 @@
   },
   {
    "cat": "Grands titres",
-   "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
-   "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
-   "desc": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domestic-politics-51798.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "La ministre Anne Nguyen a menti sur ses formations et expériences",
    "link": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
    "desc": "Des CV consultés par Radio-Canada prouvent qu’elle a inventé des diplômes et des réalisations.",
    "ts": 1797498000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
+   "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
+   "desc": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domestic-politics-51798.jpg"
   },
   {
    "cat": "Grands titres",
@@ -121,14 +185,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violence-ecole-augmentation-nouvelle-ecosse.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "L’impression 3D, l’IA et la contrefaçon s’incrustent dans les marchés d’artisans",
-   "link": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
-   "desc": "Le Conseil des métiers d’art du Québec se questionne sur de possibles cas de plagiat.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Steven Blaney regarde en avant",
    "link": "https://ici.radio-canada.ca/article/info/2307974/steven-blaney-maire-levis-bilan-moratoire-budget",
@@ -145,6 +201,14 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeux-quebec-saint-georges-mascotte.jpg"
   },
   {
+   "cat": "Québec",
+   "title": "L’impression 3D, l’IA et la contrefaçon s’incrustent dans les marchés d’artisans",
+   "link": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
+   "desc": "Le Conseil des métiers d’art du Québec se questionne sur de possibles cas de plagiat.",
+   "ts": 1797498000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
+  },
+  {
    "cat": "Grands titres",
    "title": "Les pilotes de Porter concluent une entente de principe avec la compagnie, la grève évitée",
    "link": "https://ici.radio-canada.ca/article/info/2307982/pilotes-porter-entente-greve",
@@ -159,22 +223,6 @@
    "desc": "Il a fait le bilan de l&#x27;année de son gouvernement lors d&#x27;une conférence de presse.",
    "ts": 1797475595000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/technologies-de-linformation.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Combien d’argent liquide faut-il conserver en cas de cyberattaque majeure?",
-   "link": "https://ici.radio-canada.ca/article/info/2307963/argent-liquide-comptant-cyberattaque",
-   "desc": "Ottawa conseille de conserver une petite somme d’argent liquide en petites coupures.",
-   "ts": 1797472394000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/ottawa-a-recommande-mardi-aux-canadiens-de-conserver-de-largent-liquide-ou-de-prevoir-une-trousse-durgence-pour-etre-prepares-aux-cyberattaques-liasse-de-billets-de-20-dollars-canadiens-et-de-ca-91954.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Début de St-Roch XP hors-série",
-   "link": "https://ici.radio-canada.ca/videos/1-10837650/debut-st-roch-xp-hors-serie",
-   "desc": "BLEU FEU prolonge son festival St-Roch XP en inaugurant mercredi soir une séquence de trois spectacles gratuits en formule hors-série.",
-   "ts": 1797467985000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bellavance-st-roch-xp-bleufeu.png"
   },
   {
    "cat": "Québec",
@@ -215,14 +263,6 @@
    "desc": "Le directeur du Service canadien du renseignement se garde toutefois d&#x27;accuser formellement l&#x27;Iran.",
    "ts": 1797461490000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-shooting-us-consulate.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Dune 3 : un film « très enivrant à faire », dit Denis Villeneuve",
-   "link": "https://ici.radio-canada.ca/article/info/2307933/dune-troisieme-partie-entrevue-denis-villeneuve",
-   "desc": "Le cinéaste est à Montréal pour présenter la conclusion de la saga Dune, en salles vendredi.",
-   "ts": 1797460174000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/denis-villeneuve-dune-3-entrevue-radio-canada.png"
   },
   {
    "cat": "Québec",
@@ -279,46 +319,6 @@
    "desc": "Pierre Lapointe sera de passage au Grand Théâtre de Québec cette semaine avec son spectacle Chansons démodées pour ceux qui ont le cœur abîmé et reviendra en février avec le concert symphonique La forêt des cœurs abîmés ",
    "ts": 1797430099000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/pierre-lapointe-ph-premiere-heure.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Ski de fond : « Au final, c’est l’athlète qui va payer »",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557563/centres-nationaux-ski-fond-a-risque-fermer",
-   "desc": "Le Centre national d’entraînement Pierre-Harvey, à Saint-Ferréol-les-Neiges, ne pourra plus bénéficier du soutien financier de Nordiq Canada en raison d’une réorientation stratégique de l’organisme. Ce changement pourrai",
-   "ts": 1797426786000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bouchard-entraineur-ski-fond-alex-harvey.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Prisonniers ukrainiens : « Leur état est effroyable »",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557301/russie-annonce-avoir-echange-500-prisonniers-guerre-chaque-camp",
-   "desc": "Une opération d’échange de prisonniers entre la Russie et l’Ukraine a débuté mardi et se poursuivra dans les prochains jours, avec comme objectif que&nbsp; 3 400 soldats puissent rentrer à la maison. Mercredi matin, 500 ",
-   "ts": 1797422847000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/echange-prisonnier-guerre-ukraine-russie.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Chaudière-Appalaches veut élargir son territoire protégé",
-   "link": "https://ici.radio-canada.ca/article/info/2306719/lotbiniere-islet-aires-protegees-conservation",
-   "desc": "Seuls 2&nbsp;% du territoire de Chaudière-Appalaches contribuent à la cible d’aires protégées du Québec.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/foret-seigneurie-lotbiniere-aire-protegee.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le tueur de la grande mosquée obtient la révision de sa cote de sécurité",
-   "link": "https://ici.radio-canada.ca/article/info/2307709/alexandre-bissonnette-cote-securite-mosquee-quebec",
-   "desc": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote d&#x27;Alexandre Bissonnette.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 13 G$ d’investissements pour la région de Québec, rappelle Lightbound",
-   "link": "https://ici.radio-canada.ca/article/info/2307687/bilan-joel-lightbound-lieutenant-carney-quebec",
-   "desc": "Joël Lightbound estime «&nbsp;avoir coché beaucoup de cases&nbsp;» en&nbsp;2026.",
-   "ts": 1797411600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joel-lightbound-31191.jpg"
   }
  ]
 }
