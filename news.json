@@ -2,35 +2,139 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
-   "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
-   "desc": "«&nbsp;Ce dossier est en train de devenir une véritable distraction pour l&#x27;ensemble du gouvernement&nbsp;», écrit PSPP.",
-   "ts": 1797610473000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg"
+   "title": "Luigi Mangione condamné à 35 années de prison",
+   "link": "https://ici.radio-canada.ca/article/info/2308355/jugement-luigi-mangione-meurtre-proces-federal",
+   "desc": "Le 4&nbsp;décembre&nbsp;2024, Luigi Mangione a abattu le dirigeant de UnitedHealthCare, Brian Thompson, à New York.",
+   "ts": 1797630219000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/luigi-mangione-43324.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "C-39 : Mark Carney finalement ouvert à revoir sa loi controversée",
+   "link": "https://ici.radio-canada.ca/article/info/2308393/mark-carney-entrevue-c-39-reflexion",
+   "desc": "Mark Carney a fait cette révélation surprenante lors d&#x27;une entrevue de fin d&#x27;année avec Radio-Canada.",
+   "ts": 1797628407000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-94309.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
+   "link": "https://ici.radio-canada.ca/article/info/2308452/gadi-eisenkot-israel-bande-gaza",
+   "desc": "Israël a déplacé la quasi-totalité des Palestiniens et pilonne le territoire depuis 2023.",
+   "ts": 1797626984000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-68298.jpg"
   },
   {
    "cat": "Québec",
-   "title": "8 ans de prison pour une gardienne qui a secoué un bébé",
-   "link": "https://ici.radio-canada.ca/article/info/2308325/diana-torres-acosta-bebe-secoue-homicide",
-   "desc": "Diana Torres-Acosta, qui a causé la mort d&#x27;une fillette de 13&nbsp;mois, est condamnée à 8 ans de prison.",
-   "ts": 1797610401000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/diana-torres-acosta-gardienne-proces-mister-big-homicide-oreiller.png"
+   "title": "Intimidation à la Cour municipale : Zakaria Rizqy condamné à 7 ans de pénitencier",
+   "link": "https://ici.radio-canada.ca/article/info/2308443/intimidation-cour-municipale-zakaria-rizqy-peine",
+   "desc": "Il est aussi déclaré délinquant à contrôler et fera l&#x27;objet d&#x27;une surveillance supplémentaire de 10&nbsp;ans.",
+   "ts": 1797626666000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-justice-quebec-entree.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Une maison encerclée par un projet immobilier dans le quartier de l’Aéroport",
+   "link": "https://ici.radio-canada.ca/article/info/2308403/maison-encerclee-projet-immobilier-aeroport",
+   "desc": "Le projet de 50&nbsp;logements pourrait voir le jour au&nbsp;7625-7635, boulevard Wilfrid-Hamel.",
+   "ts": 1797625916000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annie-chretien-residence-champigny.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nguyen : le DGEQ ouvre une enquête après la suspension de la ministre",
+   "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+   "desc": "Le Directeur général des élections du Québec a ouvert une enquête sur les révélations entourant Mme&nbsp;Nguyen.",
+   "ts": 1797623987000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’interception routière sans motif mène au profilage racial, confirme la Cour suprême",
+   "link": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit",
+   "desc": "Les avantages pour la sécurité sont éclipsés par les préjudices contre les personnes noires, selon la Cour.",
+   "ts": 1797623450000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-supreme-canada-23920.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les oppositions cherchent toujours la vision à long terme du maire de Lévis",
+   "link": "https://ici.radio-canada.ca/article/info/2308404/levis-steven-blaney-repensons-force",
+   "desc": "Pour 2027, Repensons Lévis et Lévis&nbsp;Force&nbsp;10 s’attendent à plus du maire de Lévis.",
+   "ts": 1797623166000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/levis-force-10-repensons-opposition.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Nouveau coup de frein à l’éolien en zone agricole et acéricole",
+   "link": "https://ici.radio-canada.ca/article/info/2308286/ndakina-decision-cptaq-eolien-lotbiniere",
+   "desc": "La Commission de protection du territoire agricole du Québec produit un avis défavorable au projet Ndakina.",
+   "ts": 1797622335000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-semaine-verte-eoliennes-terres-agricoles-hydro-quebec-39402.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’ONU approuve les conditions du retrait des Casques bleus du Liban",
+   "link": "https://ici.radio-canada.ca/article/info/2308402/onu-liban-conditions-retrait-casques-bleus",
+   "desc": "La FINUL pourra escorter des convois humanitaires pendant le retrait qui débute le 31&nbsp;décembre.",
+   "ts": 1797622182000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casques-bleus-liban.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Marchand met-il trop de temps sur ses réseaux sociaux?",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10839544/marchand-met-il-trop-temps-sur-ses-reseaux-sociaux",
+   "desc": "Le maire de Québec, Bruno Marchand, met-il trop de temps et de ressources sur l’animation de ses réseaux sociaux? Nos panélistes en discutent dans le balado Québec-Lévis : Regard en 24 minutes.",
+   "ts": 1797620893000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-marchand-reseaux-sociaux-churros.jpg"
   },
   {
    "cat": "Québec",
    "title": "Faute de neige, la Coupe du monde de ski acrobatique de Lac-Beauport est reportée",
    "link": "https://ici.radio-canada.ca/article/info/2308309/coupe-monde-sauts-ski-lac-beauport",
-   "desc": "Les travaux d&#x27;enneigement ne suffisent pas pour la tenue de la compétition les 9 et 10 janvier.",
-   "ts": 1797607780000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/infolettres/16x9/ski-acrobatique-direct-infolettre-toutv.jpg"
+   "desc": "Les travaux d&#x27;enneigement ne suffisent pas pour la tenue de la compétition les&nbsp;9 et 10&nbsp;janvier.",
+   "ts": 1797620281000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/jeux-olympiques/16x9/ski-acrobatique-saut-general-jeux-olympiques.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "On a visité une municipalité de… deux habitants",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10839527/on-a-visite-une-municipalite-deux-habitants",
+   "desc": "Enclavée dans Saint-Joachim, sur la Côte-de-Beaupré, la petite municipalité de Saint-Louis-de-Gonzague-du-Cap-Tourmente étonne par la beauté de ses lieux, sa longue histoire et… sa petitesse.",
+   "ts": 1797619712000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/seminaire-cap-tourmente-saint-louis-gonzague-religion.jpeg"
   },
   {
    "cat": "Grands titres",
-   "title": "Les interceptions policières sans motif violent la Charte, tranche la Cour suprême",
-   "link": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit",
-   "desc": "Les avantages pour la sécurité sont éclipsés par les préjudices contre les personnes noires, selon la Cour.",
-   "ts": 1797606387000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-supreme-canada-23920.jpg"
+   "title": "CBC/Radio-Canada bannit les publicités sur les paris sportifs",
+   "link": "https://ici.radio-canada.ca/article/info/2308326/cbc-radio-canada-fin-publicites-sports-casino",
+   "desc": "L&#x27;interdiction s&#x27;applique aux publicités d&#x27;exploitants privés de jeux d&#x27;argent en ligne.",
+   "ts": 1797618446000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/images-generiques-du-logo-de-cbc-radio-canada-sur-la-photo-gauche-a-droite-logo-cbc-radio-canada-photo-prise-a-la-nmrc-a-montreal-quebec-canada-le-05-fevrier-2026-2025-02-05-photo-ivanoh-demersr-64690.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Une ex-gardienne qui a secoué une fillette est condamnée à 8 ans de prison",
+   "link": "https://ici.radio-canada.ca/article/info/2308325/diana-torres-acosta-bebe-secoue-homicide",
+   "desc": "Diana Torres-Acosta, qui a causé la mort d&#x27;une fillette de 13&nbsp;mois, est condamnée à 8 ans de prison.",
+   "ts": 1797616799000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/diana-torres-acosta-gardienne-proces-mister-big-homicide-oreiller.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Voici le prix projeté des billets pour prendre le TGV d’Alto",
+   "link": "https://ici.radio-canada.ca/en-bref/90-18278/prix-billet-tgv-alto-grande-vitesse-toronto-montreal-quebec",
+   "desc": "La mise en marché de la société d&#x27;État Alto sera persuasive et proposera des prix «&nbsp;abordables&nbsp;» pour encourager la population à adopter le futur TGV.",
+   "ts": 1797613637000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/alto-tgv-train-canada.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’actrice Geneviève Bujold n’est plus",
+   "link": "https://ici.radio-canada.ca/article/info/1938607/genevieve-bujold-mort-deces-actrice",
+   "desc": "Elle avait notamment remporté le Golden Globe de la meilleure actrice en&nbsp;1970 pour Anne des mille jours .",
+   "ts": 1797612490000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/animateur/16x9/mlarge-g-bujold.jpg"
   },
   {
    "cat": "Québec",
@@ -84,7 +188,7 @@
    "cat": "Québec",
    "title": "Caravane fait ses adieux là où tout a commencé : Saint-Roch",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2559516/c-est-fin-groupe-caravane-quartier-st-roch-au-coeur-leur-carriere",
-   "desc": "La chroniqueuse culturelle, Tifa Bourjouane, a rencontré le groupe Caravane qui fait ses adieux 13 ans après la création de son projet dans le quartier Saint-Roch à Québec. La formation québécoise fera son dernier concer",
+   "desc": "La chroniqueuse culturelle, Tifa Bourjouane, a rencontré le groupe Caravane qui fait ses adieux 13 ans. La formation québécoise fera son dernier concert d’une série de 17 dans le cadre de sa tournée de départ.",
    "ts": 1797595609000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/caravane-dominic-pelletier-raphael-potvin-musique-68498.jpg"
   },
@@ -215,110 +319,6 @@
    "desc": "Plus tôt jeudi matin, un manifeste publié sur le blogue littéraire Discordia Review révélait que le poème Et nous aimerons encore , qui est finaliste du Prix de la création Radio-Canada, a été écrit par l’intelligence ar",
    "ts": 1797548925000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/michel-jean-journaliste.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Nous raconter : où l’instabilité est moteur d’art et d’introspection",
-   "link": "https://ici.radio-canada.ca/article/info/2308192/nous-raconter-gabrielle-belanger-charpente-fauves",
-   "desc": "L&#x27;exposition présente huit participants vivant des situations d’instabilité financière ou résidentielle.",
-   "ts": 1797547678000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/exposition-nous-raconter-gabrielle-belanger-65136.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Faillites chez Salvatoré : le Groupe Abbatiello se défend",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559021/faillites-franchises-pizza-salvatore-fait-point",
-   "desc": "Dans un reportage du Bureau d&#x27;enquête de Québecor, on apprenait que huit restaurants franchisés de Pizza Salvatoré ont déclaré faillite depuis deux ans. Pour faire le point, Élisabeth Abbatiello, associée et vice-pr",
-   "ts": 1797545726000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/elisabeth-abatiello-entrevue-ceml.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "CV d’Anne Nguyen : Thomas Gerbet explique son enquête",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559022/ministre-anne-nguyen-a-menti-sur-ses-formations-et-experiences",
-   "desc": "Toujours dans le dossier de la ministre déléguée à l’Intelligence artificielle et au Numérique, Anne Nguyen, Radio-Canada révélait que les mensonges dans son curriculum vitae étaient bel et bien avérés. Thomas Gerbet, qu",
-   "ts": 1797545726000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-69374.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Duhaime : «C’est historique, je pense qu’on peut le dire»",
-   "link": "https://ici.radio-canada.ca/videos/1-10838654/duhaime-c-est-historique-je-pense-qu-on-peut-dire",
-   "desc": "En entrevue avec Guillaume Dumas, le chef du Parti conservateur Éric Duhaime revient sur la dernière année, marquée notamment par l’entrée de son parti par la grande porte à l’Assemblée nationale.",
-   "ts": 1797545370000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-eric-duhaime-guillaume-dumas.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les noms et numéros d’assurance sociale d’Albertains ont été piratés",
-   "link": "https://ici.radio-canada.ca/article/info/2308183/piratage-nas-social-gouvermenent-personnelle",
-   "desc": "Le gouvernement dit ne pas avoir reçu de demande de rançon.",
-   "ts": 1797544535000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ne-ns-power-cyberattaque-96946.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Duhaime a déjà les yeux sur la prochaine élection",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10838643/duhaime-a-deja-yeux-sur-prochaine-election",
-   "desc": "Le chef conservateur Éric Duhaime n’a pas l’intention de faire tomber le gouvernement péquiste dans la prochaine année, mais il admet commencer à préparer la prochaine élection provinciale.",
-   "ts": 1797544280000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-conference-de-presse-pcq-sur-la-photo-eric-duhaime-photo-prise-a-lassemblee-nationale-quebec-canada-le-01-decembre-2026_01122026-photo-sylvain-roy-roussel-cbc-radio-canada-as-5731.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Ann-Renée Desbiens : réaliser un rêve qui semblait hors de portée",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10838544/ann-renee-desbiens-realiser-un-reve-qui-semblait-hors-portee",
-   "desc": "En entrevue avec Bruno Savard, la gardienne de but de la Victoire de Montréal, Ann-Renée Desbiens, revient sur une année fort mouvementée, marquée notamment par la victoire de la Coupe Walter.",
-   "ts": 1797539627000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ann-renee-desbiens-71709.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Québec mise sur des retraites anticipées pour réduire sa fonction publique",
-   "link": "https://ici.radio-canada.ca/article/info/2308036/fonction-publique-quebec-retraite",
-   "desc": "Le gouvernement provincial avance dans sa volonté de réduire la fonction publique.",
-   "ts": 1797535136000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-alain-therrien-photo-prise-a-lassemblee-nationale-le-10-decembre-2026-10122026-credit-photo-sylvain-roy-roussel-cbcradio-canad-51102.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le transporteur aérien Transat lance un avertissement à propos de sa survie",
-   "link": "https://ici.radio-canada.ca/article/info/2308012/air-transat-survie-carburant",
-   "desc": "La compagnie montréalaise continue de subir les conséquences des prix élevés du kérosène.",
-   "ts": 1797535010000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-transat-53112.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Début de St-Roch XP hors-série",
-   "link": "https://ici.radio-canada.ca/videos/1-10837650/debut-st-roch-xp-hors-serie",
-   "desc": "BLEU FEU prolonge son festival St-Roch XP en inaugurant mercredi soir une séquence de trois spectacles gratuits en formule hors-série.",
-   "ts": 1797534470000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bellavance-st-roch-xp-bleufeu.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Voici les livres les plus empruntés à Québec en 2026",
-   "link": "https://ici.radio-canada.ca/en-bref/90-18260/voici-les-livres-les-plus-empruntes-a-quebec-en-2026",
-   "desc": "La Bibliothèque de Québec relève un engouement pour la lecture locale, à en croire par le palmarès des livres que les abonnés se sont le plus arrachés en 2026.",
-   "ts": 1797532812000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/livres-litterature-bibliotheques-palmares-classement-culture.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le chef de l’ONU « condamne fermement » le tir israélien qui a tué quatre Casques bleus",
-   "link": "https://ici.radio-canada.ca/article/info/2308085/chef-onu-condamnation-tir-israel-mort-casques-bleus-syrie",
-   "desc": "Les quatre victimes népalaises sont mortes mercredi en Syrie.",
-   "ts": 1797532232000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casque-bleu.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Joe Bocan en spectacle piano-voix spécial Noël",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558394/joe-bocan-en-spectacle-au-grand-theatre",
-   "desc": "Joe Bocan sera en spectacle jeudi soir au Grand Théâtre pour présenter un numéro de piano-voix spécial Noël. L’artiste était au micro d’Alexandre Duval pour en discuter.",
-   "ts": 1797516511000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/joe-bocan-premiere-heure.jpg"
   }
  ]
 }
