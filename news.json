@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "cat": "Grands titres",
+   "title": "« Je n’ai jamais prétendu avoir des qualifications que je n’avais pas », dit Anne Nguyen",
+   "link": "https://ici.radio-canada.ca/article/info/2308197/doutes-cv-ministre-nguyen",
+   "desc": "Radio-Canada et La Presse ont révélé cette semaine des inexactitudes dans son CV.",
+   "ts": 1797555586000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-cv-mensonge-pq.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité",
+   "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+   "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
+   "ts": 1797554920000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le chœur du patrimoine de Deschambault-Grondines prépare son concert de Noël",
+   "link": "https://ici.radio-canada.ca/videos/1-10838848/choeur-patrimoine-deschambault-grondines-prepare-son-concert-noel",
+   "desc": "Fondé en 1999, le chœur du patrimoine de Deschambault-Grondines réunit une soixantaine de choristes de toutes générations en vue d’un concert de Noël le 20 décembre.",
+   "ts": 1797552747000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tp-bussiere-chorale-choeur-patrimoine-deschambault-grondines.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le transport médical héliporté opérationnel dans 10 régions",
+   "link": "https://ici.radio-canada.ca/videos/1-10838845/transport-medical-heliporte-operationnel-dans-10-regions",
+   "desc": "Le nouveau service de transport médical héliporté est désormais pleinement opérationnel dans 10 régions de la province, desservies à partir des bases de Québec et de Mirabel. Les explications d'Edouard Dubois.",
+   "ts": 1797552609000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/helicoptere-evac-ambulance-quebec.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dossier Epstein : le Congrès défie Trump en rejetant son veto",
+   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
+   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
+   "ts": 1797550640000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-85013.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’ancien premier ministre David Eby renonce à ses fonctions de député",
+   "link": "https://ici.radio-canada.ca/article/info/2308221/david-eby-demission-politique-depute-npd",
+   "desc": "David Eby a été premier ministre de la Colombie-Britannique de&nbsp;2022 à&nbsp;2026.",
+   "ts": 1797549283000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/david-eby-npd-cb-election-provinciale-debat.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Poème IA à Radio-Canada : Michel Jean indigné",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559029/un-poeme-ecrit-par-ia-et-presente-comme-innu-fait-scandale",
+   "desc": "Plus tôt jeudi matin, un manifeste publié sur le blogue littéraire Discordia Review révélait que le poème Et nous aimerons encore , qui est finaliste du Prix de la création Radio-Canada, a été écrit par l’intelligence ar",
+   "ts": 1797548925000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/michel-jean-journaliste.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Nous raconter : où l’instabilité est moteur d’art et d’introspection",
+   "link": "https://ici.radio-canada.ca/article/info/2308192/nous-raconter-gabrielle-belanger-charpente-fauves",
+   "desc": "L&#x27;exposition présente huit participants vivant des situations d’instabilité financière ou résidentielle.",
+   "ts": 1797547678000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/exposition-nous-raconter-gabrielle-belanger-65136.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Faillites chez Salvatoré : le Groupe Abbatiello se défend",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559021/faillites-franchises-pizza-salvatore-fait-point",
+   "desc": "Dans un reportage du Bureau d&#x27;enquête de Québecor, on apprenait que huit restaurants franchisés de Pizza Salvatoré ont déclaré faillite depuis deux ans. Pour faire le point, Élisabeth Abbatiello, associée et vice-pr",
+   "ts": 1797545726000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/elisabeth-abatiello-entrevue-ceml.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "CV d’Anne Nguyen : Thomas Gerbet explique son enquête",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559022/ministre-anne-nguyen-a-menti-sur-ses-formations-et-experiences",
+   "desc": "Toujours dans le dossier de la ministre déléguée à l’Intelligence artificielle et au Numérique, Anne Nguyen, Radio-Canada révélait que les mensonges dans son curriculum vitae étaient bel et bien avérés. Thomas Gerbet, qu",
+   "ts": 1797545726000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-69374.jpg"
+  },
+  {
    "cat": "Québec",
    "title": "Duhaime : «C’est historique, je pense qu’on peut le dire»",
    "link": "https://ici.radio-canada.ca/videos/1-10838654/duhaime-c-est-historique-je-pense-qu-on-peut-dire",
@@ -23,14 +103,6 @@
    "desc": "Le chef conservateur Éric Duhaime n’a pas l’intention de faire tomber le gouvernement péquiste dans la prochaine année, mais il admet commencer à préparer la prochaine élection provinciale.",
    "ts": 1797544280000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-conference-de-presse-pcq-sur-la-photo-eric-duhaime-photo-prise-a-lassemblee-nationale-quebec-canada-le-01-decembre-2026_01122026-photo-sylvain-roy-roussel-cbc-radio-canada-as-5731.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Dossier Epstein : le Congrès défie Trump en rejetant son veto",
-   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
-   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
-   "ts": 1797543050000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-85013.jpg"
   },
   {
    "cat": "Québec",
@@ -63,14 +135,6 @@
    "desc": "BLEU FEU prolonge son festival St-Roch XP en inaugurant mercredi soir une séquence de trois spectacles gratuits en formule hors-série.",
    "ts": 1797534470000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-bellavance-st-roch-xp-bleufeu.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité",
-   "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
-   "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
-   "ts": 1797533148000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
   },
   {
    "cat": "Québec",
@@ -198,7 +262,7 @@
    "link": "https://ici.radio-canada.ca/article/info/2307342/jeux-quebec-saint-georges-beauce",
    "desc": "Dans près de 200&nbsp;jours, 3500&nbsp;athlètes débarqueront à Saint-Georges pour la 61 e &nbsp;finale des Jeux du Québec.",
    "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeux-quebec-saint-georges-mascotte.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeux-du-quebec-saint-georges-beauce.jpg"
   },
   {
    "cat": "Québec",
@@ -255,70 +319,6 @@
    "desc": "Charles Pellerin prépare son deuxième one-man-show , Gentilhomme , qui porte sur la masculinité positive, ses anciennes relations amoureuses, ainsi que sa nouvelle réalité de papa. Il était au micro de Guillaume Dumas qu",
    "ts": 1797462538000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/charles-pellerin-ceml.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Tirs contre un consulat et des synagogues : le SCRS pointe l’Iran",
-   "link": "https://ici.radio-canada.ca/article/info/2307850/fusillades-toronto-scrs-enquete-iran",
-   "desc": "Le directeur du Service canadien du renseignement se garde toutefois d&#x27;accuser formellement l&#x27;Iran.",
-   "ts": 1797461490000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-shooting-us-consulate.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La fermeture de l’unité de psychiatrie de l’Hôpital de Thetford annulée",
-   "link": "https://ici.radio-canada.ca/article/info/2307874/maintien-services-hospitalisation-psychiatrie-thetford-mines",
-   "desc": "Santé Québec Chaudière-Appalaches renonce à la convertir en résidence à assistance continue en santé mentale.",
-   "ts": 1797453485000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-thetford-mines-cisss-chaudiere-appalaches.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’impression 3D a-t-elle sa place dans les marchés d’artisans?",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10837288/impression-3d-a-t-elle-sa-place-dans-marches-artisans",
-   "desc": "Les objets fabriqués à partir d’imprimantes&nbsp;3D sont de plus en plus fréquents dans les marchés de Noël. Où tracer la ligne de l’artisanat avec l’arrivée des nouvelles technologies?",
-   "ts": 1797453000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "« Une aberration » : des organismes ne veulent plus de logements abordables intermédiaires",
-   "link": "https://ici.radio-canada.ca/article/info/2307812/logement-crise-intermediaire-abordable-sociaux",
-   "desc": "Ce type d&#x27;appartement peut être loué à 150&nbsp;% du prix du loyer médian.",
-   "ts": 1797451294000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/images-generiques-de-logements-a-louer-a-montreal-crise-logement-itinerance-a-louer-logement-vides-etc-sur-la-photo-photo-prise-a-montreal-quebec-le-26-juin-2026-20260626-photo-ivanoh-demersradi-15214.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le projet de l’Espace Hubert-Reeves est abandonné dans Charlevoix",
-   "link": "https://ici.radio-canada.ca/article/info/2307863/abandon-espace-hubert-reeves-charlevoix",
-   "desc": "Il manquait environ 2&nbsp;M$ pour compléter le montage financier du projet évalué à 20&nbsp;M$.",
-   "ts": 1797451229000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/espace-hubert-reeves-ehr-observatoire-geosphere-charlevoix.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Fin de l’anglais intensif sur la Rive-Sud de Québec : la décision repoussée d’un an",
-   "link": "https://ici.radio-canada.ca/article/info/2307834/fin-anglais-intensif-navigateurs-decision",
-   "desc": "Des actions seront mises en place pour accentuer le recrutement d&#x27;enseignants d&#x27;anglais.",
-   "ts": 1797448697000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-services-scolaire-des-navigateurs-cssdn.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le tueur de la mosquée de Québec verra sa cote de sécurité révisée",
-   "link": "https://ici.radio-canada.ca/en-bref/90-18241/tuerie-grande-mosquee-quebec-bissonnette-code-securite",
-   "desc": "La Cour supérieure demande aux autorités carcérales de recommencer le processus de révision de la cote de sécurité carcérale d’Alexandre Bissonnette.",
-   "ts": 1797441140000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-2.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Pierre Lapointe à Québec : de l’intime au grand orchestre",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557322/foret-coeurs-abimes-pierre-lapointe-symphonique",
-   "desc": "Pierre Lapointe sera de passage au Grand Théâtre de Québec cette semaine avec son spectacle Chansons démodées pour ceux qui ont le cœur abîmé et reviendra en février avec le concert symphonique La forêt des cœurs abîmés ",
-   "ts": 1797430099000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/pierre-lapointe-ph-premiere-heure.jpg"
   }
  ]
 }
