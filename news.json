@@ -2,9 +2,145 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Accident à LaGuardia : Deux contrôleurs aériens ont été suspendus, et non licenciés",
+   "title": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+   "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+   "desc": "«&nbsp;Ce dossier est en train de devenir une véritable distraction pour l&#x27;ensemble du gouvernement&nbsp;», écrit PSPP.",
+   "ts": 1797610473000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "8 ans de prison pour une gardienne qui a secoué un bébé",
+   "link": "https://ici.radio-canada.ca/article/info/2308325/diana-torres-acosta-bebe-secoue-homicide",
+   "desc": "Diana Torres-Acosta, qui a causé la mort d&#x27;une fillette de 13&nbsp;mois, est condamnée à 8 ans de prison.",
+   "ts": 1797610401000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/diana-torres-acosta-gardienne-proces-mister-big-homicide-oreiller.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Faute de neige, la Coupe du monde de ski acrobatique de Lac-Beauport est reportée",
+   "link": "https://ici.radio-canada.ca/article/info/2308309/coupe-monde-sauts-ski-lac-beauport",
+   "desc": "Les travaux d&#x27;enneigement ne suffisent pas pour la tenue de la compétition les 9 et 10 janvier.",
+   "ts": 1797607780000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/infolettres/16x9/ski-acrobatique-direct-infolettre-toutv.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les interceptions policières sans motif violent la Charte, tranche la Cour suprême",
+   "link": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit",
+   "desc": "Les avantages pour la sécurité sont éclipsés par les préjudices contre les personnes noires, selon la Cour.",
+   "ts": 1797606387000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-supreme-canada-23920.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Félix Leclerc : l’étonnant hasard qui le lie à ses ancêtres de l’île d’Orléans",
+   "link": "https://ici.radio-canada.ca/videos/1-10837076/felix-leclerc-etonnant-hasard-qui-lie-a-ses-ancetres-ile-orleans",
+   "desc": "Dans cette entrevue avec Félix Leclerc réalisée à sa maison de l'île d'Orléans, il est question de son attachement à ce coin de pays. Il explique que les Leclerc, une des familles fondatrices de l’île, sont partis de Nor",
+   "ts": 1797605971000,
+   "img": "https://rcavstaticstreaming.akamaized.net/img/4871460d-f4f7-4458-bcb4-ac6a44e7d250/HR/2026-12-16_11_26_46_ARCHIVESWEB_0000_01.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Au Royaume-Uni, le premier ministre veut abolir la Chambre des lords",
+   "link": "https://ici.radio-canada.ca/article/info/2308284/chambre-lords-andy-burnham",
+   "desc": "Andy Burnham promet une réforme consensuelle, en collaboration avec le roi Charles III et les oppositions.",
+   "ts": 1797605405000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chambre-lords-30789.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Nouvelle attaque de l’Ukraine contre le pont de Crimée",
+   "link": "https://ici.radio-canada.ca/article/info/2308279/guerre-ukraine-pont-crimee-russie",
+   "desc": "Kiev a frappé à de nombreuses reprises cette infrastructure hautement symbolique le mois dernier.",
+   "ts": 1797604785000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-de-crimee.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Accident mortel à Saint-Raymond",
+   "link": "https://ici.radio-canada.ca/article/info/2308282/accident-rang-montagne-fuite",
+   "desc": "Une personne qui a quitté les lieux de l&#x27;accident sera interrogée pour déterminer son implication.",
+   "ts": 1797604317000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/generique-autopatrouille-police-sq-hiver-abitibi-temiscamingue-accident.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Marie-Josée Bastien : « Je crois que la culture sauve »",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2559535/vendredi-vip-marie-josee-bastien-autrice-piece-jeunesse-librairie",
+   "desc": "Marie-Josée Bastien était de passage au micro de Guillaume Piedbœuf dans le cadre du Vendredi VIP. La référente du théâtre québécois a parlé de son parcours ainsi que de la récente reprise de son classique jeunesse La Li",
+   "ts": 1797602899000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/marie-josee-bastien-ph.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "D’autres faussetés et imprécisions dans les déclarations d’Anne Nguyen",
+   "link": "https://ici.radio-canada.ca/article/info/2308253/faussetes-cv-declarations-anne-nguyen",
+   "desc": "Le gouvernement reconnaît, entre autres, qu’elle n’a pas reçu la médaille du gouverneur général.",
+   "ts": 1797599327000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-assermentation.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Caravane fait ses adieux là où tout a commencé : Saint-Roch",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2559516/c-est-fin-groupe-caravane-quartier-st-roch-au-coeur-leur-carriere",
+   "desc": "La chroniqueuse culturelle, Tifa Bourjouane, a rencontré le groupe Caravane qui fait ses adieux 13 ans après la création de son projet dans le quartier Saint-Roch à Québec. La formation québécoise fera son dernier concer",
+   "ts": 1797595609000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/caravane-dominic-pelletier-raphael-potvin-musique-68498.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Huit mois pour recruter? Le fédéral cherche des solutions",
+   "link": "https://ici.radio-canada.ca/article/info/2307410/delai-attente-recrutement-emploi-fonction-publique-federale",
+   "desc": "Le nombre de jours pour recruter dans la fonction publique ne cesse d’augmenter.",
+   "ts": 1797590832000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonctionnaire-federal-gatineau-fonction-publique-51888.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La Chine termine l’année avec une économie à deux vitesses",
+   "link": "https://ici.radio-canada.ca/article/info/2307991/chine-economie-deux-vitesses-exportations",
+   "desc": "La Chine va enregistrer un excédent commercial record, mais l’insécurité financière freine la consommation.",
+   "ts": 1797584400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chine-economie-exportation-consommateurs.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "TGV d’Alto : Montréal-Toronto pour le prix d’une « pizza »",
+   "link": "https://ici.radio-canada.ca/article/info/2308049/rapport-prix-billets-alto-tgv",
+   "desc": "Les billets pourraient être 50&nbsp;% moins chers que ceux proposés par VIA&nbsp;Rail, selon un document de travail.",
+   "ts": 1797584400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alto-tgv-train-canada.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les plaintes à la CNESST pour congédiements injustifiés bondissent de 75 %",
+   "link": "https://ici.radio-canada.ca/article/info/2308188/congediement-injustifies-cnesst-renvoi-estrie",
+   "desc": "Cette hausse se répercute sur les organismes communautaires de défense des travailleurs.",
+   "ts": 1797584400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/les-bureaux-de-la-cnesst-a-quebec-en-hiver-img0132.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Quoi faire avec les enfants à Montréal pendant les Fêtes?",
+   "link": "https://ici.radio-canada.ca/article/info/2308138/sorties-culturelles-enfants-montreal-fetes",
+   "desc": "Sur scène ou sur grand écran, voici des idées de sorties culturelles en famille.",
+   "ts": 1797584400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/magicien-oz-tohu.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Consultation des Autochtones : les promesses du PQ à l’épreuve des faits",
+   "link": "https://ici.radio-canada.ca/article/autochtones/2305574/mecanisme-consultation-autochtones-pspp-premieres-nations",
+   "desc": "La main tendue du gouvernement contraste avec l’ère caquiste, mais les Premières Nations attendent des actes.",
+   "ts": 1797584400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rencontre-pspp-qpnql.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Accident à LaGuardia : 2 contrôleurs aériens ont été suspendus, et non licenciés",
    "link": "https://ici.radio-canada.ca/article/info/2308245/accident-laguardia-deux-controleurs-aeriens-suspendus-non-licencies",
-   "desc": "L’accident de l’avion d’Air Canada a couté la vie à deux pilotes.",
+   "desc": "L’accident de l’avion d’Air Canada a coûté la vie à deux pilotes.",
    "ts": 1797564030000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-canada-laguardia-65225.jpg"
   },
@@ -39,14 +175,6 @@
    "desc": "La compagnie aérienne met en cause le coût du carburant et les prêts publics accordés à ses concurrents.",
    "ts": 1797556442000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada-aeroport-montreal-trudeau-94658.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "« Je n’ai jamais prétendu avoir des qualifications que je n’avais pas », dit Anne Nguyen",
-   "link": "https://ici.radio-canada.ca/article/info/2308197/doutes-cv-ministre-nguyen",
-   "desc": "Radio-Canada et La Presse ont révélé cette semaine des inexactitudes dans son CV.",
-   "ts": 1797555586000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-cv-mensonge-pq.png"
   },
   {
    "cat": "Québec",
@@ -191,134 +319,6 @@
    "desc": "Joe Bocan sera en spectacle jeudi soir au Grand Théâtre pour présenter un numéro de piano-voix spécial Noël. L’artiste était au micro d’Alexandre Duval pour en discuter.",
    "ts": 1797516511000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/joe-bocan-premiere-heure.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "CV d’Anne Nguyen : « On ne peut pas s’inventer un diplôme », dit le PCQ",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558746/maite-blanchette-vezina-au-sujet-affaire-anne-nguyen",
-   "desc": "Pour discuter du dossier d’Anne Nguyen, la ministre déléguée à l’Intelligence artificielle et au Numérique qui aurait inventé des diplômes d’études supérieures et des expériences de gestion, Maïté Blanchette Vézina, dépu",
-   "ts": 1797516009000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "IA : le Canada multiplie les alliances pour s’émanciper de la Silicon Valley",
-   "link": "https://ici.radio-canada.ca/article/info/2307604/canada-partenariats-ia-europe-inde-australie",
-   "desc": "Le Canada a déjà signé des partenariats avec plusieurs pays européens, l&#x27;Inde et l&#x27;Australie.",
-   "ts": 1797515741000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-5049.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Poursuites de 53 M$ : Blaney justifie l’absence de provisions",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558373/bilan-2026-ville-levis",
-   "desc": "Un an après son arrivée en poste à la tête de Lévis, le maire Steven Blaney était sur les ondes de Première heure pour y faire son premier bilan.",
-   "ts": 1797512992000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-prosperite-levis-61413.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Québec plafonne l’augmentation des droits de scolarité à 3 %",
-   "link": "https://ici.radio-canada.ca/article/info/2307977/quebec-plafonne-augmentation-droits-scolarite",
-   "desc": "Le gouvernement devait agir à l’approche de l’expiration d’une loi adoptée en&nbsp;2022.",
-   "ts": 1797505394000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-mcgill-montreal-automne-etudiant-ecole-enseignement-superieur-campus.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
-   "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
-   "desc": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domestic-politics-51798.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les supermarchés en état d’alerte face aux cyberattaques",
-   "link": "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
-   "desc": "Des pirates ont fait augmenter la température de réfrigérateurs en Europe cet automne.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/comptoir-viandes-epicerie-refrigerateur.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud",
-   "link": "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud",
-   "desc": "Deux millions de personnes ont besoin d’aide humanitaire dans cette région du monde.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/secheresse-el-nino-fidji-pacifique.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Consignaction : Québec repousse l’échéance pour atteindre 400 lieux de retour",
-   "link": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
-   "desc": "L&#x27;organisme aura quatre mois de plus, soit jusqu&#x27;au 15&nbsp;juillet, pour compléter son réseau.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-retour-consigne-recuperatrices.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "La périlleuse intersaison de Ferrari",
-   "link": "https://ici.radio-canada.ca/article/sports/2307906/la-perilleuse-intersaison-de-ferrari",
-   "desc": "Un peu moins de trois mois nous séparent (déjà) du début de la saison 2027 de formule 1.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ferrari-abou-dhabi-2026.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le portrait de la violence à l’école doit être manipulé avec prudence, selon une experte",
-   "link": "https://ici.radio-canada.ca/article/info/2307938/violence-ecole-portrait-ministere-experte",
-   "desc": "Québec a rendu public un portrait détaillé des incidents de violence recensés dans les écoles québécoises.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violence-ecole-augmentation-nouvelle-ecosse.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Steven Blaney regarde en avant",
-   "link": "https://ici.radio-canada.ca/article/info/2307974/steven-blaney-maire-levis-bilan-moratoire-budget",
-   "desc": "Après une première année de mandat en dents de scie, le maire de Lévis préfère se projeter dans le temps.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-entrevue-bilan-fin-annee-levis.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La mobilisation beauceronne derrière les Jeux du Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2307342/jeux-quebec-saint-georges-beauce",
-   "desc": "Dans près de 200&nbsp;jours, 3500&nbsp;athlètes débarqueront à Saint-Georges pour la 61 e &nbsp;finale des Jeux du Québec.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeux-du-quebec-saint-georges-beauce.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’impression 3D, l’IA et la contrefaçon s’incrustent dans les marchés d’artisans",
-   "link": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
-   "desc": "Le Conseil des métiers d’art du Québec se questionne sur de possibles cas de plagiat.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les pilotes de Porter concluent une entente de principe avec la compagnie, la grève évitée",
-   "link": "https://ici.radio-canada.ca/article/info/2307982/pilotes-porter-entente-greve",
-   "desc": "Tous les vols à venir seront exploités comme prévu.",
-   "ts": 1797477653000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/avion-porter-airlines-dash-8.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Cybersécurité : Carney pointe les menaces de la Russie, de l’Iran et de la Corée du Nord",
-   "link": "https://ici.radio-canada.ca/article/info/2307917/mark-carney-fait-bilan-derniere-annee",
-   "desc": "Il a fait le bilan de l&#x27;année de son gouvernement lors d&#x27;une conférence de presse.",
-   "ts": 1797475595000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/technologies-de-linformation.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Cyberattaques : Ottawa conseille aux Canadiens de garder de l'argent comptant",
-   "link": "https://ici.radio-canada.ca/videos/1-10837643/cyberattaques-ottawa-conseille-aux-canadiens-garder-argent-comptant",
-   "desc": "Ottawa recommande aux Canadiens de conserver de l'argent comptant et de prévoir une trousse d'urgence en vue de possibles cyberattaques. Pour décortiquer ces recommandations, Louis-Simon Lapointe s’est entretenu avec Éri",
-   "ts": 1797467829000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-lapointe-eric-parent-president-eva-technologies.png"
   }
  ]
 }
