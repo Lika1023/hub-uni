@@ -2,19 +2,51 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "« Je n’ai jamais prétendu avoir des qualifications que je n’avais pas », dit Anne Nguyen",
-   "link": "https://ici.radio-canada.ca/article/info/2308197/doutes-cv-ministre-nguyen",
-   "desc": "Radio-Canada et La Presse ont révélé cette semaine des inexactitudes dans son CV.",
-   "ts": 1797555586000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-cv-mensonge-pq.png"
+   "title": "Accident à LaGuardia : Deux contrôleurs aériens ont été suspendus, et non licenciés",
+   "link": "https://ici.radio-canada.ca/article/info/2308245/accident-laguardia-deux-controleurs-aeriens-suspendus-non-licencies",
+   "desc": "L’accident de l’avion d’Air Canada a couté la vie à deux pilotes.",
+   "ts": 1797564030000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-canada-laguardia-65225.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+   "link": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq",
+   "desc": "Le Parti québécois estime que «&nbsp;ni la lettre ni l&#x27;esprit&nbsp;» de la Loi électorale n&#x27;ont été respectés.",
+   "ts": 1797558441000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-stephan-fogaing-photo-prise-a-lassemblee-nationale-quebec-canada-le-03-decembre-2026_03122026-photo-sylvain-roy-roussel-cbc-ra-48051.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La contestation de la loi sur les pronoms ne sera finalement pas portée à la Cour suprême",
+   "link": "https://ici.radio-canada.ca/article/info/2308229/lgbtq-loi-pronoms-cour-supreme",
+   "desc": "Les deux parties devaient présenter leurs arguments devant la plus haute instance judiciaire du pays en mars.",
+   "ts": 1797557778000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lgbtq-palais-legistaltif-saskatchewan-regina.jpg"
   },
   {
    "cat": "Grands titres",
    "title": "Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité",
    "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
    "desc": "L&#x27;audience publique, qui s&#x27;annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
-   "ts": 1797554920000,
+   "ts": 1797557564000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "WestJet réduira ses vols à la nouvelle année",
+   "link": "https://ici.radio-canada.ca/article/info/2308237/westjet-reduction-vols-concurrence",
+   "desc": "La compagnie aérienne met en cause le coût du carburant et les prêts publics accordés à ses concurrents.",
+   "ts": 1797556442000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada-aeroport-montreal-trudeau-94658.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "« Je n’ai jamais prétendu avoir des qualifications que je n’avais pas », dit Anne Nguyen",
+   "link": "https://ici.radio-canada.ca/article/info/2308197/doutes-cv-ministre-nguyen",
+   "desc": "Radio-Canada et La Presse ont révélé cette semaine des inexactitudes dans son CV.",
+   "ts": 1797555586000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-cv-mensonge-pq.png"
   },
   {
    "cat": "Québec",
@@ -194,14 +226,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "La ministre Anne Nguyen a menti sur ses formations et expériences",
-   "link": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
-   "desc": "Des CV consultés par Radio-Canada prouvent qu’elle a inventé des diplômes et des réalisations.",
-   "ts": 1797498000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
    "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
    "desc": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
@@ -295,30 +319,6 @@
    "desc": "Ottawa recommande aux Canadiens de conserver de l'argent comptant et de prévoir une trousse d'urgence en vue de possibles cyberattaques. Pour décortiquer ces recommandations, Louis-Simon Lapointe s’est entretenu avec Éri",
    "ts": 1797467829000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-lapointe-eric-parent-president-eva-technologies.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Policier happé : 45 mois de prison pour un chauffard qui a tenté 141 fois son examen",
-   "link": "https://ici.radio-canada.ca/article/info/2307952/conduite-dangereuse-policier-moto-quebec",
-   "desc": "L&#x27;automobiliste de 72&nbsp;ans a gravement blessé un policier à moto près du Centre Vidéotron en&nbsp;2025.",
-   "ts": 1797462937000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/police-quebec-spvq-generique-moto.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Accord Canada-Inde : qu’est-ce que ça change réellement?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557798/comprendre-alliances-commerciales",
-   "desc": "Dans le cadre du segment hebdomadaire Comprendre, C’est encore mieux l’après-midi s’est intéressé aux alliances commerciales et leurs implications au niveau des marchés internationaux. Pour décortiquer l’enjeu, Yan Cimon",
-   "ts": 1797462538000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/poignee-main.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Charles Pellerin s’ouvre sur la masculinité positive",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557802/gentilhomme-charles-pellerin-en-rodage-a-quebec-ce-soir",
-   "desc": "Charles Pellerin prépare son deuxième one-man-show , Gentilhomme , qui porte sur la masculinité positive, ses anciennes relations amoureuses, ainsi que sa nouvelle réalité de papa. Il était au micro de Guillaume Dumas qu",
-   "ts": 1797462538000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/charles-pellerin-ceml.jpg"
   }
  ]
 }
