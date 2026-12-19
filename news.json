@@ -1,20 +1,92 @@
 {
  "items": [
   {
+   "cat": "Québec",
+   "title": "« Rattrape-moi » : Flip Fabrique fête ses 15 ans",
+   "link": "https://ici.radio-canada.ca/videos/1-10839922/rattrape-moi-flip-fabrique-fete-ses-15-ans",
+   "desc": "Pour ses 15 ans, Flip Fabrique revisite son tout premier spectacle et présente « Rattrape-moi ».",
+   "ts": 1797638486000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/flip-fabrique-cirque-spectacle.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nguyen : le DGEQ ouvre une enquête après la suspension de la ministre",
+   "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+   "desc": "Le Directeur général des élections du Québec a ouvert une enquête sur les révélations entourant Mme&nbsp;Nguyen.",
+   "ts": 1797635955000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quatre bouteilles à moins de 20$ pour recevoir",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2560197/quatre-bouteilles-a-moins-20-pour-recevoir-avec-karyne-duplessis-piche",
+   "desc": "Entre la hausse des prix à l’épicerie et les cadeaux à acheter, la facture des Fêtes s’annonce salée cette année. Bonne nouvelle, il est encore possible de bien boire à petit prix. Voici quatre bouteilles à moins de 20 $",
+   "ts": 1797635333000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le Canada rejette la demande d’extradition de la France visant Hassan Diab",
+   "link": "https://ici.radio-canada.ca/article/info/2308511/canada-rejet-demande-extradition-hassan-diab-attentat-copernic",
+   "desc": "Extradé vers la France en&nbsp;2014, il était revenu au Canada après un non-lieu en&nbsp;2018.",
+   "ts": 1797634358000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-hassan-diab-condamne-attentat-france.jpg"
+  },
+  {
    "cat": "Grands titres",
    "title": "Luigi Mangione condamné à 35 années de prison",
    "link": "https://ici.radio-canada.ca/article/info/2308355/jugement-luigi-mangione-meurtre-proces-federal",
    "desc": "Le 4&nbsp;décembre&nbsp;2024, Luigi Mangione a abattu le dirigeant de UnitedHealthCare, Brian Thompson, à New York.",
-   "ts": 1797630219000,
+   "ts": 1797633608000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/luigi-mangione-43324.jpg"
   },
   {
    "cat": "Grands titres",
-   "title": "C-39 : Mark Carney finalement ouvert à revoir sa loi controversée",
+   "title": "Accident de funiculaire à Lisbonne : la société de transports mise en examen",
+   "link": "https://ici.radio-canada.ca/article/info/2308476/accident-funiculaire-lisbonne-societe-transports-examen",
+   "desc": "L&#x27;accident qui a eu lieu le 3&nbsp;septembre&nbsp;2025 a fait 16&nbsp;morts et une vingtaine de blessés.",
+   "ts": 1797632812000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funiculaire-lisbone-accident-pente.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+   "link": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant",
+   "desc": "Après trois semaines, le ministre Sébastien D&#x27;Astous dit constater un «&nbsp;consensus alarmant&nbsp;».",
+   "ts": 1797632796000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-commission-dastous-sur-la-photo-sebastien-dastous-le-16-decembre-2026_16122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat029.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’actrice Geneviève Bujold n’est plus",
+   "link": "https://ici.radio-canada.ca/article/info/1938607/genevieve-bujold-mort-deces-actrice",
+   "desc": "Elle avait notamment remporté le Golden Globe de la meilleure actrice en&nbsp;1970 pour Anne des mille jours .",
+   "ts": 1797632138000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/animateur/16x9/mlarge-g-bujold.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Gâterie ou « Bon chien! » : qu’est-ce qui marche le plus?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2560204/feliciter-son-chien-par-paroles-est-il-aussi-motivant-qu-une-gaterie",
+   "desc": "Le médecin vétérinaire à la retraite Jean Gauvin était au micro de Guillaume Dumas pour décortiquer le comportement des chiens en réponse aux encouragements et aux gâteries.",
+   "ts": 1797631970000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/jean-gauvin-veterinaire-ceml-65916.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Accident mortel à Saint-Raymond",
+   "link": "https://ici.radio-canada.ca/article/info/2308282/accident-rang-montagne-fuite",
+   "desc": "Une personne qui a quitté les lieux de l&#x27;accident sera interrogée pour déterminer son implication.",
+   "ts": 1797631744000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/generique-autopatrouille-police-sq-hiver-abitibi-temiscamingue-accident.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Guerre commerciale : « On a fait des progrès, mais ce n’est pas fini », affirme Carney",
    "link": "https://ici.radio-canada.ca/article/info/2308393/mark-carney-entrevue-c-39-reflexion",
-   "desc": "Mark Carney a fait cette révélation surprenante lors d&#x27;une entrevue de fin d&#x27;année avec Radio-Canada.",
+   "desc": "Mark Carney a aussi indiqué qu'il était ouvert à revoir sa loi controversée C-39.",
    "ts": 1797628407000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-94309.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-9104.jpg"
   },
   {
    "cat": "Grands titres",
@@ -39,14 +111,6 @@
    "desc": "Le projet de 50&nbsp;logements pourrait voir le jour au&nbsp;7625-7635, boulevard Wilfrid-Hamel.",
    "ts": 1797625916000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annie-chretien-residence-champigny.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Affaire Nguyen : le DGEQ ouvre une enquête après la suspension de la ministre",
-   "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
-   "desc": "Le Directeur général des élections du Québec a ouvert une enquête sur les révélations entourant Mme&nbsp;Nguyen.",
-   "ts": 1797623987000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg"
   },
   {
    "cat": "Grands titres",
@@ -129,14 +193,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/alto-tgv-train-canada.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "L’actrice Geneviève Bujold n’est plus",
-   "link": "https://ici.radio-canada.ca/article/info/1938607/genevieve-bujold-mort-deces-actrice",
-   "desc": "Elle avait notamment remporté le Golden Globe de la meilleure actrice en&nbsp;1970 pour Anne des mille jours .",
-   "ts": 1797612490000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/animateur/16x9/mlarge-g-bujold.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Félix Leclerc : l’étonnant hasard qui le lie à ses ancêtres de l’île d’Orléans",
    "link": "https://ici.radio-canada.ca/videos/1-10837076/felix-leclerc-etonnant-hasard-qui-lie-a-ses-ancetres-ile-orleans",
@@ -162,27 +218,11 @@
   },
   {
    "cat": "Québec",
-   "title": "Accident mortel à Saint-Raymond",
-   "link": "https://ici.radio-canada.ca/article/info/2308282/accident-rang-montagne-fuite",
-   "desc": "Une personne qui a quitté les lieux de l&#x27;accident sera interrogée pour déterminer son implication.",
-   "ts": 1797604317000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/generique-autopatrouille-police-sq-hiver-abitibi-temiscamingue-accident.jpeg"
-  },
-  {
-   "cat": "Québec",
    "title": "Marie-Josée Bastien : « Je crois que la culture sauve »",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2559535/vendredi-vip-marie-josee-bastien-autrice-piece-jeunesse-librairie",
    "desc": "Marie-Josée Bastien était de passage au micro de Guillaume Piedbœuf dans le cadre du Vendredi VIP. La référente du théâtre québécois a parlé de son parcours ainsi que de la récente reprise de son classique jeunesse La Li",
    "ts": 1797602899000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/marie-josee-bastien-ph.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "D’autres faussetés et imprécisions dans les déclarations d’Anne Nguyen",
-   "link": "https://ici.radio-canada.ca/article/info/2308253/faussetes-cv-declarations-anne-nguyen",
-   "desc": "Le gouvernement reconnaît, entre autres, qu’elle n’a pas reçu la médaille du gouverneur général.",
-   "ts": 1797599327000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-assermentation.jpeg"
   },
   {
    "cat": "Québec",
@@ -214,7 +254,7 @@
    "link": "https://ici.radio-canada.ca/article/info/2308049/rapport-prix-billets-alto-tgv",
    "desc": "Les billets pourraient être 50&nbsp;% moins chers que ceux proposés par VIA&nbsp;Rail, selon un document de travail.",
    "ts": 1797584400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alto-tgv-train-canada.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/alto-tgv-train-canada.jpg"
   },
   {
    "cat": "Grands titres",
@@ -279,46 +319,6 @@
    "desc": "La compagnie aérienne met en cause le coût du carburant et les prêts publics accordés à ses concurrents.",
    "ts": 1797556442000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-air-canada-aeroport-montreal-trudeau-94658.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le chœur du patrimoine de Deschambault-Grondines prépare son concert de Noël",
-   "link": "https://ici.radio-canada.ca/videos/1-10838848/choeur-patrimoine-deschambault-grondines-prepare-son-concert-noel",
-   "desc": "Fondé en 1999, le chœur du patrimoine de Deschambault-Grondines réunit une soixantaine de choristes de toutes générations en vue d’un concert de Noël le 20 décembre.",
-   "ts": 1797552747000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tp-bussiere-chorale-choeur-patrimoine-deschambault-grondines.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le transport médical héliporté opérationnel dans 10 régions",
-   "link": "https://ici.radio-canada.ca/videos/1-10838845/transport-medical-heliporte-operationnel-dans-10-regions",
-   "desc": "Le nouveau service de transport médical héliporté est désormais pleinement opérationnel dans 10 régions de la province, desservies à partir des bases de Québec et de Mirabel. Les explications d'Edouard Dubois.",
-   "ts": 1797552609000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/helicoptere-evac-ambulance-quebec.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Dossier Epstein : le Congrès défie Trump en rejetant son veto",
-   "link": "https://ici.radio-canada.ca/article/info/2308045/chambre-vote-veto-trump-epstein",
-   "desc": "Donald Trump a mis son veto au projet de loi visant à forcer son administration à publier d&#x27;autres documents.",
-   "ts": 1797550640000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-85013.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’ancien premier ministre David Eby renonce à ses fonctions de député",
-   "link": "https://ici.radio-canada.ca/article/info/2308221/david-eby-demission-politique-depute-npd",
-   "desc": "David Eby a été premier ministre de la Colombie-Britannique de&nbsp;2022 à&nbsp;2026.",
-   "ts": 1797549283000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/david-eby-npd-cb-election-provinciale-debat.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Poème IA à Radio-Canada : Michel Jean indigné",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559029/un-poeme-ecrit-par-ia-et-presente-comme-innu-fait-scandale",
-   "desc": "Plus tôt jeudi matin, un manifeste publié sur le blogue littéraire Discordia Review révélait que le poème Et nous aimerons encore , qui est finaliste du Prix de la création Radio-Canada, a été écrit par l’intelligence ar",
-   "ts": 1797548925000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/michel-jean-journaliste.jpg"
   }
  ]
 }
