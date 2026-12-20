@@ -2,9 +2,65 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "É.-U. : le Sénat adopte des restrictions d’exportations de puces après le scandale Nvidia",
+   "title": "Cyberattaques : nouveaux incidents rapportés dans plusieurs pays",
+   "link": "https://ici.radio-canada.ca/article/info/2308710/cyberattaques-nouveaux-incidents-rapportes-dans-plusieurs-pays",
+   "desc": "Des vols de données ont été rapportés dimanche chez Eurostar, en Suisse, en Belgique et en Libye.",
+   "ts": 1797808232000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Nous nous sommes rendus au Venezuela un an après la capture du président Maduro",
+   "link": "https://ici.radio-canada.ca/videos/1-10839906/nous-nous-sommes-rendus-au-venezuela-un-an-apres-capture-president-maduro",
+   "desc": "Près d'un an après la capture du président Nicolás Maduro et de sa femme par les États-Unis, en janvier&nbsp;2026, le Venezuela vit une transition complexe. Le pays navigue entre espoir de liberté, tutelle de Washington ",
+   "ts": 1797808070000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-michel-leprince-venezuela-10092.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Liban : le premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
+   "link": "https://ici.radio-canada.ca/article/info/2308713/liban-appels-unite-apres-mort-partisan-hezbollah",
+   "desc": "Le groupe a fait une démonstration de force en rassemblant quelque 200&nbsp;000&nbsp;personnes.",
+   "ts": 1797805545000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liban-manifs-hezbollah.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dune 3 connaît un franc succès auprès du public à sa première semaine",
+   "link": "https://ici.radio-canada.ca/article/info/2308701/film-dune-3-succes-public-premiere-semaine",
+   "desc": "Avengers : docteur Doom et Dune 3 ont déclenché un engouement cinématographique d’une ampleur historique.",
+   "ts": 1797801563000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dune-troisieme-partie-timothee-chalamet-paul-atreides.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des gouvernements locaux poursuivent Trump pour avoir débaptisé le lac Ontario",
+   "link": "https://ici.radio-canada.ca/article/info/2308690/etats-unis-poursuite-donald-trump-lac-ontario-lac-america",
+   "desc": "Selon eux, le président américain n’a pas le pouvoir d’ordonner ce changement.",
+   "ts": 1797796053000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-ontario-39709.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les cas de COVID-19 sont en augmentation en Alberta",
+   "link": "https://ici.radio-canada.ca/article/info/2308682/covid-alberta-vaccination",
+   "desc": "Un cas confirmé sur cinq depuis le début de la saison a été recensé du 6 au 12&nbsp;décembre.",
+   "ts": 1797789947000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hospitalisations-covid-19-alberta-11440.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Jusqu’à 30 cm de neige attendus dans l’est de la Nouvelle-Écosse",
+   "link": "https://ici.radio-canada.ca/article/info/2308675/tempete-neige-nouvelle-ecosse-avertissement",
+   "desc": "Environnement Canada a publié un avertissement jaune pour l&#x27;est de la province et le Cap-Breton.",
+   "ts": 1797789069000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bordee-neige-est-nouvelle-ecosse.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "É.-U. : le Sénat adopte des restrictions à l’exportation de puces après le scandale Nvidia",
    "link": "https://ici.radio-canada.ca/article/info/2308676/senat-americain-restrictions-exportations-puces",
-   "desc": "Ces mesures inquiètent des alliés de Washington, qui pourraient être concernés par certaines des restrictions.",
+   "desc": "Ces mesures inquiètent des alliés de Washington, qui pourraient être visés par certaines des restrictions.",
    "ts": 1797786251000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-building-washington-congres-senat-americain-35539.jpg"
   },
@@ -20,7 +76,7 @@
    "cat": "Grands titres",
    "title": "Le circuit sportif universitaire américain devra réduire son quota d’athlètes étrangers",
    "link": "https://ici.radio-canada.ca/article/sports/2308669/ncaa-hockey-canada-quota-internationaux",
-   "desc": "Le Sénat à adopté dimanche une loi limitant à 20&nbsp;% le quota de joueurs internationaux dans la NCAA.",
+   "desc": "Le Sénat a adopté dimanche une loi limitant à 20&nbsp;% le quota de joueurs internationaux dans la NCAA.",
    "ts": 1797779017000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ncaa-michigan-hockey-masculin.jpg"
   },
@@ -263,62 +319,6 @@
    "desc": "Entre la hausse des prix à l’épicerie et les cadeaux à acheter, la facture des Fêtes s’annonce salée cette année. Bonne nouvelle, il est encore possible de bien boire à petit prix. Voici quatre bouteilles à moins de 20 $",
    "ts": 1797635333000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Luigi Mangione condamné à 35 années de prison",
-   "link": "https://ici.radio-canada.ca/article/info/2308355/jugement-luigi-mangione-meurtre-proces-federal",
-   "desc": "Le 4&nbsp;décembre&nbsp;2024, Luigi Mangione a abattu le dirigeant de UnitedHealthCare, Brian Thompson, à New York.",
-   "ts": 1797633608000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/luigi-mangione-43324.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Accident de funiculaire à Lisbonne : la société de transports mise en examen",
-   "link": "https://ici.radio-canada.ca/article/info/2308476/accident-funiculaire-lisbonne-societe-transports-examen",
-   "desc": "L&#x27;accident qui a eu lieu le 3&nbsp;septembre&nbsp;2025 a fait 16&nbsp;morts et une vingtaine de blessés.",
-   "ts": 1797632812000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funiculaire-lisbone-accident-pente.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
-   "link": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant",
-   "desc": "Après trois semaines, le ministre Sébastien D&#x27;Astous dit constater un «&nbsp;consensus alarmant&nbsp;».",
-   "ts": 1797632796000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-commission-dastous-sur-la-photo-sebastien-dastous-le-16-decembre-2026_16122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat029.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’actrice Geneviève Bujold n’est plus",
-   "link": "https://ici.radio-canada.ca/article/info/1938607/genevieve-bujold-mort-deces-actrice",
-   "desc": "Elle avait notamment remporté le Golden Globe de la meilleure actrice en&nbsp;1970 pour Anne des mille jours .",
-   "ts": 1797632138000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/animateur/16x9/mlarge-g-bujold.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Gâterie ou « Bon chien! » : qu’est-ce qui marche le plus?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2560204/feliciter-son-chien-par-paroles-est-il-aussi-motivant-qu-une-gaterie",
-   "desc": "Le médecin vétérinaire à la retraite Jean Gauvin était au micro de Guillaume Dumas pour décortiquer le comportement des chiens en réponse aux encouragements et aux gâteries.",
-   "ts": 1797631970000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/jean-gauvin-veterinaire-ceml-65916.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Accident mortel à Saint-Raymond",
-   "link": "https://ici.radio-canada.ca/article/info/2308282/accident-rang-montagne-fuite",
-   "desc": "Une personne qui a quitté les lieux de l&#x27;accident sera interrogée pour déterminer son implication.",
-   "ts": 1797631744000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/generique-autopatrouille-police-sq-hiver-abitibi-temiscamingue-accident.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "C-39 : Mark Carney finalement ouvert à revoir sa loi controversée",
-   "link": "https://ici.radio-canada.ca/article/info/2308393/mark-carney-entrevue-c-39-reflexion",
-   "desc": "Mark Carney a aussi indiqué qu'il était ouvert à revoir sa loi controversée C-39.",
-   "ts": 1797628407000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-94309.jpg"
   }
  ]
 }
