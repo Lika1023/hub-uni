@@ -2,11 +2,51 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Risque de cyberattaque : « Ce n’est pas une catastrophe, mais on doit se préparer »",
-   "link": "https://ici.radio-canada.ca/article/info/2308638/cyberattaque-danger-trousse-urgence-securite",
-   "desc": "Ottawa a publié une liste de recommandations visant à se préparer à des cyberattaques.",
-   "ts": 1797757200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cyberattaque-ukraine-russie-41577.jpg"
+   "title": "É.-U. : le Sénat adopte des restrictions d’exportations de puces après le scandale Nvidia",
+   "link": "https://ici.radio-canada.ca/article/info/2308676/senat-americain-restrictions-exportations-puces",
+   "desc": "Ces mesures inquiètent des alliés de Washington, qui pourraient être concernés par certaines des restrictions.",
+   "ts": 1797786251000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-building-washington-congres-senat-americain-35539.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le pont de Crimée de nouveau attaqué par l’Ukraine",
+   "link": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee",
+   "desc": "L&#x27;armée ukrainienne a revendiqué cette «&nbsp;attaque massive par drones ukrainiens&nbsp;» pour en finir avec le pont.",
+   "ts": 1797783039000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-crimee.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le circuit sportif universitaire américain devra réduire son quota d’athlètes étrangers",
+   "link": "https://ici.radio-canada.ca/article/sports/2308669/ncaa-hockey-canada-quota-internationaux",
+   "desc": "Le Sénat à adopté dimanche une loi limitant à 20&nbsp;% le quota de joueurs internationaux dans la NCAA.",
+   "ts": 1797779017000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ncaa-michigan-hockey-masculin.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Émeutes en Israël : le premier ministre appelle l’opposition à la responsabilité",
+   "link": "https://ici.radio-canada.ca/article/info/2308668/emeutes-israel-appel-opposition-responsabilite",
+   "desc": "L’ancien premier ministre Nétanyahou avait appelé à de nouvelles manifestations, samedi soir, à Tel-Aviv.",
+   "ts": 1797778490000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/politics-government-horizontal-50545.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "États-Unis : J.D. Vance interrompu et hué lors d’un discours en Arizona",
+   "link": "https://ici.radio-canada.ca/article/info/2308664/jd-vance-hue-discours-arizona",
+   "desc": "Le Parti républicain peine à se remettre de sa défaite aux élections de mi-mandat, en novembre.",
+   "ts": 1797776159000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jd-vance-hue-discours-arizona.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Nuit calme après la journée de mobilisation samedi en France",
+   "link": "https://ici.radio-canada.ca/article/info/2308653/france-nuit-calme-apres-mobilisation-samedi",
+   "desc": "Selon une source policière, aucun fait notable n&#x27;a été signalé dans les grandes villes.",
+   "ts": 1797773613000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/france-apres-mobilisation.jpg"
   },
   {
    "cat": "Grands titres",
@@ -17,20 +57,36 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
   },
   {
-   "cat": "Québec",
+   "cat": "Grands titres",
+   "title": "Risque de cyberattaque : « Ce n’est pas une catastrophe, mais on doit se préparer »",
+   "link": "https://ici.radio-canada.ca/article/info/2308638/cyberattaque-danger-trousse-urgence-securite",
+   "desc": "Ottawa a publié une liste de recommandations visant à se préparer à des cyberattaques.",
+   "ts": 1797757200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cyberattaque-ukraine-russie-41577.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un dernier Noël à la DPJ et de beaux souvenirs pour la vie",
+   "link": "https://ici.radio-canada.ca/article/info/2308014/noel-dpj-souvenirs-intervenantes",
+   "desc": "Une adolescente s’apprête à fêter Noël pour une dernière fois avec les intervenantes qui l’ont vue évoluer.",
+   "ts": 1797757200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dpj-noel-mauricie.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "À la rencontre des personnes itinérantes depuis trois décennies",
    "link": "https://ici.radio-canada.ca/article/info/2307897/programme-marginal-quebec-itinerance",
-   "desc": "Avec un véhicule récréatif modifié, Le Marginal est devenu une référence pour plusieurs dans Saint-Roch.",
+   "desc": "Avec son véhicule récréatif modifié, Le Marginal est devenu une référence pour plusieurs dans Saint-Roch.",
    "ts": 1797757200000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/programme-le-marginal-st-roch-quebec.jpeg"
   },
   {
    "cat": "Grands titres",
-   "title": "Israël : une manifestation pro-Nétanyahou dégénère, 29 policiers blessés",
-   "link": "https://ici.radio-canada.ca/article/info/2308645/israel-manifestation-pro-netanyahou-gadi-eisenkot",
-   "desc": "Plus de 20&nbsp;personnes ont été interpellées samedi à Tel-Aviv lors de heurts visant le nouveau gouvernement.",
-   "ts": 1797729472000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/israel-manif-netanyahou-eisenkot.jpg"
+   "title": "Chercher de la vie extraterrestre avec Farah Alibay de la NASA",
+   "link": "https://ici.radio-canada.ca/videos/1-10746908/chercher-vie-extraterrestre-avec-farah-alibay-nasa",
+   "desc": "Patrice Roy reçoit Farah Alibay, ingénieure en aérospatiale à la NASA. Ensemble, ils tentent de répondre à une question qui donne le vertige : y a-t-il de la vie sur d'autres planètes?",
+   "ts": 1797742800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hors-des-ondes-farah-alibay-patrice-roy-vie-extraterrestre-nasa.jpg"
   },
   {
    "cat": "Grands titres",
@@ -55,14 +111,6 @@
    "desc": "Miguel Diaz-Canel répond aux menaces d&#x27;invasion du président américain, Donald&nbsp;Trump.",
    "ts": 1797716738000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-donald-trump-miguel-diaz-canel-invasion.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Manifestations en France : affluence réduite et tensions dans plusieurs villes",
-   "link": "https://ici.radio-canada.ca/article/info/2308599/manifestations-france-cout-de-la-vie",
-   "desc": "Au total, 73&nbsp;000&nbsp;personnes ont manifesté, dont 5&nbsp;500&nbsp;à Paris, a annoncé le ministère de l&#x27;Intérieur.",
-   "ts": 1797713435000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-19-decembre-paris.jpg"
   },
   {
    "cat": "Québec",
@@ -178,7 +226,7 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Maduro",
+   "title": "Un militaire américain reconnu coupable de fraude après des paris sur la chute de Maduro",
    "link": "https://ici.radio-canada.ca/article/info/2308557/militaire-americain-coupable-paris-chute-maduro",
    "desc": "Ce pari a rapporté au soldat 409&nbsp;000&nbsp;dollars de&nbsp;gains.",
    "ts": 1797651457000,
@@ -271,54 +319,6 @@
    "desc": "Mark Carney a aussi indiqué qu'il était ouvert à revoir sa loi controversée C-39.",
    "ts": 1797628407000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/entrevue-de-daniel-thibault-avec-le-premier-ministre-du-canada-mark-carney-pour-le-telejournal-18h00-sur-la-photo-mark-carney-en-entrevue-avec-daniel-thibault-photo-prise-dans-ses-bureaux-a-otta-94309.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Intimidation à la Cour municipale : Zakaria Rizqy condamné à 7 ans de pénitencier",
-   "link": "https://ici.radio-canada.ca/article/info/2308443/intimidation-cour-municipale-zakaria-rizqy-peine",
-   "desc": "Il est aussi déclaré délinquant à contrôler et fera l&#x27;objet d&#x27;une surveillance supplémentaire de 10&nbsp;ans.",
-   "ts": 1797626666000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-justice-quebec-entree.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une maison encerclée par un projet immobilier dans le quartier de l’Aéroport",
-   "link": "https://ici.radio-canada.ca/article/info/2308403/maison-encerclee-projet-immobilier-aeroport",
-   "desc": "Le projet de 50&nbsp;logements pourrait voir le jour au&nbsp;7625-7635, boulevard Wilfrid-Hamel.",
-   "ts": 1797625916000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annie-chretien-residence-champigny.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’interception routière sans motif mène au profilage racial, confirme la Cour suprême",
-   "link": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit",
-   "desc": "Les avantages pour la sécurité sont éclipsés par les préjudices contre les personnes noires, selon la Cour.",
-   "ts": 1797623450000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-supreme-canada-23920.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les oppositions cherchent toujours la vision à long terme du maire de Lévis",
-   "link": "https://ici.radio-canada.ca/article/info/2308404/levis-steven-blaney-repensons-force",
-   "desc": "Pour 2027, Repensons Lévis et Lévis&nbsp;Force&nbsp;10 s’attendent à plus du maire de Lévis.",
-   "ts": 1797623166000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/levis-force-10-repensons-opposition.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Nouveau coup de frein à l’éolien en zone agricole et acéricole",
-   "link": "https://ici.radio-canada.ca/article/info/2308286/ndakina-decision-cptaq-eolien-lotbiniere",
-   "desc": "La Commission de protection du territoire agricole du Québec produit un avis défavorable au projet Ndakina.",
-   "ts": 1797622335000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-semaine-verte-eoliennes-terres-agricoles-hydro-quebec-39402.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Marchand met-il trop de temps sur ses réseaux sociaux?",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10839544/marchand-met-il-trop-temps-sur-ses-reseaux-sociaux",
-   "desc": "Le maire de Québec, Bruno Marchand, met-il trop de temps et de ressources sur l’animation de ses réseaux sociaux? Nos panélistes en discutent dans le balado Québec-Lévis : Regard en 24 minutes.",
-   "ts": 1797620893000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-marchand-reseaux-sociaux-churros.jpg"
   }
  ]
 }
