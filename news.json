@@ -2,19 +2,35 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Risque de cyberattaque : « Ce n’est pas une catastrophe, mais on doit se préparer »",
+   "link": "https://ici.radio-canada.ca/article/info/2308638/cyberattaque-danger-trousse-urgence-securite",
+   "desc": "Ottawa a publié une liste de recommandations visant à se préparer à des cyberattaques.",
+   "ts": 1797757200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cyberattaque-ukraine-russie-41577.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Affaire Nguyen : quelle crédibilité apportent les microprogrammes universitaires?",
+   "link": "https://ici.radio-canada.ca/article/info/2308625/anne-nguyen-ministre-cv-mensonge",
+   "desc": "La prolifération des microprogrammes a-t-elle rendu l&#x27;évaluation des CV plus difficile que jamais?",
+   "ts": 1797757200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "À la rencontre des personnes itinérantes depuis trois décennies",
+   "link": "https://ici.radio-canada.ca/article/info/2307897/programme-marginal-quebec-itinerance",
+   "desc": "Avec un véhicule récréatif modifié, Le Marginal est devenu une référence pour plusieurs dans Saint-Roch.",
+   "ts": 1797757200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/programme-le-marginal-st-roch-quebec.jpeg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Israël : une manifestation pro-Nétanyahou dégénère, 29 policiers blessés",
    "link": "https://ici.radio-canada.ca/article/info/2308645/israel-manifestation-pro-netanyahou-gadi-eisenkot",
    "desc": "Plus de 20&nbsp;personnes ont été interpellées samedi à Tel-Aviv lors de heurts visant le nouveau gouvernement.",
    "ts": 1797729472000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/israel-manif-netanyahou-eisenkot.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Nouvelle vague de cyberattaques à travers l’Occident",
-   "link": "https://ici.radio-canada.ca/article/info/2308605/attaques-cybersecurite-espagne-australie-suisse-belgique",
-   "desc": "Des entreprises importantes d&#x27;Espagne, de la Suisse et d&#x27;Australie ont notamment été touchées samedi.",
-   "ts": 1797721126000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/cyberattaque-vol-donnees-securite-informatique-informations-personnelles-vie-privee-employes-7990.jpg"
   },
   {
    "cat": "Grands titres",
@@ -39,14 +55,6 @@
    "desc": "Miguel Diaz-Canel répond aux menaces d&#x27;invasion du président américain, Donald&nbsp;Trump.",
    "ts": 1797716738000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-donald-trump-miguel-diaz-canel-invasion.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Cyberattaque en Alberta : environ 350 000 personnes potentiellement touchées",
-   "link": "https://ici.radio-canada.ca/article/info/2308516/silence-ministre-fuite-donnee-hack-pirate-nas",
-   "desc": "Numéro d&#x27;assurance sociale, adresse et téléphone ont été rendus publics par un groupe de pirates.",
-   "ts": 1797714867000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/danielle-smith-22850.png"
   },
   {
    "cat": "Grands titres",
@@ -311,14 +319,6 @@
    "desc": "Le maire de Québec, Bruno Marchand, met-il trop de temps et de ressources sur l’animation de ses réseaux sociaux? Nos panélistes en discutent dans le balado Québec-Lévis : Regard en 24 minutes.",
    "ts": 1797620893000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-marchand-reseaux-sociaux-churros.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Faute de neige, la Coupe du monde de ski acrobatique de Lac-Beauport est reportée",
-   "link": "https://ici.radio-canada.ca/article/info/2308309/coupe-monde-sauts-ski-lac-beauport",
-   "desc": "Les travaux d&#x27;enneigement ne suffisent pas pour la tenue de la compétition les&nbsp;9 et 10&nbsp;janvier.",
-   "ts": 1797620281000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/jeux-olympiques/16x9/ski-acrobatique-saut-general-jeux-olympiques.jpg"
   }
  ]
 }
