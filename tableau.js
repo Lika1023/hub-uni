@@ -51,7 +51,7 @@ function colorDot(hex) {
   return '🩷';
 }
 function courseOptions(sel, none) {
-  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${colorDot(c.color)} ${esc(c.code)}${none ? ' · ' + esc(cname(c)) : ''}</option>`).join('');
+  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${esc(c.code)}${none ? ' · ' + esc(cname(c)) : ''}</option>`).join('');
 }
 
 // ---------- Tableau de bord ----------
