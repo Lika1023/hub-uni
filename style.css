@@ -633,3 +633,26 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 @media (min-width:900px){.gmob{display:none}} @media (max-width:899px){.gdesk{display:none}}
 .nw{width:auto;display:flex;align-items:center;gap:2px;white-space:nowrap}.nrow input.wt{width:46px;padding:5px 4px;font-size:12px;background:transparent;border-color:transparent}.nrow input.wt:placeholder-shown{border-color:var(--warn);background:#fff8ec}.nrow input.wt:focus{border-color:var(--acc);background:#fff}
 .meta .wpct{font-weight:800;color:var(--c,var(--acc));background:color-mix(in srgb,var(--c,var(--acc)) 14%,#fff);padding:1px 7px;border-radius:99px}.meta .wpct.none{color:var(--mut);background:#eef1f6;font-weight:700}
+
+/* Blocs de travaux compacts : tout voir sans défiler (v24) */
+.list{gap:4px}
+.item{padding:5px 10px;gap:8px;border-radius:10px}
+.item:hover{transform:none;filter:brightness(.98)}
+.item .chk{width:18px;height:18px;border-radius:6px;font-size:10px;border-width:2px}
+.item .body{display:flex;align-items:baseline;gap:10px;min-width:0}
+.item .t{font-size:13px;min-width:0;flex:0 1 auto}
+.item .meta{font-size:11px;flex:none;flex-wrap:nowrap;white-space:nowrap;gap:6px}
+.item .due{font-size:10.5px;padding:2px 7px}
+.kbody{gap:4px}
+.kbody .item{display:flex;align-items:center;padding:5px 8px;row-gap:0}
+.kbody .item .body{display:block}
+.kbody .item .t{font-size:12.5px;white-space:nowrap}
+.kbody .item .meta{font-size:10.5px}
+.kcol{padding:10px}
+.kcol header{padding:2px 4px 6px}
+@media (max-width:899px){ .item .meta .wpct.none{display:none} }
+/* Sablier bleu du minuteur */
+.ptom svg{width:28px;height:28px;display:block;margin:0 auto}
+@media (min-width:900px){ .kanban{grid-auto-columns:minmax(200px,1fr);gap:10px} }
+.kbody .item .t{font-size:12.5px;line-height:1.25}
+.kbody .item .meta{margin-top:1px}

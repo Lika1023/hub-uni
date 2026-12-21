@@ -435,9 +435,10 @@ function logStudy(min) {
   saveLocal(); scheduleSync();
 }
 function pomoLeft() { return pomo.running ? Math.max(0, Math.round((pomo.endAt - Date.now()) / 1000)) : pomo.left; }
+const HOURGLASS = '<svg viewBox="0 0 24 24" fill="none" stroke="#4f7cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Sablier"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 4 5 6 5 9s-5 5-5 9M17 3c0 4-5 6-5 9s5 5 5 9" /><path d="M9.5 18.5c1-1.2 4-1.2 5 0V21h-5z" fill="#4f7cff" stroke="none"/><path d="M9 6.5h6c-.6 1.4-2 2.4-3 3.2-1-.8-2.4-1.8-3-3.2z" fill="#a9bfff" stroke="none"/></svg>';
 function pomoHtml() {
   const l = pomoLeft(), c = course(pomo.courseId), wk = studyWeek(pomo.courseId);
-  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? '🍅' : '☕'}</div>
+  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? HOURGLASS : '☕'}</div>
     <b class="ptime">${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}</b>
     <select data-pomocourse aria-label="Cours" class="csel">${'<option value="">Tous les cours</option>' + courseOptions(pomo.courseId)}</select>
     <div class="pdur"><label>Focus<select data-pomomin="fm" ${pomo.running ? 'disabled' : ''}>${[15, 20, 25, 30, 40, 45, 50, 60, 75, 90, 120].map((m) => `<option value="${m}" ${m === pDur('focus') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label>
@@ -461,7 +462,7 @@ setInterval(() => {
   const l = pomoLeft();
   document.querySelectorAll('.ptime').forEach((el) => (el.textContent = `${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}`));
   if (l > 0) return;
-  if (pomo.mode === 'focus') { logStudy(pDur('focus')); notify('🍅 Focus terminé', `Prends ${pDur('pause')} minutes de pause.`); pomo.mode = 'pause'; }
+  if (pomo.mode === 'focus') { logStudy(pDur('focus')); notify('⏳ Focus terminé', `Prends ${pDur('pause')} minutes de pause.`); pomo.mode = 'pause'; }
   else { notify('☕ Pause terminée', `On repart pour ${pDur('focus')} minutes ?`); pomo.mode = 'focus'; }
   pomo.running = false; pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo();
 }, 1000);
