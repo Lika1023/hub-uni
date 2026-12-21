@@ -194,24 +194,25 @@ function viewCalendrier() {
   const thisWeek = live().filter((i) => !i.done && i.due && parse(i.due) >= monday(t) && parse(i.due) <= addDays(monday(t), 6) && i.type !== 'perso').length;
   const late = live().filter((i) => !i.done && i.due && parse(i.due) < t).length;
   const sub = [w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : 'hors session', `${thisWeek} à remettre cette semaine`, late ? `<b style="color:var(--bad)">${late} en retard</b>` : ''].filter(Boolean).join(' · ');
-  let h = hello('Calendrier', sub);
+  let h = '';
 
-  const seg = `<div class="seg">${['mois', 'semaine', 'jour'].map((m) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${m}</button>`).join('')}</div>`;
+  const seg = `<div class="aseg">${[['jour', 'Jour'], ['semaine', 'Semaine'], ['mois', 'Mois']].map(([m, n]) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${n}</button>`).join('')}</div>`;
   let label, body;
+  const ML = (x) => `<b>${MONTHS_L[x.getMonth()].replace(/^./, (c) => c.toUpperCase())}</b> ${x.getFullYear()}`;
   if (ui.cal === 'mois') {
-    label = `${MONTHS_L[d.getMonth()]} ${d.getFullYear()}`;
+    label = ML(d) + `<small>${sub}</small>`;
     body = monthGrid(d);
   } else if (ui.cal === 'semaine') {
     const s = monday(d), ws = sessionWeek(s);
-    label = `${fmt(s)} au ${fmt(addDays(s, 6))}${ws ? ` · sem. ${ws}` : ''}`;
+    label = ML(addDays(s, 3)) + `<small>${ws ? `Semaine ${ws} · ` : ''}${thisWeek} à remettre${late ? ` · <span style="color:var(--bad)">${late} en retard</span>` : ''}</small>`;
     body = weekTimeline(s);
   } else {
-    label = fmtLong(d);
+    label = `<b>${d.getDate()} ${MONTHS_L[d.getMonth()]}</b> ${d.getFullYear()}<small>${['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'][d.getDay()]}</small>`;
     body = dayTimeline(d);
   }
-  const nav = `<div class="calnav"><span>${esc(label)}</span><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="1" aria-label="Suivant">›</button>${ui.sel && ui.sel !== ymd(t) ? '<a href="#" data-nav="0">aujourd\'hui</a>' : ''}</div>`;
-
-  h += ui.cal !== 'mois' ? `<div>${seg}${nav}${body}</div>` : `<div class="calwrap"><div>${seg}${nav}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
+  const nav = `<div class="anav"><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="0" class="atoday">Aujourd'hui</button><button data-nav="1" aria-label="Suivant">›</button></div>`;
+  const bar = `<div class="abar"><div class="alab">${label}</div>${seg}${nav}</div>`;
+  h += ui.cal !== 'mois' ? `<div class="acal">${bar}${body}</div>` : `<div class="calwrap"><div class="acal">${bar}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
 
@@ -219,18 +220,22 @@ function monthGrid(d) {
   const first = new Date(d.getFullYear(), d.getMonth(), 1);
   let cur = monday(first);
   const tS = ymd(today()), sS = ui.sel || tS;
-  let h = `<div class="month"><div class="dow">${DOW.map((x) => `<div>${x}</div>`).join('')}</div>`;
+  let h = `<div class="month"><div class="dow">${DOW.map((x) => `<div>${x}.</div>`).join('')}</div>`;
   for (let wk = 0; wk < 6; wk++) {
     if (wk > 3 && cur.getMonth() !== d.getMonth()) break;
     h += '<div class="wk">';
     for (let k = 0; k < 7; k++) {
       const s = ymd(cur), l = onDay(s);
       const cls = [cur.getMonth() !== d.getMonth() && 'out', s === tS && 'today', s === sS && 'sel', isOff(s) && 'off'].filter(Boolean).join(' ');
-      h += `<div class="cell ${cls}" data-day="${s}"><span class="n">${cur.getDate()}</span>
+      const nd = cur.getDate() === 1 ? `${cur.getDate()} ${MONTHS[cur.getMonth()]}` : cur.getDate();
+      const wkd = k === 0 || k === 6 ? ' wkd' : '';
+      h += `<div class="cell ${cls}${wkd}" data-day="${s}"><span class="n">${nd}</span>
         <div class="dots">${calEntries(s).filter((e) => e.kind === 'date').map(() => '<i style="--c:#4f7cff"></i>').join('')}${l.slice(0, 6).map((i) => `<i style="--c:${colorOf(i)}"></i>`).join('')}</div>
-        ${calEntries(s).map((e) => `<span class="tag cal" title="${esc(e.label)}">${calIcon(e)} ${esc(e.label)}</span>`).join('')}
-        ${l.slice(0, 6).map((i) => `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}">${ic(i.type)} ${i.time ? `<b>${esc(i.time)}</b> ` : ''}${esc(i.title)}</span>`).join('')}
-        ${l.length > 6 ? `<span class="tag" style="--c:#8b95a7">+${l.length - 6}</span>` : ''}</div>`;
+        ${calEntries(s).map((e) => `<span class="tag cal" title="${esc(e.label)}">${esc(e.label)}</span>`).join('')}
+        ${l.slice(0, 4).map((i) => i.time
+          ? `<span class="tag tm ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}"><i></i><span>${esc(i.title)}</span><em>${esc(i.time.replace(':00', ' h').replace(':', ' h '))}</em></span>`
+          : `<span class="tag ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}">${esc(i.title)}</span>`).join('')}
+        ${l.length > 4 ? `<span class="tag more">${l.length - 4} de plus</span>` : ''}</div>`;
       cur = addDays(cur, 1);
     }
     h += '</div>';
@@ -738,7 +743,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '36';
+const APP_VERSION = '37';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois

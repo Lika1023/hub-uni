@@ -236,7 +236,7 @@ function dayTimeline(d) {
   const rem = items.filter((i) => !timeOf(i) && i.type === 'perso');
   const cal = calEntries(s);
   let h = '<div class="dayv">';
-  h += `<div class="dtop">${cal.map((e) => `<div class="adb cal">${calIcon(e)} ${esc(e.label)}</div>`).join('')}
+  h += `<div class="dtop">${miniCal()}${cal.map((e) => `<div class="adb cal">${calIcon(e)} ${esc(e.label)}</div>`).join('')}
     ${allDay.map((i) => `<div class="adb ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}"><button class="chk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>${ic(i.type)} ${esc(i.title)}${course(i.courseId) ? ` <small>${esc(course(i.courseId).code)}</small>` : ''}</div>`).join('')}
     <div class="remh"><b>🔔 Rappels</b><button class="plus" data-act="addPerso" aria-label="Ajouter un rappel">+</button></div>
     ${rem.length ? rem.map((i) => `<div class="remr ${i.done ? 'done' : ''}" data-edit="${i.id}"><button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button><span>${esc(i.title)}</span><small>${esc(persoLabel(i))}</small></div>`).join('') : '<div class="empty" style="padding:4px 2px">Aucun rappel sans heure.</div>'}</div>`;
@@ -247,7 +247,7 @@ function dayTimeline(d) {
     h += `<div class="tev ${isRem ? 'rem' : ''} ${i.done ? 'done' : ''}" style="--c:${colorOf(i)};top:${top}px;height:${ht}px;left:calc(58px + (100% - 62px) * ${e.lane / nl});width:calc((100% - 62px) / ${nl} - 4px)" data-edit="${i.id}">
       ${isRem ? `<button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>` : ''}<div><b>${isRem ? '' : ic(i.type) + ' '}${esc(i.title)}</b><small>${esc(timeOf(i))}${!isRem && e.en > e.st + 30 ? ' à ' + pad(Math.floor(e.en / 60)) + ':' + pad(e.en % 60) : ''}${course(i.courseId) ? ' · ' + esc(course(i.courseId).code) : ''}</small></div></div>`;
   }
-  if (s === ymd(today())) { const n = new Date(); h += `<div class="nowl" style="top:${((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR}px"></div>`; }
+  if (s === ymd(today())) { const n = new Date(); const y = ((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR; h += `<div class="nowl" style="top:${y}px"></div><div class="nowt" style="top:${y}px">${pad(n.getHours())}:${pad(n.getMinutes())}</div>`; }
   return h + '</div></div>';
 }
 // Événements d'un jour : avec heure (colonnes si chevauchement), toute la journée, rappels sans heure
@@ -264,7 +264,7 @@ function dayEvents(s) {
 function weekTimeline(start) {
   const days = [...Array(7)].map((_, k) => addDays(start, k)), tS = ymd(today());
   const ev = days.map((d) => dayEvents(ymd(d)));
-  let h = `<div class="wkv"><div class="wscroll"><div class="whead"><div></div>${days.map((d, k) => `<div class="wh ${ymd(d) === tS ? 'today' : ''} ${isOff(ymd(d)) ? 'off' : ''}" data-day="${ymd(d)}"><small>${DOW_UP[k]}</small><b>${d.getDate()}</b></div>`).join('')}</div>
+  let h = `<div class="wkv"><div class="wscroll"><div class="whead"><div></div>${days.map((d, k) => `<div class="wh ${ymd(d) === tS ? 'today' : ''} ${isOff(ymd(d)) ? 'off' : ''}" data-day="${ymd(d)}"><small>${DOW[k]}.</small><b>${d.getDate()}</b></div>`).join('')}</div>
     <div class="wall"><div class="wlab">journée</div>${ev.map((e) => `<div class="wad">${e.cal.map((c) => `<span class="adb cal" title="${esc(c.label)}">${calIcon(c)} ${esc(c.label)}</span>`).join('')}
       ${e.allDay.map((i) => `<span class="adb ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}" title="${esc(i.title)}">${ic(i.type)} ${esc(i.title)}</span>`).join('')}
       ${e.rem.map((i) => `<span class="adb rem ${i.done ? 'done' : ''}" data-edit="${i.id}" title="${esc(i.title)}"><button class="pchk" data-toggle="${i.id}">${i.done ? '✓' : ''}</button>${esc(i.title)}</span>`).join('')}</div>`).join('')}</div>
@@ -278,7 +278,7 @@ function weekTimeline(start) {
     }
   });
   const tk = days.findIndex((d) => ymd(d) === tS);
-  if (tk >= 0) { const n = new Date(); h += `<div class="nowl" style="top:${((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR}px;left:calc(50px + (100% - 50px) / 7 * ${tk});right:auto;width:calc((100% - 50px) / 7)"></div>`; }
+  if (tk >= 0) { const n = new Date(); const y = ((n.getHours() * 60 + n.getMinutes()) / 60) * HOUR; h += `<div class="nowl nowall" style="top:${y}px"></div><div class="nowl" style="top:${y}px;left:calc(50px + (100% - 50px) / 7 * ${tk});right:auto;width:calc((100% - 50px) / 7)"></div><div class="nowt" style="top:${y}px">${pad(n.getHours())}:${pad(n.getMinutes())}</div>`; }
   return h + '</div></div></div>';
 }
 

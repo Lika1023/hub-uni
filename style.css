@@ -895,3 +895,93 @@ dialog form{padding:16px}
 /* v35 : Nouvelles et sport sur toute la largeur */
 .newsfull .newsh{margin:14px 2px 8px}
 @media (min-width:900px){ .newsfull .news{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px} .newsfull .newsi{padding:7px;border-radius:12px} }
+/* v37 : calendrier façon Apple */
+.acal{--ared:#ff3b30;--agrid:#e5e5ea;--awk:#fafafa}
+.abar{display:flex;align-items:center;gap:12px;margin:0 0 10px;flex-wrap:wrap}
+.alab{flex:1;min-width:180px;font-size:24px;font-weight:400;letter-spacing:-.01em;color:#1d1d1f;display:flex;align-items:baseline;gap:10px}
+.alab b{font-weight:800}
+.alab small{font-size:13px;color:#8e8e93;font-weight:600}
+.aseg{display:inline-flex;background:#ececf0;border-radius:9px;padding:2px}
+.aseg button{border:0;background:transparent;padding:4px 16px;font-size:13px;font-weight:600;color:#1d1d1f;border-radius:7px;cursor:pointer}
+.aseg button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.anav{display:inline-flex;align-items:center;gap:2px}
+.anav button{border:1px solid #d1d1d6;background:#fff;color:#1d1d1f;height:26px;min-width:28px;border-radius:7px;font-size:15px;cursor:pointer;padding:0 8px;font-weight:600}
+.anav .atoday{font-size:12.5px;margin:0 2px}
+/* Mois */
+.acal .month{background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08);padding:0;overflow:hidden;border:1px solid var(--agrid)}
+.acal .month .dow{border-bottom:1px solid var(--agrid)}
+.acal .month .dow div{text-align:right;padding:6px 8px;font-size:12px;font-weight:600;color:#8e8e93;text-transform:capitalize}
+.acal .month .wk{border-top:1px solid var(--agrid)}
+.acal .month .wk:first-of-type{border-top:0}
+.acal .month .cell{margin:0;border-radius:0;border-left:1px solid var(--agrid);padding:3px 4px;display:flex;flex-direction:column;gap:1px;overflow:hidden}
+.acal .month .cell:first-child{border-left:0}
+.acal .month .cell.wkd{background:var(--awk)}
+.acal .month .cell.out .n{color:#c7c7cc}
+.acal .month .cell .n{align-self:flex-end;width:auto;min-width:24px;height:24px;padding:0 6px;border-radius:12px;font-size:13px;font-weight:500;color:#1d1d1f;margin-bottom:1px}
+.acal .month .cell.today .n{background:var(--ared);color:#fff;font-weight:700}
+.acal .month .cell.sel{background:#f0f4ff}
+.acal .month .cell:hover{background:#f5f5f7}
+.acal .month .dots{display:none}
+.acal .month .tag{display:block;margin:0;padding:1px 6px;border-radius:5px;font-size:11.5px;font-weight:600;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:color-mix(in srgb,var(--c,#8e8e93) 22%,#fff);color:color-mix(in srgb,var(--c,#8e8e93) 60%,#1d1d1f);border:0}
+.acal .month .tag.tm{display:flex;align-items:center;gap:5px;background:transparent;color:#1d1d1f;font-weight:500;padding:1px 3px}
+.acal .month .tag.tm i{width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
+.acal .month .tag.tm span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.acal .month .tag.tm em{font-style:normal;color:#8e8e93;font-size:11px}
+.acal .month .tag.cal{--c:#8e8e93}
+.acal .month .tag.more{background:transparent;color:#8e8e93;font-weight:600}
+.acal .month .tag.done{opacity:.5;text-decoration:line-through}
+/* Semaine */
+.acal .wkv{border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08);border:1px solid var(--agrid)}
+.acal .whead{padding:6px 0;border-bottom:1px solid var(--agrid)}
+.acal .wh{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:0;margin:0;padding:2px 0}
+.acal .wh small{display:inline;font-size:13px;font-weight:500;color:#1d1d1f;text-transform:none}
+.acal .wh b{font-size:13px;font-weight:600;min-width:24px;height:24px;display:inline-grid;place-items:center;border-radius:12px;padding:0 4px}
+.acal .wh.today b{background:var(--ared);color:#fff}
+.acal .wh.today small{color:var(--ared)}
+.acal .wh.today{background:transparent}
+.acal .wall{border-bottom:1px solid var(--agrid);min-height:26px}
+.acal .wlab{font-size:10px;color:#8e8e93;font-weight:500;padding:6px 4px}
+.acal .wad{border-left:1px solid var(--agrid)}
+.acal .wad .adb{border-radius:5px;font-weight:600;font-size:11px;padding:2px 6px;background:color-mix(in srgb,var(--c,#8e8e93) 22%,#fff);color:color-mix(in srgb,var(--c,#8e8e93) 60%,#1d1d1f)}
+.acal .tl{border-radius:0;box-shadow:none}
+.acal .whr{border-top:1px solid var(--agrid)}
+.acal .whr span{font-size:10.5px;font-weight:500;color:#8e8e93}
+.acal .whr i{border-left:1px solid var(--agrid)}
+.acal .whr i:nth-of-type(1),.acal .whr i:nth-of-type(7){background:var(--awk)}
+.acal .whr i:hover{background:#f0f4ff}
+.acal .tev{border-radius:5px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 20%,#fff);box-shadow:none;padding:2px 5px}
+.acal .tev>div{display:flex;flex-direction:column-reverse}
+.acal .tev b{font-weight:600;color:color-mix(in srgb,var(--c) 60%,#1d1d1f)}
+.acal .tev small{color:color-mix(in srgb,var(--c) 55%,#1d1d1f);opacity:.85;font-weight:500}
+.acal .nowl{background:var(--ared);height:1.5px}
+.acal .nowl::before{background:var(--ared);width:8px;height:8px;top:-3px;left:-4px}
+.acal .nowl.nowall{left:50px!important;right:0;width:auto!important;opacity:.35}
+.acal .nowl.nowall::before{display:none}
+.nowt{position:absolute;left:4px;transform:translateY(-50%);background:#fff;color:var(--ared,#ff3b30);font-size:10.5px;font-weight:700;padding:0 3px;z-index:3;pointer-events:none}
+/* Jour */
+.acal .dayv .tl .hr{border-top:1px solid var(--agrid)}
+.acal .dayv .tl .hr span{color:#8e8e93;font-weight:500}
+.acal .dayv .adb{border-radius:6px}
+.acal .month .cell{text-align:left}
+.acal .month .cell .tag.tm{display:flex!important;flex-direction:row!important;align-items:center;text-align:left;width:auto}
+.acal .month .cell .tag.tm span,.acal .month .cell .tag.tm em{display:inline;margin:0}
+.acal .month .cell .tag{text-align:left}
+.acal .alab small b{font-weight:700}
+@media (min-width:900px){
+  .acal .abar{padding-right:170px}
+  .acal .dayv{grid-template-columns:minmax(0,1fr) 290px}
+  .acal .dayv .dtop{order:2}
+  .acal .dayv .tl{border:1px solid var(--agrid);border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+}
+.acal .dtop{box-shadow:0 1px 3px rgba(0,0,0,.08);border:1px solid var(--agrid);border-radius:12px}
+.acal .dtop .box.mini{box-shadow:none;padding:0!important;background:transparent;margin-bottom:6px}
+@media (max-width:899px){
+  .acal .month .cell .tag{display:none!important}
+  .acal .month .dots{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;margin-top:2px}
+  .acal .month .cell .n{align-self:center}
+  .acal .month .dow div{text-align:center}
+  .alab{font-size:21px}
+  .alab small{flex-basis:100%;font-size:12px}
+  .alab{flex-wrap:wrap;row-gap:0}
+}
+@media (max-width:899px){ .acal .month .cell .tag.tm{display:none!important} }
