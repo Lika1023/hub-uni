@@ -64,10 +64,10 @@ function viewAccueil() {
   h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
-  const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
-    <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
+  const mid = `${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div>
+    <h2 class="dh2">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
   const right = `<div class="gdesk">${gamesCard()}</div>${brioBox()}${persoBox()}${miniCal()}${datesBox()}`;
-  h += `<div class="dash3"><div>${left}</div><div class="stack">${right}</div></div>`;
+  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div>`;
   return h;
 }
 
