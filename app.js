@@ -47,6 +47,8 @@ migrate();
 function migrate() {
   // Les 4 cours de départ sont ceux de l'hiver 2027
   for (const c of data.courses) if (!c.session && ['gin3220', 'bio1910', 'gif1003', 'gin3200'].includes(c.id)) c.session = 'H27';
+  // Une évaluation Brio est une remise ou un examen (les séances du plan restent des lectures)
+  for (const i of data.items) if (i.source === 'brio' && i.type === 'devoir' && !String(i.id).startsWith('brio-mod-')) i.type = 'remise';
 }
 let cfg = load(LS_CFG) || { owner: 'Lika1023', repo: 'hub-uni-data', token: '' };
 let ui = Object.assign({ tab: 'accueil', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
@@ -318,17 +320,18 @@ function viewCoursDetail(c) {
 }
 
 // ---------- Vue Évaluations : une colonne par cours ----------
+// Onglet Évaluations : seulement les remises et les examens (pas les lectures, devoirs libres ni tâches perso)
+const EVAL_TYPES = ['remise', 'examen'];
 function viewRestants() {
   const t = today();
-  const all = live().filter((i) => ui.filter === 'tout' || i.type === ui.filter);
+  if (!EVAL_TYPES.includes(ui.filter)) ui.filter = 'tout';
+  const all = live().filter((i) => EVAL_TYPES.includes(i.type) && (ui.filter === 'tout' || i.type === ui.filter));
   const open = all.filter((i) => !i.done);
   let h = hello('Évaluations', `${open.length} à faire · ${all.length - open.length} terminée${all.length - open.length > 1 ? 's' : ''}`);
-  h += '<div class="filters">' + ['tout', ...Object.keys(TYPES)].map((f) =>
+  h += '<div class="filters">' + ['tout', ...EVAL_TYPES].map((f) =>
     `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('')
     + `<button data-act="toggleDone" class="${ui.showDone ? 'on' : ''}" style="margin-left:auto">${ui.showDone ? '✓ ' : ''}terminées</button></div>`;
   const cols = activeCourses().map((c) => ({ c, l: all.filter((i) => i.courseId === c.id) }));
-  const perso = all.filter((i) => !i.courseId);
-  if (perso.length) cols.push({ c: { id: '', code: 'Perso', name: 'Tâches personnelles', color: '#8b95a7' }, l: perso });
   h += '<div class="kanban">';
   for (const { c, l } of cols) {
     const show = l.filter((i) => ui.showDone || !i.done).sort((a, b) => a.done - b.done || byDue(a, b));
@@ -707,7 +710,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '22';
+const APP_VERSION = '23';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
