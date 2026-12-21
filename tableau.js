@@ -68,7 +68,7 @@ function viewAccueil() {
   const mid = `${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div>
     <h2 class="dh2">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}`;
   const right = `<div class="gdesk">${gamesCard()}</div>${brioBox()}${persoBox()}${miniCal()}${datesBox()}`;
-  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div><div class="newsfull">${newsBox()}</div>`;
+  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div><div class="box newsfull">${newsBox()}</div>`;
   return h;
 }
 

@@ -1059,3 +1059,12 @@ dialog form{padding:16px}
 .acal .tev.rem b{overflow:hidden;text-overflow:ellipsis}
 .acal .tev.rem{background:color-mix(in srgb,var(--c) 14%,#fff);border-style:solid;border-width:0 0 0 3px}
 .tev>div{flex:1;min-width:0}
+/* v39 : Nouvelles et sport fondus dans le tableau de bord */
+.box.newsfull{margin-top:12px}
+.box.newsfull .newsh{margin:0 0 8px}
+.box.newsfull .newsh h2{font-size:15px}
+.box.newsfull .filters{margin:0 0 8px!important}
+.box.newsfull .newsi{background:#f6f8fd;box-shadow:none;border-radius:11px;padding:6px}
+.box.newsfull .newsi img{width:48px;height:48px;border-radius:9px}
+.box.newsfull .newsi b{font-size:12.5px;-webkit-line-clamp:2}
+.box.newsfull .spc{background:#f6f8fd;box-shadow:none;border-radius:11px}
