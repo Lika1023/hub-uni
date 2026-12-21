@@ -832,3 +832,8 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .load .boxh{gap:6px}
 .load .boxh h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:15px}
 .load .seg button{white-space:nowrap;padding:4px 8px;font-size:11.5px}
+/* v32 : émojis personnalisables */
+.emogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 10px}
+.emogrid label{margin:6px 0 3px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.emogrid input{width:100%;text-align:center;font-size:18px;padding:6px}
+.kic:empty,.ne:empty{display:none}

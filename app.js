@@ -101,6 +101,15 @@ const calIcon = (e) => (CAL_EMO.find(([r]) => r.test(e.label || '')) || [0, e.ki
 
 // ---------- Accès données ----------
 const ic = (t) => (data.settings.icons || {})[t] || TYPES[t]?.icon || '•';
+// Émojis personnalisables (Réglages) : vide = aucun émoji
+const EMO_LIST = [
+  ...TABS.map(([k, l, e]) => ['nav.' + k, 'Menu · ' + l, e]),
+  ['kpi.semaine', 'Tuile · À faire', '📌'], ['kpi.retard', 'Tuile · En retard', '⚠️'], ['kpi.fini', 'Tuile · Terminés', '🏆'],
+  ['hello', 'Titre Bonjour', '☁️'], ['salut', 'Salut (menu)', '👋'],
+  ['jeu.quiz', 'Défi · Quiz', '🧠'], ['jeu.cross', 'Défi · Mots croisés', '✏️'], ['jeu.word', 'Défi · Mot du jour', '🔤'],
+];
+const em = (k, d) => { const v = (data.settings.emo || {})[k]; return v === undefined ? d : v; };
+const cname = (c) => (c && (c.short || c.name)) || '';
 
 // ---------- Sessions (H27 = Hiver 2027, A26 = Automne 2026, E27 = Été 2027) ----------
 const SNAME = { H: 'Hiver', E: 'Été', A: 'Automne' };
@@ -290,7 +299,7 @@ function viewCours() {
     const p = progress(c.id);
     left += `<div class="ccard" style="--c:${c.color}" data-course="${c.id}">
       <div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${open.length}</div>
-      <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
+      <div><div class="name">${esc(cname(c))}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
       <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${ev.length - open.length} sur ${ev.length} terminés</span><span class="go">voir →</span></div></div>`;
   });
   left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
@@ -317,7 +326,7 @@ function viewCoursDetail(c) {
   let h = `<div class="btns" style="justify-content:space-between;margin:0 0 12px"><button class="btn ghost" data-act="back">‹ cours</button>
     <button class="btn ghost" data-act="editCourse" data-id="${c.id}">modifier</button></div>
     <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
-    <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>
+    <div><div class="name">${esc(cname(c))}</div><div class="sub">${esc(c.prof || '')}</div></div>
     <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
   h += `<h2>📌 À faire cette semaine <small>${fmt(s)} au ${fmt(e)}</small></h2>`
     + (week.length ? `<div class="list">${week.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>` : '<div class="panel"><p>Rien cette semaine pour ce cours 🌿</p></div>');
@@ -346,7 +355,7 @@ function viewRestants() {
   for (const { c, l } of cols) {
     const show = l.filter((i) => ui.showDone || !i.done).sort((a, b) => a.done - b.done || byDue(a, b));
     const late = l.filter((i) => !i.done && i.due && parse(i.due) < t).length;
-    h += `<section class="kcol" style="--c:${c.color}"><header ${c.id ? `data-course="${c.id}"` : ''}><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
+    h += `<section class="kcol" style="--c:${c.color}"><header ${c.id ? `data-course="${c.id}"` : ''}><div><b>${esc(c.code)}</b><small>${esc(cname(c))}</small></div>
       <span class="kcount" title="Terminées">${l.filter((i) => i.done).length}/${l.length}</span></header>
       <div class="kbar"><i style="width:${l.length ? Math.round((l.filter((i) => i.done).length / l.length) * 100) : 0}%"></i></div>
       ${late ? `<div class="klate">⏰ ${late} en retard</div>` : ''}
@@ -390,8 +399,10 @@ function viewReglages() {
     ${(s.calendar || []).length ? `<div class="list" style="margin-top:12px">${s.calendar.map((e, k) => `<div class="item" style="--c:${e.kind === 'conge' ? '#30a46c' : '#4f7cff'};cursor:default"><div class="body"><div class="t">${calIcon(e)} ${esc(e.label)}</div><div class="meta">${esc(e.start)}${e.end ? ' au ' + esc(e.end) : ''}</div></div><button class="chk" data-act="delCal" data-k="${k}" aria-label="Supprimer" style="color:var(--bad);border-color:var(--line)">✕</button></div>`).join('')}</div>
     <div class="btns"><button class="btn bad" data-act="clearCal">Tout effacer</button></div>` : ''}</div>
 
-    <div class="panel"><h3>😀 Émojis par type</h3>
+    <div class="panel"><h3>😀 Émojis</h3><p style="margin:0 0 6px;color:var(--mut);font-size:13px">Par type de tâche :</p>
     <div class="row" style="flex-wrap:wrap">${Object.entries(TYPES).map(([k, v]) => `<div style="flex:0 0 calc(20% - 8px);min-width:80px"><label>${v.label}</label><input class="emo" data-type="${k}" value="${esc(ic(k))}" maxlength="8" style="text-align:center;font-size:20px"></div>`).join('')}</div>
+    <h3 style="margin-top:16px">Autres émojis <small style="font-weight:600;color:var(--mut)">(laisse vide pour n'en mettre aucun)</small></h3>
+    <div class="emogrid">${EMO_LIST.map(([k, l, d]) => `<div><label>${esc(l)}</label><input class="emo2" data-k="${k}" value="${esc(em(k, d))}" placeholder="aucun" maxlength="8"></div>`).join('')}</div>
     <div class="btns"><button class="btn ghost" data-act="resetIcons">Par défaut</button><button class="btn" data-act="saveIcons">Enregistrer</button></div></div>
 
     <div class="panel"><h3>🧩 Extracteur Brio</h3>
@@ -406,8 +417,8 @@ function viewReglages() {
 
 // ---------- Rendu ----------
 function shell() {
-  const navBtns = TABS.map(([k, l, e]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${l}</span></button>`).join('');
-  const mobBtns = TABS.filter((x) => x[3]).map(([k, , e, m]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${m}</span></button>`).join('');
+  const navBtns = TABS.map(([k, l, e]) => `<button data-tab="${k}"><span class="ne">${em('nav.' + k, e)}</span><span>${l}</span></button>`).join('');
+  const mobBtns = TABS.filter((x) => x[3]).map(([k, , e, m]) => `<button data-tab="${k}"><span class="ne">${em('nav.' + k, e)}</span><span>${m}</span></button>`).join('');
   document.body.innerHTML = `<div class="shell">
     <aside class="side"><div class="me"><div class="masc" id="sideMasc"></div><b id="sideHello"></b><small>Prête pour la semaine ?</small></div>
       <select id="sessSel2" class="sess wide" aria-label="Session"></select>
@@ -438,7 +449,8 @@ function render() {
     el.value = ui.session;
   }
   const n = data.settings.name || '';
-  $('#sideMasc').innerHTML = mascot(); $('#sideHello').textContent = `Salut ${n} ! 👋`;
+  $('#sideMasc').innerHTML = mascot(); $('#sideHello').textContent = `Salut ${n} ! ${em('salut', '👋')}`.trim();
+  TABS.forEach(([k, , e]) => document.querySelectorAll(`.sidenav [data-tab="${k}"] .ne, .tabs [data-tab="${k}"] .ne`).forEach((x) => (x.textContent = em('nav.' + k, e))));
   renderPomo(); checkReminders();
   saveUi();
 }
@@ -491,7 +503,8 @@ function openCourse(id) {
   form.innerHTML = `<h3>${ex ? 'Modifier le cours' : 'Nouveau cours'}</h3>
     <div class="row"><div><label>Sigle</label><input name="code" required value="${esc(c.code)}" placeholder="GIN-1000"></div>
     <div style="flex:0 0 90px"><label>Couleur</label><input name="color" type="color" value="${esc(c.color)}"></div></div>
-    <label>Nom</label><input name="name" required value="${esc(c.name)}">
+    <div class="row"><div><label>Nom complet</label><input name="name" required value="${esc(c.name)}"></div>
+    <div style="flex:0 0 38%"><label>Nom court (affiché)</label><input name="short" value="${esc(c.short || '')}" placeholder="ex. Risques" maxlength="40"></div></div>
     <div class="row"><div><label>Enseignant·e</label><input name="prof" value="${esc(c.prof)}"></div>
     <div style="flex:0 0 110px"><label>Session</label><input name="session" value="${esc(c.session || '')}" placeholder="H27" list="sessList" pattern="[HEAhea]\\d{2}" title="H27 = Hiver 2027, E27 = Été 2027, A26 = Automne 2026"></div></div>
     <datalist id="sessList">${sessions().filter(Boolean).map((x) => `<option value="${esc(x)}">${esc(sessLabel(x))}</option>`).join('')}</datalist>
@@ -500,7 +513,7 @@ function openCourse(id) {
   form.onsubmit = (e) => {
     e.preventDefault();
     const f = new FormData(form);
-    for (const k of ['code', 'name', 'prof', 'color', 'session']) c[k] = (f.get(k) || '').trim();
+    for (const k of ['code', 'name', 'short', 'prof', 'color', 'session']) c[k] = (f.get(k) || '').trim();
     c.session = c.session.toUpperCase();
     c.updatedAt = now();
     const i = data.courses.findIndex((x) => x.id === c.id);
@@ -571,7 +584,9 @@ function bindEvents() {
       case 'saveIcons': {
         const icons = {};
         document.querySelectorAll('.emo').forEach((x) => { if (x.value.trim()) icons[x.dataset.type] = x.value.trim(); });
-        data.settings = { ...data.settings, icons, updatedAt: now() };
+        const emo = {};
+        document.querySelectorAll('.emo2').forEach((x) => { const d = (EMO_LIST.find((e) => e[0] === x.dataset.k) || [])[2]; const v = x.value.trim(); if (v !== d) emo[x.dataset.k] = v; });
+        data.settings = { ...data.settings, icons, emo, updatedAt: now() };
         toast('Émojis enregistrés'); return touch();
       }
       case 'addCal': return reviewCalendar([{ start: ymd(today()), end: '', label: '', kind: 'date' }], 'Ajouter une date');
@@ -582,7 +597,7 @@ function bindEvents() {
       case 'clearCal':
         if (!confirm('Effacer tout le calendrier universitaire ?')) return;
         data.settings = { ...data.settings, calendar: [], updatedAt: now() }; return touch();
-      case 'resetIcons': data.settings = { ...data.settings, icons: {}, updatedAt: now() }; toast('Émojis par défaut'); return touch();
+      case 'resetIcons': data.settings = { ...data.settings, icons: {}, emo: {}, updatedAt: now() }; toast('Émojis par défaut'); return touch();
     }
   });
   // Évite qu'un défilement à la molette change une note sans le vouloir
@@ -723,7 +738,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '32';
+const APP_VERSION = '33';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
