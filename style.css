@@ -688,3 +688,13 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .kbody .item .t{grid-row:1;grid-column:2 / 4}
 .kbody .item .meta{grid-row:2;grid-column:2;margin:0}
 .kbody .item .due{grid-row:2;grid-column:3;justify-self:end}
+/* Minuteur : choix Focus / Pause et sablier (v28) */
+.ptom svg{width:44px;height:44px}
+.pomo.running .hg-flow{animation:hgflow .6s linear infinite}
+@keyframes hgflow{to{stroke-dashoffset:-4}}
+.pomo.running .ptom svg{animation:hgpulse 2.4s ease-in-out infinite}
+@keyframes hgpulse{50%{transform:scale(1.05)}}
+.pseg{display:flex;background:#f0f4fd;border-radius:999px;padding:3px;gap:2px;margin:2px 0}
+.pseg button{border:0;background:none;border-radius:999px;padding:4px 12px;font-weight:800;font-size:12px;font-family:inherit;color:var(--mut);cursor:pointer}
+.pseg button.on{background:#fff;color:var(--acc);box-shadow:0 2px 6px rgba(40,70,140,.12)}
+.pomo.pause .pseg button.on{color:#2f9e63}
