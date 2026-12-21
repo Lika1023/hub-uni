@@ -27,11 +27,14 @@ function wordOf(s) {
   return G_ANS[order[dayNum(s) % order.length]].toUpperCase();
 }
 
-// Mots croisés : place 6 ou 7 définitions qui se croisent dans une grille 9 x 9
-function crossOf(s) {
-  const N = 9;
-  for (let attempt = 0; attempt < 40; attempt++) {
-    const rnd = seedRng(`croise-${s}-${attempt}`);
+// Mots croisés (niveau difficile) : 8 à 10 définitions (Québec, culture G, actualité) qui se croisent dans une grille 11 x 11
+const CW_MAX = 10, CW_MIN = 8, CW_REVEALS = 3;
+const crossCache = {};
+function crossOf(s) { return crossCache[s] || (crossCache[s] = buildCross(s)); }
+function buildCross(s) {
+  const N = 11;
+  for (let attempt = 0; attempt < 60; attempt++) {
+    const rnd = seedRng(`croise2-${s}-${attempt}`);
     const bank = shuffled(G_CROSS, rnd).filter(([w]) => w.length <= N);
     const grid = [...Array(N)].map(() => Array(N).fill(''));
     const placed = [];
@@ -47,11 +50,11 @@ function crossOf(s) {
       }
       return cross;
     };
-    const put = (w, clue, r, c, dr, dc) => { for (let k = 0; k < w.length; k++) grid[r + dr * k][c + dc * k] = w[k]; placed.push({ w, clue, r, c, dir: dr ? 'v' : 'h' }); };
-    const first = bank.find(([w]) => w.length >= 6);
-    put(first[0], first[1], 4, Math.floor((N - first[0].length) / 2), 0, 1);
-    for (const [w, clue] of bank) {
-      if (placed.length >= 7) break;
+    const put = (w, clue, fact, r, c, dr, dc) => { for (let k = 0; k < w.length; k++) grid[r + dr * k][c + dc * k] = w[k]; placed.push({ w, clue, fact, r, c, dir: dr ? 'v' : 'h' }); };
+    const first = bank.find(([w]) => w.length >= 8);
+    put(first[0], first[1], first[2], 5, Math.floor((N - first[0].length) / 2), 0, 1);
+    for (const [w, clue, fact] of bank) {
+      if (placed.length >= CW_MAX) break;
       if (placed.some((p) => p.w === w)) continue;
       const opts = [];
       for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const [dr, dc] of [[0, 1], [1, 0]]) {
@@ -59,9 +62,9 @@ function crossOf(s) {
       }
       if (!opts.length) continue;
       opts.sort((a, b) => b[4] - a[4] || rnd() - 0.5);
-      put(w, clue, ...opts[0].slice(0, 4));
+      put(w, clue, fact, ...opts[0].slice(0, 4));
     }
-    if (placed.length >= 6) {
+    if (placed.length >= CW_MIN) {
       // Numérotation classique : gauche à droite, haut en bas
       const starts = [...new Set(placed.map((p) => p.r * N + p.c))].sort((a, b) => a - b);
       placed.forEach((p) => (p.n = starts.indexOf(p.r * N + p.c) + 1));
@@ -116,7 +119,7 @@ function viewJeux() {
     <div class="kpi green"><div class="kic">✅</div><b>${(data.games || []).filter(allDone).length}</b><small>Jours complétés</small><em>au total</em></div></div>`;
   const card = (k, icon, title, sub, done, res) => `<button class="gbig ${done ? 'ok' : ''}" data-game="${k}"><span class="gi">${icon}</span><b>${title}</b><small>${sub}</small><em>${done ? res : 'Jouer ›'}</em></button>`;
   h += `<div class="gbigs">${card('quiz', '🧠', 'Quiz culture générale', '5 questions', g.quiz != null, `✓ ${g.quiz}/5`)}
-    ${card('cross', '✏️', 'Mots croisés', 'Trouve les mots grâce aux définitions', g.cross, '✓ Complété')}
+    ${card('cross', '✏️', 'Mots croisés', 'Niveau difficile : Québec, culture G et actualité', g.cross, '✓ Complété')}
     ${card('word', '🔤', 'Mot du jour', 'Devine le mot de 5 lettres en 6 essais', g.word, g.word === 'perdu' ? `✗ C’était ${wordOf(s)}` : `✓ En ${g.word} essai${g.word > 1 ? 's' : ''}`)}</div>`;
   return h;
 }
@@ -147,13 +150,14 @@ function quizAnswer(s, k, i) {
 // Mots croisés
 function crossView(s) {
   const cw = crossOf(s); if (!cw) return '<div class="panel"><p>Grille indisponible aujourd’hui.</p></div>';
-  const st = gState(s), fill = st.cross || {}, done = gSummary(s).cross, sel = ui.cwSel || { r: cw.words[0].r, c: cw.words[0].c, dir: cw.words[0].dir };
+  const st = gState(s), fill = st.cw || {}, done = gSummary(s).cross, sel = ui.cwSel || { r: cw.words[0].r, c: cw.words[0].c, dir: cw.words[0].dir };
+  const left = CW_REVEALS - (st.reveals || 0);
   const nums = {}; cw.words.forEach((w) => (nums[w.r * cw.N + w.c] = w.n));
   const cur = cw.words.find((w) => w.dir === sel.dir && (w.dir === 'h' ? w.r === sel.r && sel.c >= w.c && sel.c < w.c + w.w.length : w.c === sel.c && sel.r >= w.r && sel.r < w.r + w.w.length));
   const inCur = (r, c) => cur && (cur.dir === 'h' ? r === cur.r && c >= cur.c && c < cur.c + cur.w.length : c === cur.c && r >= cur.r && r < cur.r + cur.w.length);
   let grid = '';
   for (let r = 0; r < cw.N; r++) for (let c = 0; c < cw.N; c++) {
-    const L = cw.grid[r][c], v = fill[`${r},${c}`] || '';
+    const L = cw.grid[r][c], v = done ? L : fill[`${r},${c}`] || '';
     grid += L ? `<div class="cwc ${inCur(r, c) ? 'hl' : ''} ${sel.r === r && sel.c === c ? 'cur' : ''} ${st.checked && v && v !== L ? 'wrong' : ''} ${done ? 'ok' : ''}" data-cw="${r},${c}">${nums[r * cw.N + c] ? `<i>${nums[r * cw.N + c]}</i>` : ''}${esc(v)}</div>` : '<div class="cwx"></div>';
   }
   const list = (dir, t) => `<div><h3>${t}</h3>${cw.words.filter((w) => w.dir === dir).map((w) => `<p class="${cur === w ? 'on' : ''}" data-cwgo="${w.r},${w.c},${w.dir}"><b>${w.n}.</b> ${esc(w.clue)} <small>(${w.w.length})</small></p>`).join('')}</div>`;
@@ -161,19 +165,20 @@ function crossView(s) {
     ${cur ? `<div class="cwclue"><b>${cur.n} ${cur.dir === 'h' ? 'horizontal' : 'vertical'}</b> ${esc(cur.clue)}</div>` : ''}
     <div class="cwwrap"><div class="cwg" style="--n:${cw.N}">${grid}</div><div class="cwl">${list('h', 'Horizontal')}${list('v', 'Vertical')}</div></div>
     ${done ? '' : `<div class="kb">${KB.map((r) => `<div>${[...r.replace('⏎', '')].map((k) => `<button data-key="${k}" class="${k === '⌫' ? 'wide' : ''}">${k}</button>`).join('')}</div>`).join('')}</div>`}
-    ${done ? '' : '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="cwCheck">Vérifier</button><button class="btn ghost" data-act="cwReveal">Révéler une lettre</button></div>'}</div>`;
+    ${done ? '' : `<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="cwCheck">Vérifier</button>${left > 0 ? `<button class="btn ghost" data-act="cwReveal">Révéler une lettre (${left})</button>` : '<span class="gsub">Plus d’indices aujourd’hui</span>'}</div>`}
+    ${done ? `<div class="cwfacts"><h3>💡 Le saviez-vous ?</h3>${cw.words.map((w) => `<p><b>${w.w}</b> ${esc(w.fact || '')}</p>`).join('')}</div>` : ''}</div>`;
 }
 function cwType(s, key) {
-  const cw = crossOf(s), st = gState(s); st.cross = st.cross || {};
+  const cw = crossOf(s), st = gState(s); st.cw = st.cw || {};
   const sel = ui.cwSel; if (!sel || gSummary(s).cross) return;
   const step = (d) => { const r = sel.r + (sel.dir === 'v' ? d : 0), c = sel.c + (sel.dir === 'h' ? d : 0); if (r < cw.N && c < cw.N && r >= 0 && c >= 0 && cw.grid[r][c]) ui.cwSel = { ...sel, r, c }; };
-  if (key === 'Backspace') { if (st.cross[`${sel.r},${sel.c}`]) delete st.cross[`${sel.r},${sel.c}`]; else step(-1); }
-  else if (/^[a-zA-ZÀ-ÿ]$/.test(key)) { st.cross[`${sel.r},${sel.c}`] = key.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase(); step(1); }
+  if (key === 'Backspace') { if (st.cw[`${sel.r},${sel.c}`]) delete st.cw[`${sel.r},${sel.c}`]; else step(-1); }
+  else if (/^[a-zA-ZÀ-ÿ]$/.test(key)) { st.cw[`${sel.r},${sel.c}`] = key.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase(); step(1); }
   else return;
   st.checked = false; gSave(s, st); cwIfDone(s, cw, st); render(); focusCw();
 }
 function cwIfDone(s, cw, st) {
-  for (let r = 0; r < cw.N; r++) for (let c = 0; c < cw.N; c++) if (cw.grid[r][c] && st.cross[`${r},${c}`] !== cw.grid[r][c]) return;
+  for (let r = 0; r < cw.N; r++) for (let c = 0; c < cw.N; c++) if (cw.grid[r][c] && st.cw[`${r},${c}`] !== cw.grid[r][c]) return;
   if (!gSummary(s).cross) { gMark(s, { cross: true }); toast('Mots croisés complétés ✨'); }
 }
 function focusCw() {}
@@ -231,9 +236,11 @@ function gameClick(t, d) {
   if (d.cwgo) { const [r, c, dir] = d.cwgo.split(','); ui.cwSel = { r: +r, c: +c, dir }; render(); focusCw(); return true; }
   if (d.act === 'cwCheck') { const st = gState(s); st.checked = true; gSave(s, st); render(); focusCw(); return true; }
   if (d.act === 'cwReveal') {
-    const cw = crossOf(s), st = gState(s); st.cross = st.cross || {};
+    const cw = crossOf(s), st = gState(s); st.cw = st.cw || {};
+    if ((st.reveals || 0) >= CW_REVEALS) return true;
     const sel = ui.cwSel || { r: cw.words[0].r, c: cw.words[0].c };
-    st.cross[`${sel.r},${sel.c}`] = cw.grid[sel.r][sel.c]; gSave(s, st); cwIfDone(s, cw, st); render(); focusCw(); return true;
+    if (st.cw[`${sel.r},${sel.c}`] !== cw.grid[sel.r][sel.c]) st.reveals = (st.reveals || 0) + 1;
+    st.cw[`${sel.r},${sel.c}`] = cw.grid[sel.r][sel.c]; gSave(s, st); cwIfDone(s, cw, st); render(); focusCw(); return true;
   }
   return false;
 }
