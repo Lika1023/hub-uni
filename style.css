@@ -727,3 +727,5 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
   #pomoSide .ptom{display:none}
   .sidenav button{padding:6px 12px}
 }
+/* v30 : choix de session plus petit */
+.side .sess.wide{padding:4px 26px 4px 10px;font-size:12px;border-radius:10px;background-position:right 9px center;background-size:10px;margin-bottom:6px}
