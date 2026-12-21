@@ -66,7 +66,7 @@ function viewAccueil() {
   h += `<div class="gmob">${gamesCard()}</div>`;
   const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
     <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
-  const right = `<div class="gdesk">${gamesCard()}</div>${persoBox()}${miniCal()}${datesBox()}`;
+  const right = `<div class="gdesk">${gamesCard()}</div>${brioBox()}${persoBox()}${miniCal()}${datesBox()}`;
   h += `<div class="dash3"><div>${left}</div><div class="stack">${right}</div></div>`;
   return h;
 }
@@ -161,6 +161,19 @@ function courseGrid() {
       <div class="mbar"><i style="width:${progress(c.id)}%"></i></div>
       <div class="mcf">${done}/${all.length} livrables${extra ? ' · ' + esc(extra) : ''}</div></div>`;
   }).join('')}</div>`;
+}
+
+// Nouveautés Brio : écrites par la veille du script Tampermonkey (data.feed)
+const FEED_IC = { doc: '📄', eval: '📝', avis: '📣', forum: '💬' };
+function brioBox() {
+  const l = (data.feed || []).filter((f) => !f.deleted && (!f.courseId || !course(f.courseId) || inSess(course(f.courseId)))).slice(0, 7);
+  if (!l.length) return '';
+  const seenAt = Number(localStorage.getItem('hubuni.feedSeen') || 0);
+  const nNew = l.filter((f) => (f.updatedAt || 0) > seenAt).length;
+  return `<div class="box"><div class="boxh"><h2>Nouveautés Brio${nNew ? ` <span class="pill">${nNew} nouveau${nNew > 1 ? 'x' : ''}</span>` : ''}</h2>${nNew ? '<button class="plus" data-act="feedSeen" aria-label="Marquer comme vu" title="Marquer comme vu">✓</button>' : ''}</div>
+    ${l.map((f) => { const c = course(f.courseId); const tag = f.url && /^https:\/\//.test(f.url) ? 'a' : 'div';
+      return `<${tag} class="ev" style="--c:${c ? c.color : '#4f7cff'};text-decoration:none;color:inherit${(f.updatedAt || 0) > seenAt ? ';font-weight:700' : ''}"${tag === 'a' ? ` href="${esc(f.url)}" target="_blank" rel="noopener"` : ''}><div class="ic">${FEED_IC[f.kind] || '•'}</div><div style="flex:1;min-width:0"><b style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(f.title || '')}</b>
+        <small>${esc([c ? c.code : '', f.sub || '', f.at ? ago(f.at) : ''].filter(Boolean).join(' · '))}</small></div></${tag}>`; }).join('')}</div>`;
 }
 
 function persoBox() {
