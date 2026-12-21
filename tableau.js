@@ -284,12 +284,29 @@ function weekTimeline(start) {
 }
 
 function afterRender() {
+  placeNews();
   const tl = document.getElementById('tl');
   if (!tl) return;
   const first = tl.querySelector('.tev'), n = new Date();
   const target = ui.sel && ui.sel !== ymd(today()) ? (first ? first.offsetTop - HOUR : 7 * HOUR) : Math.max(0, (n.getHours() - 1) * HOUR);
   tl.scrollTop = Math.min(target, 7 * HOUR + (first ? first.offsetTop : 0));
 }
+
+// Imbrique « Nouvelles et sport » dans la colonne qui laisse le moins de vide
+function placeNews() {
+  const g = document.querySelector('.dash3.fit'), n = document.querySelector('.newsfull');
+  if (!g || !n) return;
+  const cols = [...g.querySelectorAll(':scope > .dcol')];
+  g.after(n); n.classList.remove('incol'); n.querySelectorAll('.newsi').forEach((x) => (x.hidden = false));
+  if (cols.length < 3 || getComputedStyle(g).gridTemplateColumns.split(' ').length < 3) return;
+  const hs = cols.map((c) => c.getBoundingClientRect().height), target = Math.max(...hs), k = hs.indexOf(Math.min(...hs));
+  if (target - hs[k] < 170) return; // trou trop petit : reste en pleine largeur
+  n.classList.add('incol'); cols[k].appendChild(n);
+  const items = [...n.querySelectorAll('.newsi')];
+  while (items.length > 2 && cols[k].getBoundingClientRect().height > target + 4) items.pop().hidden = true;
+}
+let newsResize;
+window.addEventListener('resize', () => { clearTimeout(newsResize); newsResize = setTimeout(placeNews, 200); });
 
 // ---------- Actualité (Radio-Canada, mise à jour aux 2 h par GitHub Actions → news.json) ----------
 let news = { items: [], at: 0 };
