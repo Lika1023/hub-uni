@@ -675,3 +675,16 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
   #view{padding-top:0}
   .hello{padding-right:0}
 }
+/* Titres d'évaluations en entier (v27) : police plus petite, retour à la ligne au besoin */
+.item .t{font-size:12px;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+.item .meta{font-size:10.5px}
+.kbody .item .t{font-size:11.5px;white-space:normal}
+.kbody .item .meta{font-size:10px}
+.kbody .item .due{font-size:10px;padding:2px 6px}
+/* Colonnes d'évaluations : titre sur toute la largeur, date à côté du type */
+.kbody .item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:8px;row-gap:2px;align-items:center}
+.kbody .item .body{display:contents}
+.kbody .item .chk{grid-row:1;grid-column:1;margin:0}
+.kbody .item .t{grid-row:1;grid-column:2 / 4}
+.kbody .item .meta{grid-row:2;grid-column:2;margin:0}
+.kbody .item .due{grid-row:2;grid-column:3;justify-self:end}

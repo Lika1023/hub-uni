@@ -169,7 +169,7 @@ function itemRow(i, opts = {}) {
   ].join('');
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
     <button class="chk" data-toggle="${i.id}" aria-label="Terminé">${i.done ? '✓' : ''}</button>
-    <div class="body"><div class="t">${esc(i.title)}</div><div class="meta">${meta}</div></div>
+    <div class="body"><div class="t" title="${esc(i.title)}">${esc(i.title)}</div><div class="meta">${meta}</div></div>
     ${opts.noDue ? (i.time ? `<div class="due">${esc(i.time)}</div>` : '') : `<div class="due ${r.cls}">${esc(r.txt)}</div>`}
   </div>`;
 }
@@ -721,7 +721,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '26';
+const APP_VERSION = '27';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
