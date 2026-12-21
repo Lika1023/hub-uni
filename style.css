@@ -837,3 +837,58 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .emogrid label{margin:6px 0 3px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .emogrid input{width:100%;text-align:center;font-size:18px;padding:6px}
 .kic:empty,.ne:empty{display:none}
+/* v34 : densité générale, moins d'espace blanc partout */
+:root{--r:14px}
+h2{margin:12px 2px 6px;font-size:15px}
+.box,.panel{padding:12px 14px!important;border-radius:14px}
+.panel{margin:0 0 10px}
+.panel h3{margin-bottom:6px;font-size:15px}
+.stack>*+*{margin-top:10px}
+.dash3,.dgrid,.grid2{gap:12px!important}
+.kpis{gap:8px;margin-bottom:10px}
+.kpi{padding:8px 11px!important;border-radius:12px!important}
+.list{gap:5px}
+.item{padding:7px 10px;border-radius:11px;gap:8px}
+.ccard{padding:10px 12px;margin:0 0 8px;border-radius:12px}
+.cgrid{gap:8px}
+.kcol{padding:8px;border-radius:12px}
+.kcol header{padding:2px 2px 6px}
+.filters{margin:4px 0 8px}
+.filters button{padding:4px 11px}
+.month{padding:3px}
+.month .cell{min-height:58px;padding:3px;margin:1px;border-radius:10px}
+.month .dow div{padding:4px 0}
+.calnav{margin:2px 2px 6px}
+.weekgrid{gap:6px}
+.empty{padding:6px 8px}
+label{margin:7px 0 3px}
+input,select,textarea{padding:7px 10px}
+.btn{padding:8px 16px}
+.btns{margin-top:10px}
+dialog form{padding:16px}
+.hello{margin:0 0 10px}
+.drow{padding:6px 10px 6px 8px;border-radius:12px;gap:9px}
+.dlist{gap:5px;margin-top:6px}
+.cheer{padding:12px 14px}
+.pomo{padding:10px}
+@media (min-width:900px){
+  #view{padding:14px 22px 24px}
+  .side{padding:16px 12px 12px}
+}
+@media (max-width:899px){
+  #view{padding-left:10px;padding-right:10px}
+}
+#view .ccard{padding:9px 12px;margin:0 0 7px;gap:2px 10px}
+#view .ccard .name{font-size:14.5px}
+#view .ccard .badge{width:38px;height:38px;font-size:16px;border-radius:11px}
+#view .ccard .foot{margin-top:4px}
+.hello h1,#view>h1,#view h1{font-size:22px}
+.hello p{font-size:12.5px}
+@media (min-width:900px){
+  .main{position:relative}
+  .top{position:absolute!important;top:0;right:0;left:auto;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding-top:12px!important;z-index:7}
+  #view{padding-top:18px!important}
+  #view>.hello,#view>h1:first-child,#view>.hd:first-child{padding-right:180px}
+  #view .ccard .foot{margin-top:2px}
+}
+@media (min-width:900px){ #view .month .cell{min-height:max(56px,calc((100vh - 230px) / 6))!important;height:auto} }
