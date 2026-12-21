@@ -51,7 +51,7 @@ function colorDot(hex) {
   return '🩷';
 }
 function courseOptions(sel, none) {
-  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${colorDot(c.color)} ${esc(c.code)}${none ? ' · ' + esc(c.name) : ''}</option>`).join('');
+  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${colorDot(c.color)} ${esc(c.code)}${none ? ' · ' + esc(cname(c)) : ''}</option>`).join('');
 }
 
 // ---------- Tableau de bord ----------
@@ -60,7 +60,7 @@ function viewAccueil() {
   const ev = live().filter((i) => i.type !== 'perso');
   const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
   const sub = [fmtLong(t), w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : '', `${week.length} livrable${week.length > 1 ? 's' : ''} cette semaine`].filter(Boolean).join(' · ');
-  let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ☁️</h1><p>${esc(sub)}</p></div></div>`;
+  let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ${em('hello', '☁️')}</h1><p>${esc(sub)}</p></div></div>`;
   h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
@@ -83,9 +83,9 @@ function statsRow() {
   const card = (tone, icon, val, label, sub, act) => `<div class="kpi ${tone}" ${act}><div class="kic">${icon}</div><b>${val}</b><small>${label}</small><em>${sub}</em></div>`;
   const exDays = nextEx ? diffDays(parse(nextEx.due), t) : null;
   return `<div class="kpis">
-    ${card('blue', '📌', week.length, 'À faire cette semaine', byType || 'semaine tranquille', 'data-dash="semaine"')}
-    ${card('pink', '⚠️', late.length, 'En retard', late.length ? esc(late[0].title) : 'rien en retard 🎉', 'data-tab="restants"')}
-    ${card('green', '🏆', done.length, 'Terminés', `+${doneWeek} depuis dimanche`, 'data-tab="restants"')}
+    ${card('blue', em('kpi.semaine', '📌'), week.length, 'À faire cette semaine', byType || 'semaine tranquille', 'data-dash="semaine"')}
+    ${card('pink', em('kpi.retard', '⚠️'), late.length, 'En retard', late.length ? esc(late[0].title) : 'rien en retard 🎉', 'data-tab="restants"')}
+    ${card('green', em('kpi.fini', '🏆'), done.length, 'Terminés', `+${doneWeek} depuis dimanche`, 'data-tab="restants"')}
     ${card('violet', ic('examen'), nextEx ? (exDays === 0 ? "auj." : exDays + ' j') : '·', 'Prochain examen', nextEx ? esc(((course(nextEx.courseId) || {}).code || '') + ' · ' + nextEx.title) : 'aucun à venir', 'data-dash="examens"')}
   </div>`;
 }
@@ -119,24 +119,30 @@ function weekBox() {
 
 // Charge des 8 prochaines semaines + alerte chevauchements
 function loadBox() {
-  const s0 = monday(today()), ev = live().filter((i) => i.type !== 'perso' && !i.done && i.due);
+  const f = ui.loadF || 'tout', off = ui.loadOff || 0, cur = ui.wk || 0;
+  const keep = (i) => f === 'eval' ? isEval(i) : f === 'faire' ? !isEval(i) : true;
+  const s0 = monday(today()), ev = live().filter((i) => !i.done && i.due && (f === 'faire' || i.type !== 'perso') && keep(i));
   const weeks = [];
-  for (let k = 0; k < 8; k++) {
+  for (let k = off; k < off + 8; k++) {
     const s = addDays(s0, 7 * k), e = addDays(s, 6);
     const l = ev.filter((i) => parse(i.due) >= s && parse(i.due) <= e);
-    weeks.push({ s, l, w: l.reduce((a, i) => a + (Number(i.weight) || 0), 0) });
+    weeks.push({ k, s, l, w: l.reduce((a, i) => a + (isEval(i) ? Number(i.weight) || 0 : 0), 0) });
   }
   const max = Math.max(1, ...weeks.map((x) => x.l.length));
   const heavy = weeks.reduce((a, x) => (x.l.length > a.l.length ? x : a), weeks[0]);
   const days = {};
-  ev.filter((i) => i.type === 'examen' || i.type === 'remise').forEach((i) => (days[i.due] = (days[i.due] || 0) + 1));
-  const clash = Object.entries(days).filter(([d, n]) => n > 1 && parse(d) >= s0).sort()[0];
+  ev.filter(isEval).forEach((i) => (days[i.due] = (days[i.due] || 0) + 1));
+  const clash = Object.entries(days).filter(([d, n]) => n > 1 && parse(d) >= weeks[0].s && parse(d) <= addDays(weeks[7].s, 6)).sort()[0];
   const lab = (x) => { const n = sessionWeek(x.s); return n ? 'S' + n : fmt(x.s).replace('.', ''); };
+  const word = f === 'faire' ? 'tâches' : f === 'eval' ? 'remises/examens' : 'éléments';
   let alert = '';
-  if (heavy.l.length >= 3) alert = `⚠️ ${sessionWeek(heavy.s) ? 'Semaine ' + sessionWeek(heavy.s) : 'Semaine du ' + fmt(heavy.s)} chargée : ${heavy.l.length} livrables${heavy.w ? ` (${heavy.w} %)` : ''}`;
+  if (heavy.l.length >= 3) alert = `⚠️ ${sessionWeek(heavy.s) ? 'Semaine ' + sessionWeek(heavy.s) : 'Semaine du ' + fmt(heavy.s)} chargée : ${heavy.l.length} ${word}${heavy.w ? ` (${heavy.w} %)` : ''}`;
   if (clash) alert += `${alert ? '<br>' : ''}⚠️ ${clash[1]} remises ou examens le ${fmt(parse(clash[0]))}`;
-  return `<div class="box load"><h2 style="margin:0 0 12px">Charge des semaines</h2>
-    <div class="lbars">${weeks.map((x, k) => `<div data-week="${ymd(x.s)}" title="${x.l.length} livrable(s)"><i class="${k === 0 ? 'now' : x.l.length >= 3 ? 'hot' : ''}" style="height:${Math.max(10, (x.l.length / max) * 100)}%"></i><span>${lab(x)}</span></div>`).join('')}</div>
+  return `<div class="box load"><div class="boxh"><h2 title="Charge des semaines">Charge</h2>
+    <div class="seg sm">${[['tout', 'Tout'], ['faire', 'À faire'], ['eval', 'Éval.']].map(([k, n]) => `<button data-loadf="${k}" class="${f === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
+    <div class="lwrap"><button class="lnav" data-loadoff="-8" aria-label="Semaines précédentes">‹</button>
+    <div class="lbars">${weeks.map((x) => `<div data-lwk="${x.k}" title="${x.l.length} ${word}"><em>${x.l.length || ''}</em><i class="${x.k === cur ? 'now' : x.l.length >= 3 ? 'hot' : ''}" style="height:${Math.max(8, (x.l.length / max) * 100)}%"></i><span>${lab(x)}</span></div>`).join('')}</div>
+    <button class="lnav" data-loadoff="8" aria-label="Semaines suivantes">›</button></div>
     <p class="lalert">${alert || '✨ Aucune semaine surchargée'}</p></div>`;
 }
 
@@ -160,7 +166,7 @@ function courseGrid() {
     const nx = all.filter((i) => !i.done && i.due && parse(i.due) >= t).sort(byDue)[0];
     const extra = ex ? `examen dans ${diffDays(parse(ex.due), t)} j` : nx ? `${nx.title.slice(0, 18)} ${rel(nx).txt}` : '';
     return `<div class="mc" style="--c:${c.color}" data-course="${c.id}"><div class="mch"><i></i>${esc(c.code)}</div>
-      <div class="mcn">${esc(c.name)}</div><small>${esc(shortProf(c.prof))}</small>
+      <div class="mcn">${esc(cname(c))}</div><small>${esc(shortProf(c.prof))}</small>
       <div class="mbar"><i style="width:${progress(c.id)}%"></i></div>
       <div class="mcf">${done}/${all.length} livrables${extra ? ' · ' + esc(extra) : ''}</div></div>`;
   }).join('')}</div>`;
@@ -410,7 +416,7 @@ function viewNotes() {
   h += '<div class="ngrid">';
   for (const { c, g, p } of rows) {
     const all = live().filter((i) => i.courseId === c.id && isEval(i)).sort(byDue);
-    h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
+    h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(cname(c))}</small></div>
       <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : Math.round(g.avg) + '%'}</span></div></header>
       <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `Moyenne actuelle <b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué`}</p>
       <div class="ntgt"><label>Seuil de passage du cours<input type="number" min="0" max="100" data-pass="${c.id}" value="${passOf(c)}"> %</label></div>
@@ -541,7 +547,7 @@ function openSearch() {
     const q = $('#q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
     const m = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q);
     if (!q) return ($('#qr').innerHTML = '');
-    const cs = allCourses().filter((c) => m(c.code) || m(c.name) || m(c.prof)).slice(0, 5);
+    const cs = allCourses().filter((c) => m(c.code) || m(c.name) || m(c.short) || m(c.prof)).slice(0, 5);
     const its = data.items.filter((i) => !i.deleted && (m(i.title) || m(i.notes) || m((course(i.courseId) || {}).code))).sort(byDue).slice(0, 25);
     const cal = (data.settings.calendar || []).filter((e) => m(e.label)).slice(0, 5);
     $('#qr').innerHTML = [
@@ -566,6 +572,9 @@ function openSearch() {
 
 // Actions propres à ces vues (appelé par le gestionnaire de clics d'app.js)
 function extraClick(t, d) {
+  if (d.loadf) { ui.loadF = d.loadf; render(); return true; }
+  if (d.loadoff) { ui.loadOff = (ui.loadOff || 0) + Number(d.loadoff); render(); return true; }
+  if (d.lwk !== undefined) { ui.wk = Number(d.lwk); ui.dash = 'semaine'; render(); return true; }
   if (d.wk !== undefined) { ui.wk = d.wk === '0' ? 0 : (ui.wk || 0) + Number(d.wk); ui.dash = 'semaine'; render(); return true; }
   if (d.dash) { ui.dash = d.dash; if (ui.tab !== 'accueil') ui.tab = 'accueil'; render(); return true; }
   if (d.mini) { const b = ui.mini ? parse(ui.mini) : today(); ui.mini = ymd(new Date(b.getFullYear(), b.getMonth() + Number(d.mini), 1)); render(); return true; }

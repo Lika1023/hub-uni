@@ -104,8 +104,8 @@ function bestStreak() {
 function gamesCard() {
   const g = gSummary(gToday()), st = streak();
   const pill = (k, icon, label, done, txt) => `<button class="gp ${done ? 'ok' : ''}" data-game="${k}">${icon}<span>${label}</span><small>${done ? txt || '✓' : 'à faire'}</small></button>`;
-  return `<div class="box gcard"><div class="boxh"><h2>🧩 Défis du jour</h2><span class="streak ${st ? 'on' : ''}">🔥 ${st}</span></div>
-    <div class="gps">${pill('quiz', '🧠', 'Quiz', g.quiz != null, `${g.quiz}/5`)}${pill('cross', '✏️', 'Mots croisés', g.cross)}${pill('word', '🔤', 'Mot du jour', g.word, g.word === 'perdu' ? '✗' : `${g.word}/6`)}</div>
+  return `<div class="box gcard"><div class="boxh"><h2>${em('nav.jeux', '🧩')} Défis du jour</h2><span class="streak ${st ? 'on' : ''}">🔥 ${st}</span></div>
+    <div class="gps">${pill('quiz', em('jeu.quiz', '🧠'), 'Quiz', g.quiz != null, `${g.quiz}/5`)}${pill('cross', em('jeu.cross', '✏️'), 'Mots croisés', g.cross)}${pill('word', em('jeu.word', '🔤'), 'Mot du jour', g.word, g.word === 'perdu' ? '✗' : `${g.word}/6`)}</div>
     <p class="gsub">${allDone(g) ? 'Bravo, défis complétés aujourd’hui ✨' : st ? `Fais les 3 défis pour garder ta série de ${st} jour${st > 1 ? 's' : ''}.` : 'Fais les 3 défis pour lancer ta série.'}</p></div>`;
 }
 
@@ -118,9 +118,9 @@ function viewJeux() {
     <div class="kpi violet"><div class="kic">🏆</div><b>${bestStreak()}</b><small>Meilleure série</small><em>record</em></div>
     <div class="kpi green"><div class="kic">✅</div><b>${(data.games || []).filter(allDone).length}</b><small>Jours complétés</small><em>au total</em></div></div>`;
   const card = (k, icon, title, sub, done, res) => `<button class="gbig ${done ? 'ok' : ''}" data-game="${k}"><span class="gi">${icon}</span><b>${title}</b><small>${sub}</small><em>${done ? res : 'Jouer ›'}</em></button>`;
-  h += `<div class="gbigs">${card('quiz', '🧠', 'Quiz culture générale', '5 questions', g.quiz != null, `✓ ${g.quiz}/5`)}
-    ${card('cross', '✏️', 'Mots croisés', 'Niveau difficile : Québec, culture G et actualité', g.cross, '✓ Complété')}
-    ${card('word', '🔤', 'Mot du jour', 'Devine le mot de 5 lettres en 6 essais', g.word, g.word === 'perdu' ? `✗ C’était ${wordOf(s)}` : `✓ En ${g.word} essai${g.word > 1 ? 's' : ''}`)}</div>`;
+  h += `<div class="gbigs">${card('quiz', em('jeu.quiz', '🧠'), 'Quiz culture générale', '5 questions', g.quiz != null, `✓ ${g.quiz}/5`)}
+    ${card('cross', em('jeu.cross', '✏️'), 'Mots croisés', 'Niveau difficile : Québec, culture G et actualité', g.cross, '✓ Complété')}
+    ${card('word', em('jeu.word', '🔤'), 'Mot du jour', 'Devine le mot de 5 lettres en 6 essais', g.word, g.word === 'perdu' ? `✗ C’était ${wordOf(s)}` : `✓ En ${g.word} essai${g.word > 1 ? 's' : ''}`)}</div>`;
   return h;
 }
 
@@ -128,7 +128,7 @@ function viewJeux() {
 function quizView(s) {
   const qs = quizOf(s), st = gState(s), a = st.quiz || [];
   const done = a.length >= qs.length, score = a.filter((x, k) => x === qs[k].good).length;
-  let h = `<div class="game"><h1 class="gt">🧠 Quiz du jour</h1><p class="gsub">${done ? `Score : <b>${score}/5</b>` : `Question ${a.length + 1} sur 5`}</p>`;
+  let h = `<div class="game"><h1 class="gt">${em('jeu.quiz', '🧠')} Quiz du jour</h1><p class="gsub">${done ? `Score : <b>${score}/5</b>` : `Question ${a.length + 1} sur 5`}</p>`;
   qs.forEach((q, k) => {
     if (k > a.length) return;
     const ans = a[k];
@@ -161,7 +161,7 @@ function crossView(s) {
     grid += L ? `<div class="cwc ${inCur(r, c) ? 'hl' : ''} ${sel.r === r && sel.c === c ? 'cur' : ''} ${st.checked && v && v !== L ? 'wrong' : ''} ${done ? 'ok' : ''}" data-cw="${r},${c}">${nums[r * cw.N + c] ? `<i>${nums[r * cw.N + c]}</i>` : ''}${esc(v)}</div>` : '<div class="cwx"></div>';
   }
   const list = (dir, t) => `<div><h3>${t}</h3>${cw.words.filter((w) => w.dir === dir).map((w) => `<p class="${cur === w ? 'on' : ''}" data-cwgo="${w.r},${w.c},${w.dir}"><b>${w.n}.</b> ${esc(w.clue)} <small>(${w.w.length})</small></p>`).join('')}</div>`;
-  return `<div class="game"><h1 class="gt">✏️ Mots croisés du jour</h1><p class="gsub">${done ? 'Grille complétée ✓' : 'Clique une case, tape les lettres. Clique à nouveau pour changer de sens.'}</p>
+  return `<div class="game"><h1 class="gt">${em('jeu.cross', '✏️')} Mots croisés du jour</h1><p class="gsub">${done ? 'Grille complétée ✓' : 'Clique une case, tape les lettres. Clique à nouveau pour changer de sens.'}</p>
     ${cur ? `<div class="cwclue"><b>${cur.n} ${cur.dir === 'h' ? 'horizontal' : 'vertical'}</b> ${esc(cur.clue)}</div>` : ''}
     <div class="cwwrap"><div class="cwg" style="--n:${cw.N}">${grid}</div><div class="cwl">${list('h', 'Horizontal')}${list('v', 'Vertical')}</div></div>
     ${done ? '' : `<div class="kb">${KB.map((r) => `<div>${[...r.replace('⏎', '')].map((k) => `<button data-key="${k}" class="${k === '⌫' ? 'wide' : ''}">${k}</button>`).join('')}</div>`).join('')}</div>`}
@@ -200,7 +200,7 @@ function wordView(s) {
     const g = gs[k], sc = g ? scoreGuess(g, w) : null, txt = g || (k === gs.length && !over ? cur : '');
     rows += `<div class="wr">${[0, 1, 2, 3, 4].map((i) => `<div class="wc ${sc ? sc[i] : txt[i] ? 'typed' : ''}">${esc(txt[i] || '')}</div>`).join('')}</div>`;
   }
-  return `<div class="game"><h1 class="gt">🔤 Mot du jour</h1><p class="gsub">${over ? (sum.word === 'perdu' ? `Le mot était <b>${w}</b>. À demain !` : `Trouvé en ${sum.word} essai${sum.word > 1 ? 's' : ''} 🎉`) : 'Devine le mot de 5 lettres. Vert : bonne place. Jaune : dans le mot, mauvaise place.'}</p>
+  return `<div class="game"><h1 class="gt">${em('jeu.word', '🔤')} Mot du jour</h1><p class="gsub">${over ? (sum.word === 'perdu' ? `Le mot était <b>${w}</b>. À demain !` : `Trouvé en ${sum.word} essai${sum.word > 1 ? 's' : ''} 🎉`) : 'Devine le mot de 5 lettres. Vert : bonne place. Jaune : dans le mot, mauvaise place.'}</p>
     <div class="wg">${rows}</div>
     ${over ? '' : `<div class="kb">${KB.map((r) => `<div>${[...r].map((k) => `<button data-key="${k}" class="${keys[k] || ''} ${k === '⏎' || k === '⌫' ? 'wide' : ''}">${k}</button>`).join('')}</div>`).join('')}</div>`}</div>`;
 }
