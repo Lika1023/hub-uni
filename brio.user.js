@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.5.1
+// @version      1.6.0
 // @description  Veille Brio à chaque visite (documents, évaluations, avis) : télécharge les nouveaux fichiers par session et par cours, les envoie au Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -23,7 +23,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.5.1';
+  const VERSION = '1.6.0';
 
   // ---------- Jeton Brio ----------
   // Brio garde sa connexion dans localStorage « auth_etat » ({token, expiration}) et appelle
@@ -235,7 +235,7 @@
       const { data, sha } = await loadHub();
       const res = applyBrio(data, found, courses);
       // Nouvelles évaluations : aussi dans le fil
-      res.feed = applyFeed(data, (feed || []).concat(res.addedItems.filter((f) => !f.gradeOnly).map((f) => ({ id: 'feed-' + f.id, kind: 'eval', courseId: f.courseId, title: f.title, sub: f.due ? `${f.type === 'examen' ? 'Examen' : 'À remettre'} le ${f.due}${f.time ? ' ' + f.time : ''}` : 'Nouvelle évaluation', url: f.url, at: Date.now() }))));
+      res.feed = applyFeed(data, (feed || []).concat(res.addedItems.filter((f) => !f.gradeOnly && f.type !== 'lecture').map((f) => ({ id: 'feed-' + f.id, kind: 'eval', courseId: f.courseId, title: f.title, sub: f.due ? `${f.type === 'examen' ? 'Examen' : 'À remettre'} le ${f.due}${f.time ? ' ' + f.time : ''}` : 'Nouvelle évaluation', url: f.url, at: Date.now() }))));
       if (edit) res.updated += edit(data) || 0;
       if (!res.added && !res.updated && !res.feed) return res;
       const p = await gh('PUT', { message: `Brio : ${res.added} ajout(s), ${res.updated} maj`, content: toB64(JSON.stringify(data, null, 1)), ...(sha ? { sha } : {}) });
@@ -478,12 +478,14 @@
   const modulesIn = (page) => Object.entries(page?.elementsLies?.['sites.ListeModulesApprentissage'] || {}).map(([id]) => id);
 
   // Tout ce que l'on sait d'un cours : fichiers (avec dossier de module) et évaluations
-  async function scanSite(site, uid) {
+  async function scanSite(site, uid, withFiles = true) {
     const info = await api(`/sites/sites/${site.id}/`);
     const g = (info.element.groupesApprenantsPrincipaux || [])[0] || {};
     const ic = g.informationCours || {};
     const course = { id: (ic.codeCours || site.code).toLowerCase().replace('-', ''), code: ic.codeCours || site.code, name: ic.nom || site.name, session: g.codeSession || sessCode(g.nomSession) || site.session };
+    const start = (g.periodeFormation?.horodateDebut || '').slice(0, 10);
     const menu = await api(`/sites/menus/${info.element.idMenu}/`);
+    const plan = [];
     const pages = [];
     const walk = (l) => l.forEach((e) => { if (e.idPage && !/^(EVALUATIONS|RESULTATS|POLITIQUES_ET_REGLEMENTS|BESOIN_AIDE)$/.test(e.typePage || '')) pages.push({ id: e.idPage, folder: e.typePage === 'MODULES_APPRENTISSAGE' ? '' : clean(e.titre, 40) }); walk(e.elementsMenu || []); });
     walk(menu.element.elementsMenu || []);
@@ -491,20 +493,71 @@
     const read = async (pg) => {
       const p = await safe(api(`/sites/pages/${pg.id}/?inclurecontenus=true`));
       if (!p) return;
-      filesIn(p).forEach((f) => files.push({ ...f, folder: pg.folder }));
+      if (withFiles) filesIn(p).forEach((f) => files.push({ ...f, folder: pg.folder }));
       for (const lid of modulesIn(p)) {
         const l = await safe(api(`/sites/listeselementlistemodulesapprentissage/${lid}/?idutilisateur=${uid}`));
-        const mods = (l?.element?.elementListeModulesApprentissage || []).filter((m) => m.typeElement === 'MODULE' || m.elementsModule);
-        const sub = [];
-        mods.forEach((m, k) => (m.elementsModule || []).forEach((e) => e.idPage && sub.push({ id: e.idPage, folder: `${pad(k + 1)} ${clean(m.nom, 50)}` })));
-        await pool(sub, 4, async (sp) => { const q = await safe(api(`/sites/pages/${sp.id}/?inclurecontenus=true`)); filesIn(q).forEach((f) => files.push({ ...f, folder: sp.folder })); });
+        // Modules seuls ou dans des regroupements (« Semaine 1 » → séances)
+        const mods = [];
+        for (const x of l?.element?.elementListeModulesApprentissage || []) {
+          if (x.typeElement === 'REGROUPEMENT') (x.moduleApprentissages || []).forEach((m) => mods.push({ m, group: x.titre || '' }));
+          else if (x.elementsModule) mods.push({ m: x, group: '' });
+        }
+        await pool(mods.map((o, k) => ({ ...o, folder: `${pad(k + 1)} ${clean((o.group && !(o.m.nom || '').includes(o.group) ? o.group + ' ' : '') + (o.m.nom || ''), 50)}` })), 4, async (o) => {
+          const pgs = [];
+          for (const e of o.m.elementsModule || []) if (e.idPage) { const q = await safe(api(`/sites/pages/${e.idPage}/?inclurecontenus=true`)); if (q) { pgs.push({ q, id: e.idPage }); if (withFiles) filesIn(q).forEach((f) => files.push({ ...f, folder: o.folder })); } }
+          const it = planItem(o, pgs, site.id, course, start);
+          if (it) plan.push(it);
+        });
       }
     };
     await pool(pages, 3, read);
     const ev = await safe(api(`/sites/sites/${site.id}/evaluations/?sommativesPonderation=false`));
     const evals = (ev?.elements || []).map((e) => evalItem(e, site.id, course.id));
     const uniq = new Map(files.map((f) => [f.key, f]));
-    return { course, files: [...uniq.values()], evals };
+    return { course, files: [...uniq.values()], evals, plan };
+  }
+
+  // ---------- Plan de la semaine : une tâche « 📖 » par séance/module daté ----------
+  // Titre « Sem. 3 · <module> », date = jour de la séance, notes = quoi lire, regarder et faire.
+  const ACTION = /(?:^|[^\p{L}])(lire|lisez|lecture|faire|faites|compl[ée]t|remett|remise|pr[ée]par|regard|visionn|install|r[ée]pond|r[ée]alis|exercice|quiz|devoir|[àa] faire|apporte|imprim|t[ée]l[ée]charg|soumett|d[ée]pos|r[ée]vis|travail|labo)/iu;
+  // DOMParser : n'exécute rien et ne charge aucune image
+  const htmlLines = (html) => new DOMParser().parseFromString(String(html || '').replace(/<(\/?)(p|li|div|br|h\d|tr)\b([^>]*)>/gi, '\n<$1$2$3>'), 'text/html').body.textContent.split('\n').map((x) => x.replace(/\s+/g, ' ').trim()).filter((x) => x.length > 3);
+  function planItem({ m, group }, pgs, site, course, start) {
+    const per = (m.periodesModuleApprentissage || [])[0] || {};
+    const deb = (per.horodateDebutModule || '').slice(0, 10), fin = (per.horodateFinModule || '').slice(0, 10);
+    if (!deb) return null; // module sans date (documents, laboratoires…) : pas une séance
+    const week = start ? Math.floor((Date.parse(deb) - Date.parse(start) + 2 * 864e5) / (7 * 864e5)) + 1 : 0;
+    // « Semaine 3 » déjà donné par Sem. N : on garde le regroupement seulement s'il dit autre chose
+    const g2 = /semaine\s*\d/i.test(group) ? '' : group;
+    const name = (g2 && !(m.nom || '').includes(g2) ? g2 + ' · ' : '') + (m.nom || 'Séance').trim();
+    const read = [], todo = [];
+    let vids = 0, mins = 0;
+    for (const { q } of pgs) {
+      const L = q.elementsLies || {};
+      for (const lf of Object.values(L['sites.ListeFichiers'] || {})) {
+        let kind = htmlLines(lf.descriptionTexteRiche?.texteHtml).join(' ') || lf.titre || '';
+        if (kind.length > 60) kind = lf.titre && lf.titre.length <= 60 ? lf.titre : kind.slice(0, 57) + '…';
+        const names = (lf.fichiers || []).filter((f) => f.refFichier).map((f) => (f.titre || f.nomFichier || '').replace(/\.[a-z0-9]{2,4}$/i, ''));
+        if (names.length) read.push(`${kind ? kind + ' : ' : ''}${names.join(', ')}`);
+      }
+      for (const gv of Object.values(L['sites.GalerieVideos'] || {})) { vids += (gv.videos || []).length; mins += Math.round((gv.duree || 0) / 60); }
+      for (const ct of Object.values(L['sites.ContenuTexte'] || {})) htmlLines(ct.contenuTexte?.texteHtml).filter((x) => ACTION.test(x) && x.length < 220).forEach((x) => todo.includes(x) || todo.push(x));
+    }
+    const notes = [
+      m.description ? `ℹ️ ${m.description}` : '',
+      ...todo.slice(0, 6).map((x) => '✏️ ' + x),
+      ...read.slice(0, 4).map((x) => '📄 ' + x),
+      vids ? `🎬 ${vids} vidéo${vids > 1 ? 's' : ''}${mins ? ` (${mins} min)` : ''}` : '',
+      fin && fin !== deb ? `📅 Du ${deb} au ${fin}` : '',
+    ].filter(Boolean).join('\n');
+    const pg = (m.elementsModule || []).find((e) => e.idPage);
+    return {
+      id: 'brio-mod-' + m.idModuleApprentissage, source: 'brio', type: 'lecture',
+      title: `${week > 0 && week < 20 && !/^\W*semaine\s*\d/i.test(name) ? `Sem. ${week} · ` : ''}${name}`.slice(0, 140), courseId: course.id,
+      due: deb, time: '', weight: '',
+      url: pg ? `${location.origin}/sites/${site}/modules/${m.idModuleApprentissage}/pages/${pg.idPage}/` : `${location.origin}/sites/${site}/modules/`,
+      notes,
+    };
   }
 
   function evalItem(e, site, courseId) {
@@ -569,8 +622,10 @@
     if (cfg().token) { try { r = await push(evals, courses, all, edit); GM_setValue('hubuni.pending', []); } catch (e) { err = e.message; GM_setValue('hubuni.pending', all.slice(-200)); } }
     else { err = 'jeton GitHub manquant'; GM_setValue('hubuni.pending', all.slice(-200)); }
     const lines = Object.entries(perCourse).map(([code, n]) => `${n} nouveau${n > 1 ? 'x' : ''} document${n > 1 ? 's' : ''} en ${code}`);
-    const ev = {}; r.addedItems.forEach((i) => { const c = courses.find((x) => x.id === i.courseId); ev[c?.code || '?'] = (ev[c?.code || '?'] || 0) + 1; });
+    const nSea = r.addedItems.filter((i) => i.type === 'lecture').length;
+    const ev = {}; r.addedItems.filter((i) => i.type !== 'lecture').forEach((i) => { const c = courses.find((x) => x.id === i.courseId); ev[c?.code || '?'] = (ev[c?.code || '?'] || 0) + 1; });
     Object.entries(ev).forEach(([code, n]) => lines.push(`${n} nouvelle${n > 1 ? 's' : ''} évaluation${n > 1 ? 's' : ''} en ${code}`));
+    if (nSea) lines.push(`${nSea} nouvelle${nSea > 1 ? 's' : ''} séance${nSea > 1 ? 's' : ''} au plan`);
     const na = feed.filter((f) => f.kind === 'avis' || f.kind === 'forum').length;
     if (na) lines.push(`${na} nouvel${na > 1 ? 's' : ''} avis`);
     notifyUser(lines);
@@ -582,7 +637,7 @@
     return msg;
   }
 
-  async function veille(force, say = banner) {
+  async function veille(force, say = banner, opts = {}) {
     if (!veilleOn() && !force) return;
     if (getJob()) return;
     if (!force && Date.now() - GM_getValue(LAST, 0) < EVERY) return;
@@ -591,16 +646,17 @@
     say('Hub Uni : veille Brio…');
     const uid = (await api('https://identites.brioeducation.ca/auth/oauth2/userinfo/')).sub;
     const sess = (await api(`/sites/sessions?idutilisateur=${uid}&idorganisation=${ORG()}`)).elements || [];
-    const code = cfg().session || sess[0]?.codeSession;
+    const code = opts.session || cfg().session || sess[0]?.codeSession;
+    const noDl = !!opts.noDownload;
     const list = (await api(`/sites/sommairessitescredites?idutilisateur=${uid}&codesession=${code}&idorganisation=${ORG()}&incluresitestravail=true`)).elements || [];
     const sites = list.filter((s) => s.typeSite === 'COURS').map((s) => { const g = (s.groupeApprenantsPersonnalises || [])[0] || {}; return { id: s.idSite, code: g.codeCours || '', name: g.nomCours || s.nomSite, session: code }; });
     const courses = [], files = [], evals = [];
     let k = 0;
     await pool(sites, 2, async (s) => {
-      const r = await safe(scanSite(s, uid));
+      const r = await safe(scanSite(s, uid, !noDl));
       say(`Hub Uni : veille ${++k}/${sites.length} ${s.code}…`);
       if (!r) return;
-      courses.push(r.course); evals.push(...r.evals);
+      courses.push(r.course); evals.push(...r.evals, ...r.plan);
       files.push(...r.files.map((f) => ({ ...f, key: s.id + ':' + f.key, courseId: r.course.id })));
     });
     // Avis Brio (30 derniers) et nouveautés des forums
@@ -618,8 +674,10 @@
       const c = courses.find((x) => sites.find((s) => s.id === f.identifiantExterne)?.code === x.code);
       for (const d of f.nouveautesDiscussion || []) notifs.push({ id: 'forum-' + d.idDiscussion, old: first, feed: { id: 'feed-d-' + d.idDiscussion, kind: 'forum', courseId: c?.id || null, title: 'Forum : ' + d.titreDiscussion, sub: d.nomCanal || '', url: c ? `${location.origin}/sites/${f.identifiantExterne}/` : '', at: Date.now() } });
     }
-    if (first) { seen.init = { ...(seen.init || {}), [code]: Date.now() }; GM_setValue(SEEN, seen); }
-    const msg = await deliver({ courses, files, evals, notifs }, say);
+    if (first && !noDl) { seen.init = { ...(seen.init || {}), [code]: Date.now() }; GM_setValue(SEEN, seen); }
+    const nPlan = evals.filter((e) => e.type === 'lecture').length;
+    let msg = await deliver({ courses, files: noDl ? [] : files, evals, notifs: noDl ? [] : notifs }, say);
+    if (nPlan) msg += ` · 📖 ${nPlan} séances au plan`;
     say(`${msg} · v${VERSION}`);
     GM_setValue('hubuni.veille.msg', `${new Date().toLocaleString('fr-CA')} : ${msg}`);
     return msg;
@@ -679,6 +737,11 @@
   const run = (fn) => async () => { try { await fn(); } catch (e) { banner('⚠️ ' + e.message); } setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 15000); };
   GM_registerMenuCommand('Hub Uni : vérifier Brio maintenant', run(() => veille(true)));
   GM_registerMenuCommand('Hub Uni : 🧪 mode test (cours simulé)', run(() => simulate()));
+  GM_registerMenuCommand('Hub Uni : 📖 plan des semaines d\'une autre session (sans téléchargement)', run(() => {
+    const c = (prompt('Code de session (ex. A26 pour Automne 2026) :', 'A26') || '').trim().toUpperCase();
+    if (!/^[AHE]\d{2}$/.test(c)) throw new Error('Code de session invalide');
+    return veille(true, banner, { session: c, noDownload: true });
+  }));
   GM_registerMenuCommand('Hub Uni : retirer le cours simulé', run(() => clearTest()));
   GM_registerMenuCommand('Hub Uni : veille auto (activer/désactiver)', () => { const v = !veilleOn(); GM_setValue('hubuni.veille', v); alert('Veille automatique ' + (v ? 'activée' : 'désactivée')); });
   GM_registerMenuCommand('Hub Uni : dernière veille', () => alert(GM_getValue('hubuni.veille.msg', 'Aucune veille encore.')));
