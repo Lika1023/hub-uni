@@ -814,3 +814,11 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .wknav button.wk0{width:auto;padding:0 9px;font-size:11.5px}
 .wkswipe{touch-action:pan-y}
 .wkswipe .boxh h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* v32 : accueil compact, la page défile normalement (pas de défilement par colonne) */
+@media (min-width:900px){
+  .main:has(.dash3.fit){height:auto;overflow:visible;display:block}
+  .main:has(.dash3.fit) #view{display:block;min-height:0}
+  .dash3.fit{align-items:start}
+  .dash3.fit .dcol,.dash3.fit .dweek,.dash3.fit .dweek .dlist{overflow:visible;min-height:0}
+  .dash3.fit .dweek>.box{flex:none}
+}
