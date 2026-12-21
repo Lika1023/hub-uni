@@ -405,9 +405,11 @@ function viewReglages() {
 }
 
 // ---------- Rendu ----------
+// Icônes de navigation (traits fins, plus sobres que les émojis)
+const NAV_SVG = {"accueil": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10.5 12 3l9 7.5\"/><path d=\"M5 9.5V21h14V9.5\"/><path d=\"M10 21v-6h4v6\"/></svg>", "calendrier": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg>", "cours": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z\"/><path d=\"M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3\"/></svg>", "restants": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1\"/><path d=\"m9 13 2 2 4-4\"/></svg>", "perso": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"m8 12 3 3 5-6\"/></svg>", "notes": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"/></svg>", "jeux": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6v3a2 2 0 1 0 4 0h2v6h-3a2 2 0 1 0 0 4h3v5H3v-5h3a2 2 0 1 0 0-4H3V6h6z\"/></svg>", "reglages": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1\"/></svg>"};
 function shell() {
-  const navBtns = TABS.map(([k, l, e]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${l}</span></button>`).join('');
-  const mobBtns = TABS.filter((x) => x[3]).map(([k, , e, m]) => `<button data-tab="${k}"><span class="ne">${e}</span><span>${m}</span></button>`).join('');
+  const navBtns = TABS.map(([k, l, e]) => `<button data-tab="${k}"><span class="ne">${NAV_SVG[k] || e}</span><span>${l}</span></button>`).join('');
+  const mobBtns = TABS.filter((x) => x[3]).map(([k, , e, m]) => `<button data-tab="${k}"><span class="ne">${NAV_SVG[k] || e}</span><span>${m}</span></button>`).join('');
   document.body.innerHTML = `<div class="shell">
     <aside class="side"><div class="me"><div class="masc" id="sideMasc"></div><b id="sideHello"></b><small>Prête pour la semaine ?</small></div>
       <select id="sessSel2" class="sess wide" aria-label="Session"></select>
@@ -434,11 +436,11 @@ function render() {
   $('#fab').style.display = ui.tab === 'reglages' ? 'none' : '';
   const ss = sessions();
   for (const el of [$('#sessSel'), $('#sessSel2')]) {
-    el.innerHTML = ss.map((c) => `<option value="${esc(c)}">🗓️ ${esc(sessLabel(c))}</option>`).join('') + '<option value="all">🗓️ Toutes les sessions</option>';
+    el.innerHTML = ss.map((c) => `<option value="${esc(c)}">${esc(sessLabel(c))}</option>`).join('') + '<option value="all">Toutes les sessions</option>';
     el.value = ui.session;
   }
   const n = data.settings.name || '';
-  $('#sideMasc').innerHTML = mascot(); $('#sideHello').textContent = `Salut ${n} ! 👋`;
+  $('#sideMasc').innerHTML = mascot(); $('#sideHello').textContent = n ? `Bonjour, ${n}` : 'Hub Uni';
   renderPomo(); checkReminders();
   saveUi();
 }
@@ -721,7 +723,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '29';
+const APP_VERSION = '30';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
