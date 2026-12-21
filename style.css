@@ -675,3 +675,142 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
   #view{padding-top:0}
   .hello{padding-right:0}
 }
+/* Titres d'évaluations en entier (v27) : police plus petite, retour à la ligne au besoin */
+.item .t{font-size:12px;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+.item .meta{font-size:10.5px}
+.kbody .item .t{font-size:11.5px;white-space:normal}
+.kbody .item .meta{font-size:10px}
+.kbody .item .due{font-size:10px;padding:2px 6px}
+/* Colonnes d'évaluations : titre sur toute la largeur, date à côté du type */
+.kbody .item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:8px;row-gap:2px;align-items:center}
+.kbody .item .body{display:contents}
+.kbody .item .chk{grid-row:1;grid-column:1;margin:0}
+.kbody .item .t{grid-row:1;grid-column:2 / 4}
+.kbody .item .meta{grid-row:2;grid-column:2;margin:0}
+.kbody .item .due{grid-row:2;grid-column:3;justify-self:end}
+/* Minuteur : choix Focus / Pause et sablier (v28) */
+.ptom svg{width:44px;height:44px}
+.pomo.running .hg-flow{animation:hgflow .6s linear infinite}
+@keyframes hgflow{to{stroke-dashoffset:-4}}
+.pomo.running .ptom svg{animation:hgpulse 2.4s ease-in-out infinite}
+@keyframes hgpulse{50%{transform:scale(1.05)}}
+.pseg{display:flex;background:#f0f4fd;border-radius:999px;padding:3px;gap:2px;margin:2px 0}
+.pseg button{border:0;background:none;border-radius:999px;padding:4px 12px;font-weight:800;font-size:12px;font-family:inherit;color:var(--mut);cursor:pointer}
+.pseg button.on{background:#fff;color:var(--acc);box-shadow:0 2px 6px rgba(40,70,140,.12)}
+.pomo.pause .pseg button.on{color:#2f9e63}
+/* Barre latérale compacte : tout tient sans défiler (v29) */
+@media (min-width:900px){
+  .side{padding:16px 14px 14px}
+  .side .masc{width:54px;height:54px;font-size:30px;margin:0 auto 6px;box-shadow:0 6px 14px rgba(79,124,255,.16)}
+  .side .me{padding:0 0 10px}
+  .side .me b{font-size:14.5px}
+  .side .me small{font-size:11.5px}
+  .side .sess.wide{margin:0 0 8px;padding-top:7px;padding-bottom:7px;font-size:13px}
+  .sidenav button{padding:7px 12px;margin:1px 0;font-size:13.5px;border-radius:12px;gap:10px}
+  #pomoSide .pomo{padding:10px 8px;gap:3px;border-radius:16px}
+  #pomoSide .ptom svg{width:32px;height:32px}
+  #pomoSide .ptime{font-size:17px}
+  #pomoSide .pseg button{padding:3px 10px;font-size:11.5px}
+  #pomoSide .pbtns .btn{padding:6px 12px;font-size:12.5px}
+}
+/* Écran peu haut : on retire le superflu */
+@media (min-width:900px) and (max-height:820px){
+  .side .me small{display:none}
+  .side .masc{width:44px;height:44px;font-size:24px}
+  #pomoSide .pomo small{display:none}
+  #pomoSide .pdur label{font-size:0;gap:0}
+  #pomoSide .pdur select{font-size:11px;padding:2px 4px}
+}
+@media (min-width:900px) and (max-height:720px){
+  .side .me{display:flex;align-items:center;gap:8px;text-align:left;padding-bottom:8px}
+  .side .masc{margin:0;width:36px;height:36px;font-size:20px}
+  #pomoSide .ptom{display:none}
+  .sidenav button{padding:6px 12px}
+}
+/* v30 : choix de session plus petit */
+.side .sess.wide{padding:4px 26px 4px 10px;font-size:12px;border-radius:10px;background-position:right 9px center;background-size:10px;margin-bottom:6px}
+/* v31 : accueil tient dans un écran (ordi) */
+.dh2{margin:18px 0 10px}
+@media (min-width:900px){
+  .main:has(.dash3.fit){height:100vh;display:flex;flex-direction:column;overflow:hidden}
+  .main:has(.dash3.fit) #view{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width:none;padding-bottom:14px}
+  .hello.dash{margin:0 0 10px}
+  .hello.dash h1{font-size:22px}
+  .hello.dash p{font-size:12.5px}
+  .hello.dash .mmasc{display:none}
+  .main:has(.dash3.fit) .quick,.main:has(.dash3.fit) .gmob{display:none}
+  .main:has(.dash3.fit) .kpis{margin:0 0 12px;gap:10px}
+  .main:has(.dash3.fit) .kpi{flex-direction:row;align-items:center;gap:10px;padding:9px 12px;border-radius:16px}
+  .main:has(.dash3.fit) .kpi .kic{margin:0;width:34px;height:34px;font-size:16px;flex:none}
+  .main:has(.dash3.fit) .kpi b{font-size:19px}
+  .main:has(.dash3.fit) .kpi small{font-size:11.5px}
+  .main:has(.dash3.fit) .kpi em{font-size:11px}
+  .dash3.fit{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr)!important;gap:14px;align-items:stretch}
+  .dash3.fit>.stack{display:block!important}
+  .dash3.fit .dcol{min-height:0;overflow-y:auto;scrollbar-width:thin;padding:2px 4px 2px 2px}
+  .dash3.fit .stack>*+*{margin-top:12px}
+  .dash3.fit .dweek{overflow:hidden;display:flex;flex-direction:column}
+  .dash3.fit .dweek>.box{flex:1;min-height:0;display:flex;flex-direction:column}
+  .dash3.fit .dweek .dlist{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;gap:6px;padding-right:2px}
+  .dash3.fit .box{padding:14px}
+  .dash3.fit .box h2{font-size:15px}
+  .dash3.fit .drow{padding:6px 10px}
+  .dash3.fit .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .dash3.fit .ccard{padding:10px 12px;margin:0;gap:2px 8px}
+  .dash3.fit .ccard .name{font-size:13px}
+  .dash3.fit .ccard .badge{width:34px;height:34px;font-size:14px;border-radius:11px}
+  .dash3.fit .ccard .foot{margin-top:4px;gap:8px;font-size:11px}
+  .dash3.fit .cheer{padding:12px 14px}
+  .dh2{margin:12px 0 8px;font-size:15px}
+}
+@media (min-width:900px){
+  .main:has(.dash3.fit) .top{position:absolute;top:0;right:0;left:auto;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:14px}
+  .main:has(.dash3.fit){position:relative}
+  .main:has(.dash3.fit) #view{padding-top:20px}
+  .main:has(.dash3.fit) .hello.dash{padding-right:180px;min-height:44px}
+  .main:has(.dash3.fit) .kpi{display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:8px;row-gap:0;align-items:baseline}
+  .main:has(.dash3.fit) .kpi .kic{grid-row:1/3;align-self:center;margin-right:4px}
+  .main:has(.dash3.fit) .kpi b{grid-column:2;grid-row:1}
+  .main:has(.dash3.fit) .kpi small{grid-column:3;grid-row:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .main:has(.dash3.fit) .kpi em{grid-column:2/4;grid-row:2}
+  .dash3.fit .drow{padding:5px 10px 5px 8px;border-radius:12px;gap:9px}
+  .dash3.fit .dd{width:28px}
+  .dash3.fit .dd b{font-size:14px}
+  .dash3.fit .dd small{font-size:9px}
+  .dash3.fit .drow .t{font-size:13px}
+  .dash3.fit .drow .meta{font-size:11px}
+  .dash3.fit .drow .chk{width:20px;height:20px}
+  .dash3.fit .lbars{height:56px}
+  .dash3.fit .cheer{display:none}
+  .dash3.fit .boxh{margin-bottom:4px}
+}
+@media (min-width:900px){
+  .dash3.fit .ccard .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dash3.fit .ccard .foot{flex-wrap:wrap;row-gap:2px}
+}
+/* v31 : fenêtre d'ajout compacte, sans chevauchement */
+#dlgForm .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+#dlgForm .f{min-width:0}
+#dlgForm .f.wide{grid-column:1/-1}
+#dlgForm .f label{margin:0 0 3px}
+#dlgForm .f input,#dlgForm .f select,#dlgForm .f textarea{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#dlgForm textarea{min-height:54px;resize:vertical}
+#dlgForm .btns{margin-top:12px}
+#dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .f.evalOnly{display:block}
+@media (min-width:700px){
+  dialog:has(#dlgForm .fgrid){width:min(760px,94vw)}
+  #dlgForm .fgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #dlgForm .f[data-w2],#dlgForm .f:has([name=remind]){grid-column:span 2}
+}
+@media (min-width:700px){
+  #dlgForm .f:has([name=courseId]){grid-column:span 2}
+  #dlgForm .f.wide:has(textarea){grid-column:1/-1}
+  #dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .f.wide:has(textarea){grid-column:span 2}
+}
+/* v31 : navigation semaine par semaine */
+.wknav{display:flex;align-items:center;gap:6px;margin:6px 0 2px;font-size:12px;font-weight:700;color:var(--mut)}
+.wknav span{flex:1;text-align:center}
+.wknav button{border:0;background:var(--acc2);color:var(--acc);width:28px;height:26px;border-radius:9px;font-size:17px;font-weight:800;cursor:pointer;line-height:1}
+.wknav button.wk0{width:auto;padding:0 9px;font-size:11.5px}
+.wkswipe{touch-action:pan-y}
+.wkswipe .boxh h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}

@@ -64,10 +64,10 @@ function viewAccueil() {
   h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
-  const left = `<div class="dgrid"><div>${weekBox()}</div><div class="stack">${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div></div></div>
-    <h2 style="margin-top:26px">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
+  const mid = `${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div>
+    <h2 class="dh2">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
   const right = `<div class="gdesk">${gamesCard()}</div>${brioBox()}${persoBox()}${miniCal()}${datesBox()}`;
-  h += `<div class="dash3"><div>${left}</div><div class="stack">${right}</div></div>`;
+  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div>`;
   return h;
 }
 
@@ -101,15 +101,18 @@ function dashRow(i) {
 }
 
 function weekBox() {
-  const t = today(), s = monday(t), e = addDays(s, 6), mode = ui.dash || 'semaine';
+  const t = today(), wk = ui.wk || 0, s = addDays(monday(t), 7 * wk), e = addDays(s, 6), mode = ui.dash || 'semaine';
   const ev = live().filter((i) => i.type !== 'perso');
+  const sw = sessionWeek(s), f = (d) => `${d.getDate()} ${['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][d.getMonth()]}`;
+  const title = mode !== 'semaine' ? 'À faire' : wk === 0 ? 'Semaine en cours' : wk === 1 ? 'Semaine prochaine' : wk === -1 ? 'Semaine passée' : sw ? `Semaine ${sw}` : `Sem. du ${f(s)}`;
+  const nav = mode === 'semaine' ? `<div class="wknav"><button data-wk="-1" aria-label="Semaine précédente">‹</button><span>${sw ? `S${sw} · ` : ''}${f(s)} au ${f(e)}</span><button data-wk="1" aria-label="Semaine suivante">›</button>${wk ? '<button data-wk="0" class="wk0">Auj.</button>' : ''}</div>` : '';
   let l;
   if (mode === 'semaine') l = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e).sort((a, b) => byDue(a, b));
   else if (mode === 'restants') l = ev.filter((i) => !i.done).sort(byDue).slice(0, 8);
   else l = ev.filter((i) => !i.done && i.type === 'examen').sort(byDue);
-  const empty = { semaine: 'Rien à remettre cette semaine 🌿', restants: 'Tout est fait 🎉', examens: 'Aucun examen à venir' }[mode];
-  return `<div class="box"><div class="boxh"><h2>Semaine en cours</h2>
-    <div class="seg sm">${[['semaine', 'Semaine'], ['restants', 'Restants'], ['examens', 'Examens']].map(([k, n]) => `<button data-dash="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
+  const empty = { semaine: wk ? 'Rien à remettre cette semaine-là' : 'Rien à remettre cette semaine 🌿', restants: 'Tout est fait 🎉', examens: 'Aucun examen à venir' }[mode];
+  return `<div class="box wkswipe"><div class="boxh"><h2>${title}</h2>
+    <div class="seg sm">${[['semaine', 'Semaine'], ['restants', 'Restants'], ['examens', 'Examens']].map(([k, n]) => `<button data-dash="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>${nav}
     <div class="dlist">${l.length ? l.map(dashRow).join('') : `<div class="empty">${empty}</div>`}</div>
     ${mode !== 'semaine' || l.length > 6 ? '<a href="#" class="more" data-tab="restants">Tout voir ›</a>' : ''}</div>`;
 }
@@ -435,22 +438,36 @@ function logStudy(min) {
   saveLocal(); scheduleSync();
 }
 function pomoLeft() { return pomo.running ? Math.max(0, Math.round((pomo.endAt - Date.now()) / 1000)) : pomo.left; }
-const HOURGLASS = '<svg viewBox="0 0 24 24" fill="none" stroke="#4f7cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Sablier"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 4 5 6 5 9s-5 5-5 9M17 3c0 4-5 6-5 9s5 5 5 9" /><path d="M9.5 18.5c1-1.2 4-1.2 5 0V21h-5z" fill="#4f7cff" stroke="none"/><path d="M9 6.5h6c-.6 1.4-2 2.4-3 3.2-1-.8-2.4-1.8-3-3.2z" fill="#a9bfff" stroke="none"/></svg>';
+const HOURGLASS = `<svg viewBox="0 0 48 48" aria-label="Sablier"><defs>
+<linearGradient id="hgS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ea2ff"/><stop offset="1" stop-color="#3f6ae8"/></linearGradient>
+<linearGradient id="hgC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f56d6"/><stop offset=".5" stop-color="#5b86ff"/><stop offset="1" stop-color="#2f56d6"/></linearGradient></defs>
+<path d="M13 9C13 18 21 21 21 24S13 30 13 39H35C35 30 27 27 27 24S35 18 35 9Z" fill="#eef3ff" stroke="#9db8ff" stroke-width="1.4"/>
+<path class="hg-top" d="M16.2 13H31.8C30.8 18 25.6 20.4 24 22.2 22.4 20.4 17.2 18 16.2 13Z" fill="url(#hgS)"/>
+<line class="hg-flow" x1="24" y1="22" x2="24" y2="35" stroke="#4f7cff" stroke-width="1.3" stroke-dasharray="2 2"/>
+<path d="M15.6 38.2C17 33.6 20.6 31.6 24 31.6S31 33.6 32.4 38.2Z" fill="url(#hgS)"/>
+<path d="M16.5 11C17 16 20 18.5 22 20.5" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".8"/>
+<rect x="8" y="4" width="32" height="5.5" rx="2.75" fill="url(#hgC)"/><rect x="8" y="38.5" width="32" height="5.5" rx="2.75" fill="url(#hgC)"/></svg>`;
 function pomoHtml() {
   const l = pomoLeft(), c = course(pomo.courseId), wk = studyWeek(pomo.courseId);
-  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? HOURGLASS : '☕'}</div>
+  return `<div class="pomo ${pomo.mode}${pomo.running ? ' running' : ''}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? HOURGLASS : '☕'}</div>
+    <div class="pseg"><button data-act="pomoFocus" class="${pomo.mode === 'focus' ? 'on' : ''}">Focus</button><button data-act="pomoBreak" class="${pomo.mode === 'pause' ? 'on' : ''}">Pause</button></div>
     <b class="ptime">${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}</b>
     <select data-pomocourse aria-label="Cours" class="csel">${'<option value="">Tous les cours</option>' + courseOptions(pomo.courseId)}</select>
     <div class="pdur"><label>Focus<select data-pomomin="fm" ${pomo.running ? 'disabled' : ''}>${[15, 20, 25, 30, 40, 45, 50, 60, 75, 90, 120].map((m) => `<option value="${m}" ${m === pDur('focus') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label>
     <label>Pause<select data-pomomin="pm" ${pomo.running ? 'disabled' : ''}>${[5, 10, 15, 20, 30].map((m) => `<option value="${m}" ${m === pDur('pause') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label></div>
     <small>${esc(c ? c.code : 'Total')} · ${hm(wk)} cette sem.</small>
-    <div class="pbtns"><button class="btn" data-act="pomoGo">${pomo.running ? 'Pause' : 'Démarrer'}</button><button class="btn ghost" data-act="pomoReset" aria-label="Réinitialiser">↺</button></div></div>`;
+    <div class="pbtns"><button class="btn" data-act="pomoGo">${pomo.running ? '⏸ Suspendre' : pomo.left < pDur(pomo.mode) * 60 ? '▶ Reprendre' : '▶ Démarrer'}</button><button class="btn ghost" data-act="pomoReset" aria-label="Réinitialiser">↺</button></div></div>`;
 }
 function renderPomo() { document.querySelectorAll('#pomoSide,.pomo-slot').forEach((el) => (el.innerHTML = pomoHtml())); }
 function pomoAct(a) {
   if (a === 'pomoGo') {
     if (pomo.running) { pomo.left = pomoLeft(); pomo.running = false; }
     else { pomo.running = true; pomo.endAt = Date.now() + pomo.left * 1000; }
+  } else if (a === 'pomoFocus' || a === 'pomoBreak') {
+    // Choisir Focus ou Pause : le minuteur repart du début de ce mode (le focus déjà fait est compté)
+    const m = a === 'pomoFocus' ? 'focus' : 'pause';
+    if (pomo.mode === 'focus' && m !== 'focus') logStudy(Math.floor((pDur('focus') * 60 - pomoLeft()) / 60));
+    if (pomo.mode !== m || !pomo.running) { pomo.mode = m; pomo.running = false; pomo.left = pDur(m) * 60; }
   } else if (a === 'pomoReset') {
     if (pomo.mode === 'focus') logStudy(Math.floor((pDur('focus') * 60 - pomoLeft()) / 60));
     pomo.mode = 'focus'; pomo.running = false; pomo.left = pDur('focus') * 60;
@@ -549,6 +566,7 @@ function openSearch() {
 
 // Actions propres à ces vues (appelé par le gestionnaire de clics d'app.js)
 function extraClick(t, d) {
+  if (d.wk !== undefined) { ui.wk = d.wk === '0' ? 0 : (ui.wk || 0) + Number(d.wk); ui.dash = 'semaine'; render(); return true; }
   if (d.dash) { ui.dash = d.dash; if (ui.tab !== 'accueil') ui.tab = 'accueil'; render(); return true; }
   if (d.mini) { const b = ui.mini ? parse(ui.mini) : today(); ui.mini = ymd(new Date(b.getFullYear(), b.getMonth() + Number(d.mini), 1)); render(); return true; }
   if (d.mday) { ui.tab = 'calendrier'; ui.cal = 'jour'; ui.sel = d.mday; window.scrollTo(0, 0); render(); return true; }
@@ -563,7 +581,7 @@ function extraClick(t, d) {
     case 'notifOn': askNotif(); return true;
     case 'add': openItem(); return true;
     case 'delMascot': { const s = { ...data.settings, updatedAt: now() }; delete s.mascotImg; data.settings = s; touch(); return true; }
-    case 'pomoGo': case 'pomoReset': pomoAct(d.act); return true;
+    case 'pomoGo': case 'pomoReset': case 'pomoFocus': case 'pomoBreak': pomoAct(d.act); return true;
   }
   return false;
 }
@@ -586,3 +604,18 @@ function extraChange(el) {
   if (d.pomomin) { pomo[d.pomomin] = Number(el.value); if (!pomo.running) pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo(); return true; }
   return false;
 }
+
+// Balayage gauche/droite (doigt ou pavé tactile) sur la boîte de la semaine
+(() => {
+  let x0 = null, y0 = 0, lock = 0;
+  const go = (n) => { ui.wk = (ui.wk || 0) + n; ui.dash = 'semaine'; render(); };
+  document.addEventListener('touchstart', (e) => { const b = e.target.closest('.wkswipe'); x0 = b ? e.touches[0].clientX : null; y0 = b ? e.touches[0].clientY : 0; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  document.addEventListener('wheel', (e) => {
+    if (!e.target.closest('.wkswipe') || Math.abs(e.deltaX) < 30 || Math.abs(e.deltaX) < Math.abs(e.deltaY) * 1.5) return;
+    const now = Date.now(); if (now - lock < 600) return; lock = now; go(e.deltaX > 0 ? 1 : -1);
+  }, { passive: true });
+})();
