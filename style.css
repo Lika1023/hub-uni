@@ -698,3 +698,32 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 .pseg button{border:0;background:none;border-radius:999px;padding:4px 12px;font-weight:800;font-size:12px;font-family:inherit;color:var(--mut);cursor:pointer}
 .pseg button.on{background:#fff;color:var(--acc);box-shadow:0 2px 6px rgba(40,70,140,.12)}
 .pomo.pause .pseg button.on{color:#2f9e63}
+/* Barre latérale compacte : tout tient sans défiler (v29) */
+@media (min-width:900px){
+  .side{padding:16px 14px 14px}
+  .side .masc{width:54px;height:54px;font-size:30px;margin:0 auto 6px;box-shadow:0 6px 14px rgba(79,124,255,.16)}
+  .side .me{padding:0 0 10px}
+  .side .me b{font-size:14.5px}
+  .side .me small{font-size:11.5px}
+  .side .sess.wide{margin:0 0 8px;padding-top:7px;padding-bottom:7px;font-size:13px}
+  .sidenav button{padding:7px 12px;margin:1px 0;font-size:13.5px;border-radius:12px;gap:10px}
+  #pomoSide .pomo{padding:10px 8px;gap:3px;border-radius:16px}
+  #pomoSide .ptom svg{width:32px;height:32px}
+  #pomoSide .ptime{font-size:17px}
+  #pomoSide .pseg button{padding:3px 10px;font-size:11.5px}
+  #pomoSide .pbtns .btn{padding:6px 12px;font-size:12.5px}
+}
+/* Écran peu haut : on retire le superflu */
+@media (min-width:900px) and (max-height:820px){
+  .side .me small{display:none}
+  .side .masc{width:44px;height:44px;font-size:24px}
+  #pomoSide .pomo small{display:none}
+  #pomoSide .pdur label{font-size:0;gap:0}
+  #pomoSide .pdur select{font-size:11px;padding:2px 4px}
+}
+@media (min-width:900px) and (max-height:720px){
+  .side .me{display:flex;align-items:center;gap:8px;text-align:left;padding-bottom:8px}
+  .side .masc{margin:0;width:36px;height:36px;font-size:20px}
+  #pomoSide .ptom{display:none}
+  .sidenav button{padding:6px 12px}
+}
