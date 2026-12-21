@@ -152,7 +152,7 @@ function courseGrid() {
   const t = today(), cs = activeCourses();
   if (!cs.length) return '<div class="panel"><p>Aucun cours dans cette session.</p></div>';
   return `<div class="cgrid">${cs.map((c) => {
-    const all = live().filter((i) => i.courseId === c.id), done = all.filter((i) => i.done).length;
+    const all = live().filter((i) => i.courseId === c.id && isEval(i)), done = all.filter((i) => i.done).length;
     const ex = all.filter((i) => !i.done && i.type === 'examen' && i.due && parse(i.due) >= t).sort(byDue)[0];
     const nx = all.filter((i) => !i.done && i.due && parse(i.due) >= t).sort(byDue)[0];
     const extra = ex ? `examen dans ${diffDays(parse(ex.due), t)} j` : nx ? `${nx.title.slice(0, 18)} ${rel(nx).txt}` : '';

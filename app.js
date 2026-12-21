@@ -114,6 +114,9 @@ const course = (id) => data.courses.find((c) => c.id === id && !c.deleted);
 // Éléments visibles : tâches perso toujours, livrables seulement si leur cours est dans la session choisie
 const live = () => data.items.filter((i) => !i.deleted && (!i.courseId || !course(i.courseId) || inSess(course(i.courseId))));
 const colorOf = (i) => (course(i.courseId) || {}).color || '#8b95a7';
+// Évaluations = remises et examens (pas les séances/lectures, devoirs libres ni tâches perso)
+const EVAL_TYPES = ['remise', 'examen'];
+const isEval = (i) => EVAL_TYPES.includes(i.type);
 const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '99').localeCompare(b.time || '99');
 const onDay = (s) => live().filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
 
@@ -148,7 +151,7 @@ function toggleDone(id) {
 
 // Progression d'un cours : part de la pondération terminée (sinon part des éléments)
 function progress(cid) {
-  const all = live().filter((i) => i.courseId === cid);
+  const all = live().filter((i) => i.courseId === cid && isEval(i));
   const w = all.reduce((s, i) => s + (Number(i.weight) || 0), 0);
   if (w > 0) return Math.round((all.filter((i) => i.done).reduce((s, i) => s + (Number(i.weight) || 0), 0) / w) * 100);
   return all.length ? Math.round((all.filter((i) => i.done).length / all.length) * 100) : 0;
@@ -161,7 +164,7 @@ function itemRow(i, opts = {}) {
   const meta = [
     c && !opts.hideCourse ? `<span class="chip" style="--c:${c.color}">${esc(c.code)}</span>` : '',
     `<span>${ic(i.type) || ''} ${TYPES[i.type]?.label || ''}</span>`,
-    i.weight ? `<span class="wpct">${esc(i.weight)} %</span>` : i.courseId && i.type !== 'perso' ? '<span class="wpct none">? %</span>' : '',
+    i.weight ? `<span class="wpct">${esc(i.weight)} %</span>` : i.courseId && isEval(i) ? '<span class="wpct none">? %</span>' : '',
     i.remind || (i.recur && i.recur !== 'none') ? `<span>${esc(persoLabel(i))}</span>` : '',
   ].join('');
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
@@ -282,12 +285,13 @@ function viewCours() {
   const t = today();
   let left = hello('Activité des cours', `${t.getDate()} ${MONTHS_L[t.getMonth()]} ${t.getFullYear()}`);
   activeCourses().forEach((c, k) => {
-    const open = live().filter((i) => i.courseId === c.id && !i.done).sort(byDue);
+    const ev = live().filter((i) => i.courseId === c.id && isEval(i));
+    const open = ev.filter((i) => !i.done).sort(byDue);
     const p = progress(c.id);
     left += `<div class="ccard" style="--c:${c.color}" data-course="${c.id}">
       <div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${open.length}</div>
       <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
-      <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${live().filter((i) => i.courseId === c.id && i.done).length} sur ${live().filter((i) => i.courseId === c.id).length} terminés</span><span class="go">voir →</span></div></div>`;
+      <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${ev.length - open.length} sur ${ev.length} terminés</span><span class="go">voir →</span></div></div>`;
   });
   left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
 
@@ -305,23 +309,27 @@ function viewCours() {
 
 function viewCoursDetail(c) {
   if (!c) { ui.courseId = null; return viewCours(); }
-  const all = live().filter((i) => i.courseId === c.id).sort(byDue);
+  const mine = live().filter((i) => i.courseId === c.id).sort(byDue);
+  const all = mine.filter(isEval);
+  // À faire cette semaine (dimanche au samedi) : tout ce qui touche ce cours, séances comprises
+  const s = monday(today()), e = addDays(s, 6);
+  const week = mine.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e).sort((a, b) => a.done - b.done || byDue(a, b));
   let h = `<div class="btns" style="justify-content:space-between;margin:0 0 12px"><button class="btn ghost" data-act="back">‹ cours</button>
     <button class="btn ghost" data-act="editCourse" data-id="${c.id}">modifier</button></div>
     <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
     <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>
     <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
-  for (const [t, label] of [['examen', 'Examens'], ['devoir', 'Devoirs'], ['remise', 'Remises'], ['lecture', 'Lectures'], ['perso', 'Autres']]) {
+  h += `<h2>📌 À faire cette semaine <small>${fmt(s)} au ${fmt(e)}</small></h2>`
+    + (week.length ? `<div class="list">${week.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>` : '<div class="panel"><p>Rien cette semaine pour ce cours 🌿</p></div>');
+  for (const [t, label] of [['examen', 'Examens'], ['remise', 'Remises']]) {
     const l = all.filter((i) => i.type === t);
     if (l.length) h += `<h2>${ic(t)} ${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
   }
-  if (!all.length) h += '<div class="panel"><p>Aucun livrable pour ce cours.</p></div>';
+  if (!all.length) h += '<div class="panel"><p>Aucune remise ni examen pour ce cours.</p></div>';
   return h;
 }
 
 // ---------- Vue Évaluations : une colonne par cours ----------
-// Onglet Évaluations : seulement les remises et les examens (pas les lectures, devoirs libres ni tâches perso)
-const EVAL_TYPES = ['remise', 'examen'];
 function viewRestants() {
   const t = today();
   if (!EVAL_TYPES.includes(ui.filter)) ui.filter = 'tout';
