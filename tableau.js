@@ -60,7 +60,7 @@ function viewAccueil() {
   const ev = live().filter((i) => i.type !== 'perso');
   const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
   const sub = [fmtLong(t), w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : '', `${week.length} livrable${week.length > 1 ? 's' : ''} cette semaine`].filter(Boolean).join(' · ');
-  let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')}</h1><p>${esc(sub)}</p></div></div>`;
+  let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ☁️</h1><p>${esc(sub)}</p></div></div>`;
   h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
@@ -80,14 +80,13 @@ function statsRow() {
   const doneWeek = done.filter((i) => (i.doneAt || 0) >= s.getTime()).length;
   const nextEx = ev.filter((i) => !i.done && i.type === 'examen' && i.due && parse(i.due) >= t).sort(byDue)[0];
   const byType = Object.keys(TYPES).map((k) => { const n = week.filter((i) => i.type === k).length; return n ? `${n} ${TYPES[k].label.toLowerCase()}${n > 1 ? 's' : ''}` : ''; }).filter(Boolean).join(', ');
-  const KPI_SVG = {"list": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 6h11M9 12h11M9 18h11\"/><circle cx=\"4.5\" cy=\"6\" r=\"1\"/><circle cx=\"4.5\" cy=\"12\" r=\"1\"/><circle cx=\"4.5\" cy=\"18\" r=\"1\"/></svg>", "alert": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>", "done": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/></svg>", "target": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/></svg>"};
   const card = (tone, icon, val, label, sub, act) => `<div class="kpi ${tone}" ${act}><div class="kic">${icon}</div><b>${val}</b><small>${label}</small><em>${sub}</em></div>`;
   const exDays = nextEx ? diffDays(parse(nextEx.due), t) : null;
   return `<div class="kpis">
-    ${card('blue', KPI_SVG.list, week.length, 'À faire cette semaine', byType || 'semaine tranquille', 'data-dash="semaine"')}
-    ${card('pink', KPI_SVG.alert, late.length, 'En retard', late.length ? esc(late[0].title) : 'rien en retard', 'data-tab="restants"')}
-    ${card('green', KPI_SVG.done, done.length, 'Terminés', `+${doneWeek} depuis dimanche`, 'data-tab="restants"')}
-    ${card('violet', KPI_SVG.target, nextEx ? (exDays === 0 ? "auj." : exDays + ' j') : '·', 'Prochain examen', nextEx ? esc(((course(nextEx.courseId) || {}).code || '') + ' · ' + nextEx.title) : 'aucun à venir', 'data-dash="examens"')}
+    ${card('blue', '📌', week.length, 'À faire cette semaine', byType || 'semaine tranquille', 'data-dash="semaine"')}
+    ${card('pink', '⚠️', late.length, 'En retard', late.length ? esc(late[0].title) : 'rien en retard 🎉', 'data-tab="restants"')}
+    ${card('green', '🏆', done.length, 'Terminés', `+${doneWeek} depuis dimanche`, 'data-tab="restants"')}
+    ${card('violet', ic('examen'), nextEx ? (exDays === 0 ? "auj." : exDays + ' j') : '·', 'Prochain examen', nextEx ? esc(((course(nextEx.courseId) || {}).code || '') + ' · ' + nextEx.title) : 'aucun à venir', 'data-dash="examens"')}
   </div>`;
 }
 
