@@ -1,14 +1,21 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.4.1
-// @description  Envoie les évaluations et les notes Brio vers le Hub Uni et colore les cours.
+// @version      1.5.0
+// @description  Veille Brio à chaque visite (documents, évaluations, avis) : télécharge les nouveaux fichiers par session et par cours, les envoie au Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_xmlhttpRequest
 // @grant        GM_registerMenuCommand
+// @grant        GM_download
+// @grant        GM_notification
+// @grant        unsafeWindow
 // @connect      api.github.com
+// @connect      fichiers.brioeducation.ca
+// @connect      brioeducation.ca
+// @run-at       document-start
+// @sandbox      JavaScript
 // @downloadURL  https://lika1023.github.io/hub-uni/brio.user.js
 // @updateURL    https://lika1023.github.io/hub-uni/brio.user.js
 // ==/UserScript==
@@ -16,7 +23,24 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.4.0';
+  const VERSION = '1.5.0';
+
+  // ---------- Jeton Brio ----------
+  // Brio garde sa connexion dans localStorage « auth_etat » ({token, expiration}) et appelle
+  // son API (apis.brioeducation.ca) avec ce jeton. La veille réutilise la même connexion,
+  // sans rien copier ailleurs. Secours : on lit l'en-tête au passage.
+  let brioAuth = '';
+  const authNow = () => {
+    try {
+      const a = JSON.parse(localStorage.getItem('auth_etat') || 'null');
+      if (a?.token && (!a.expiration || Date.parse(a.expiration) > Date.now())) return 'Bearer ' + a.token;
+    } catch (e) { /* format inconnu */ }
+    return brioAuth;
+  };
+  try {
+    const W = unsafeWindow, proto = W.XMLHttpRequest.prototype, orig = proto.setRequestHeader;
+    proto.setRequestHeader = function (k, v) { if (/^authorization$/i.test(k) && /^Bearer /.test(v)) brioAuth = v; return orig.apply(this, arguments); };
+  } catch (e) { /* la veille attendra */ }
   // ---------- Config ----------
   const CFG_KEY = 'hubuni.cfg';
   const cfg = () => Object.assign({ owner: 'Lika1023', repo: 'hub-uni-data', token: '' }, GM_getValue(CFG_KEY, {}));
@@ -156,7 +180,7 @@
 
   // Fusionne : met à jour titre/date/pondération depuis Brio, garde « fait », suppression et notes perso
   function applyBrio(data, found, courses) {
-    let added = 0, updated = 0;
+    let added = 0, updated = 0; const addedItems = [];
     const now = Date.now();
     const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     const PALETTE = ['#8e4ec6', '#12a594', '#d6409f', '#0090ff', '#ffb224', '#978365', '#e54d2e', '#46a758', '#6e56cf', '#00a2c7'];
@@ -177,7 +201,7 @@
       // Note seule (page Résultats) : on ne touche qu'à la note
       if (f.gradeOnly) { if (ex && ex.grade !== f.grade) { ex.grade = f.grade; ex.updatedAt = now; updated++; } continue; }
       // Une évaluation déjà passée arrive cochée (modifiable dans le hub)
-      if (!ex) { data.items.push({ ...f, done: !!f.due && f.due < today, recur: 'none', updatedAt: now }); added++; continue; }
+      if (!ex) { data.items.push({ ...f, done: !!f.due && f.due < today, recur: 'none', updatedAt: now }); added++; addedItems.push(f); continue; }
       const keys = ['title', 'due', 'time', 'weight', 'url', 'courseId'].concat(f.grade != null ? ['grade'] : []);
       // Une valeur vide lue sur Brio n'efface jamais une valeur déjà connue
       const ch = keys.filter((k) => String(f[k] ?? '') !== '' && String(ex[k] ?? '') !== String(f[k]));
@@ -187,15 +211,33 @@
         ex.updatedAt = now; updated++;
       }
     }
-    return { added, updated };
+    return { added, updated, addedItems };
   }
 
-  async function push(found, courses) {
+  // Fil « Nouveautés Brio » du hub (documents, évaluations, avis) : 200 derniers
+  function applyFeed(data, feed) {
+    if (!feed || !feed.length) return 0;
+    data.feed = data.feed || [];
+    let n = 0;
+    for (const f of feed) {
+      const i = data.feed.findIndex((x) => x.id === f.id);
+      if (i < 0) { data.feed.push({ ...f, updatedAt: Date.now() }); n++; }
+      else if (data.feed[i].deleted) { data.feed[i] = { ...f, updatedAt: Date.now() }; n++; }
+    }
+    data.feed.sort((a, b) => (b.at || 0) - (a.at || 0));
+    data.feed = data.feed.slice(0, 200);
+    return n;
+  }
+
+  async function push(found, courses, feed, edit) {
     if (!cfg().token) throw new Error('Configure le jeton (menu Tampermonkey)');
     for (let i = 0; i < 3; i++) {
       const { data, sha } = await loadHub();
       const res = applyBrio(data, found, courses);
-      if (!res.added && !res.updated) return res;
+      // Nouvelles évaluations : aussi dans le fil
+      res.feed = applyFeed(data, (feed || []).concat(res.addedItems.filter((f) => !f.gradeOnly).map((f) => ({ id: 'feed-' + f.id, kind: 'eval', courseId: f.courseId, title: f.title, sub: f.due ? `${f.type === 'examen' ? 'Examen' : 'À remettre'} le ${f.due}${f.time ? ' ' + f.time : ''}` : 'Nouvelle évaluation', url: f.url, at: Date.now() }))));
+      if (edit) res.updated += edit(data) || 0;
+      if (!res.added && !res.updated && !res.feed) return res;
       const p = await gh('PUT', { message: `Brio : ${res.added} ajout(s), ${res.updated} maj`, content: toB64(JSON.stringify(data, null, 1)), ...(sha ? { sha } : {}) });
       if (p.status === 200 || p.status === 201) { GM_setValue('hubuni.courses', data.courses); return res; }
       if (p.status !== 409 && p.status !== 422) throw new Error('Écriture refusée ' + p.status);
@@ -390,11 +432,269 @@
     }
   }
 
-  // Démarrage : poursuit une tâche en cours, sinon affiche les boutons
+  // =====================================================================
+  // ---------- Veille : à chaque ouverture de Brio ----------
+  // Lit l'API de Brio (même connexion que la page) : cours de la session la plus récente,
+  // fichiers des pages et des modules, évaluations, avis et forums.
+  // Nouveau fichier → téléchargé dans Téléchargements/Brio/<session>/<cours>/<module>/
+  // Nouveautés → fil « Nouveautés Brio » du hub + évaluations dans le hub + notification.
+  // =====================================================================
+  const API = 'https://apis.brioeducation.ca';
+  const SEEN = 'hubuni.seen';          // { files:{clé:1}, notifs:{id:1}, forums:{id:1}, init:{session:1} }
+  const LAST = 'hubuni.veille.last';   // horodatage de la dernière veille
+  const ORG = () => cfg().org || 'ckieepp152'; // Université Laval
+  const EVERY = 10 * 60 * 1000;        // pas plus d'une veille aux 10 min (rechargements)
+  const veilleOn = () => GM_getValue('hubuni.veille', true);
+
+  async function waitAuth(ms = 25000) {
+    for (let t = 0; t < ms && !authNow(); t += 250) await sleep(250);
+    if (!authNow()) throw new Error('Connexion Brio introuvable (ouvre une page de cours)');
+  }
+  async function api(path) {
+    const r = await fetch(path.startsWith('http') ? path : API + path, { headers: { Authorization: authNow(), Accept: 'application/json', 'Accept-Language': 'fr-CA' }, credentials: 'omit' });
+    if (!r.ok) { const e = new Error('Brio ' + r.status); e.status = r.status; throw e; }
+    return r.json();
+  }
+  const safe = (p) => p.catch(() => null);
+  async function pool(list, n, fn) { const out = []; let k = 0; await Promise.all(Array.from({ length: n }, async () => { while (k < list.length) { const i = k++; out[i] = await fn(list[i], i); } })); return out; }
+  const clean = (s, max = 70) => String(s || '').replace(/[\\/:*?"<>|\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/[. ]+$/, '').slice(0, max) || 'Sans titre';
+  const sessCode = (nom) => { const m = String(nom || '').match(/(Hiver|Été|Ete|Automne)\s+20(\d{2})/i); return m ? ({ h: 'H', é: 'E', e: 'E', a: 'A' }[m[1][0].toLowerCase()]) + m[2] : ''; };
+
+  // Cherche tous les fichiers disponibles dans une réponse « page » (listes de fichiers, contenus imbriqués)
+  function filesIn(page) {
+    const out = [];
+    const walk = (o) => {
+      if (!o || typeof o !== 'object') return;
+      if (Array.isArray(o)) return o.forEach(walk);
+      if (Array.isArray(o.fichiers)) for (const f of o.fichiers) {
+        const ref = f.refFichier;
+        if (ref?.urlFichier) out.push({ key: (f.idFichierListe || '') + ':' + (ref.idFichier || ''), url: ref.urlFichier, name: ref.nomFichier || f.nomFichier || f.titre, title: f.titre || ref.nomFichier, list: o.titre || '', at: f.dateDepot || '' });
+      }
+      Object.values(o).forEach(walk);
+    };
+    walk(page?.elementsLies || {});
+    return out;
+  }
+  const modulesIn = (page) => Object.entries(page?.elementsLies?.['sites.ListeModulesApprentissage'] || {}).map(([id]) => id);
+
+  // Tout ce que l'on sait d'un cours : fichiers (avec dossier de module) et évaluations
+  async function scanSite(site, uid) {
+    const info = await api(`/sites/sites/${site.id}/`);
+    const g = (info.element.groupesApprenantsPrincipaux || [])[0] || {};
+    const ic = g.informationCours || {};
+    const course = { id: (ic.codeCours || site.code).toLowerCase().replace('-', ''), code: ic.codeCours || site.code, name: ic.nom || site.name, session: g.codeSession || sessCode(g.nomSession) || site.session };
+    const menu = await api(`/sites/menus/${info.element.idMenu}/`);
+    const pages = [];
+    const walk = (l) => l.forEach((e) => { if (e.idPage && !/^(EVALUATIONS|RESULTATS|POLITIQUES_ET_REGLEMENTS|BESOIN_AIDE)$/.test(e.typePage || '')) pages.push({ id: e.idPage, folder: e.typePage === 'MODULES_APPRENTISSAGE' ? '' : clean(e.titre, 40) }); walk(e.elementsMenu || []); });
+    walk(menu.element.elementsMenu || []);
+    const files = [];
+    const read = async (pg) => {
+      const p = await safe(api(`/sites/pages/${pg.id}/?inclurecontenus=true`));
+      if (!p) return;
+      filesIn(p).forEach((f) => files.push({ ...f, folder: pg.folder }));
+      for (const lid of modulesIn(p)) {
+        const l = await safe(api(`/sites/listeselementlistemodulesapprentissage/${lid}/?idutilisateur=${uid}`));
+        const mods = (l?.element?.elementListeModulesApprentissage || []).filter((m) => m.typeElement === 'MODULE' || m.elementsModule);
+        const sub = [];
+        mods.forEach((m, k) => (m.elementsModule || []).forEach((e) => e.idPage && sub.push({ id: e.idPage, folder: `${pad(k + 1)} ${clean(m.nom, 50)}` })));
+        await pool(sub, 4, async (sp) => { const q = await safe(api(`/sites/pages/${sp.id}/?inclurecontenus=true`)); filesIn(q).forEach((f) => files.push({ ...f, folder: sp.folder })); });
+      }
+    };
+    await pool(pages, 3, read);
+    const ev = await safe(api(`/sites/sites/${site.id}/evaluations/?sommativesPonderation=false`));
+    const evals = (ev?.elements || []).map((e) => evalItem(e, site.id, course.id));
+    const uniq = new Map(files.map((f) => [f.key, f]));
+    return { course, files: [...uniq.values()], evals };
+  }
+
+  function evalItem(e, site, courseId) {
+    const p = (e.parametresEvaluationGroupe || [])[0] || {};
+    const iso = p.horodateRemise || p.periodeEvaluation?.horodateDebut || '';
+    const fin = p.periodeEvaluation?.horodateFin || '';
+    const exam = e.typePeriodeEvaluation === 'PERIODE' && /examen|intra|final|quiz|test|contr[ôo]le/i.test(e.titre);
+    return {
+      id: 'brio-' + e.idEvaluation, source: 'brio',
+      type: exam ? 'examen' : p.horodateRemise ? 'remise' : guessType(e.titre, ''),
+      title: e.titre, courseId,
+      due: iso.slice(0, 10), time: iso.slice(11, 16),
+      weight: e.ponderation?.valeur ?? '',
+      url: `${location.origin}/sites/${site}/evaluations/${e.idEvaluation}/`,
+      notes: fin ? `De ${iso.slice(11, 16)} à ${fin.slice(11, 16)}${p.lieu ? ' · ' + p.lieu : ''}` : p.horodateRemise ? `Date limite : ${iso.slice(0, 10)} ${iso.slice(11, 16)}` : '',
+    };
+  }
+
+  // Avis Brio (notes publiées, dépôts, réponses…) → texte lisible
+  const NOTIF = { note_evaluation_publiee: 'Note publiée', note_finale_publiee: 'Note finale publiée', fichiers_boite_depot_crees: 'Fichier déposé', reponse_equipe_enseignante_recue: "Réponse de l'équipe enseignante", membre_equipe_ajoute: "Ajout à une équipe", autre_membre_equipe_ajoute: 'Nouveau membre dans ton équipe' };
+  const notifText = (n) => { const p = n.proprietes || {}; return { title: `${NOTIF[n.type] || n.type.replace(/_/g, ' ')}${p.titre || p.titreEvaluation || p.titreBoiteDepot ? ' : ' + (p.titre || p.titreEvaluation || p.titreBoiteDepot) : ''}`, code: p.codeCours || '', site: p.site || p.titreSite || '', url: p.url || '' }; };
+
+  // Télécharge un fichier dans Téléchargements/<chemin>. Résout true si réussi.
+  function download(url, name) {
+    return new Promise((res) => {
+      try {
+        GM_download({ url, name, saveAs: false, conflictAction: 'overwrite', onload: () => res(true), onerror: (e) => { console.warn('[Hub Uni] téléchargement refusé', name, e); res(false); }, ontimeout: () => res(false) });
+      } catch (e) { console.warn('[Hub Uni]', e); res(false); }
+    });
+  }
+
+  function notifyUser(lines) {
+    if (!lines.length) return;
+    const text = lines.join('\n');
+    try { GM_notification({ title: 'Brio : du nouveau', text, timeout: 15000 }); } catch (e) { /* bandeau seulement */ }
+  }
+
+  // Cœur commun (vrai Brio ou cours simulé) : télécharge, envoie au hub, notifie
+  async function deliver({ courses, files, evals, notifs, test, edit }, say) {
+    const seen = GM_getValue(SEEN, { files: {}, notifs: {}, forums: {} });
+    const feed = [], perCourse = {}, failed = [];
+    const nf = files.filter((f) => !seen.files[f.key]);
+    let k = 0;
+    for (const f of nf) {
+      const c = courses.find((x) => x.id === f.courseId) || {};
+      const path = ['Brio', c.session || 'Session', clean(c.code || 'Cours', 20), f.folder, clean(f.name, 90)].filter(Boolean).join('/');
+      say && say(`Hub Uni : téléchargement ${++k}/${nf.length}…`);
+      if (await download(f.url, path)) {
+        seen.files[f.key] = Date.now();
+        perCourse[c.code] = (perCourse[c.code] || 0) + 1;
+        feed.push({ id: 'feed-f-' + f.key, kind: 'doc', courseId: c.id, title: f.title || f.name, sub: (f.folder ? f.folder + ' · ' : '') + f.name, path, at: Date.parse(f.at) || Date.now() });
+      } else failed.push(f.name);
+    }
+    for (const n of notifs) { if (seen.notifs[n.id]) continue; seen.notifs[n.id] = 1; if (!n.old) feed.push(n.feed); }
+    GM_setValue(SEEN, seen);
+    say && say('Hub Uni : envoi au hub…');
+    let r = { added: 0, updated: 0, addedItems: [] }, err = '';
+    // Fil pas encore envoyé (hub injoignable la dernière fois) : on le renvoie
+    const pending = GM_getValue('hubuni.pending', []);
+    const all = pending.concat(feed);
+    if (cfg().token) { try { r = await push(evals, courses, all, edit); GM_setValue('hubuni.pending', []); } catch (e) { err = e.message; GM_setValue('hubuni.pending', all.slice(-200)); } }
+    else { err = 'jeton GitHub manquant'; GM_setValue('hubuni.pending', all.slice(-200)); }
+    const lines = Object.entries(perCourse).map(([code, n]) => `${n} nouveau${n > 1 ? 'x' : ''} document${n > 1 ? 's' : ''} en ${code}`);
+    const ev = {}; r.addedItems.forEach((i) => { const c = courses.find((x) => x.id === i.courseId); ev[c?.code || '?'] = (ev[c?.code || '?'] || 0) + 1; });
+    Object.entries(ev).forEach(([code, n]) => lines.push(`${n} nouvelle${n > 1 ? 's' : ''} évaluation${n > 1 ? 's' : ''} en ${code}`));
+    const na = feed.filter((f) => f.kind === 'avis' || f.kind === 'forum').length;
+    if (na) lines.push(`${na} nouvel${na > 1 ? 's' : ''} avis`);
+    notifyUser(lines);
+    let msg = lines.length ? '📥 ' + lines.join(' · ') : `✓ Brio à jour${test ? ' (test)' : ''}, rien de nouveau`;
+    if (failed.length) msg += ` · ⚠️ ${failed.length} téléchargement(s) refusé(s) : voir réglages Tampermonkey`;
+    if (err) msg += ` · ⚠️ hub : ${err}`;
+    return msg;
+  }
+
+  async function veille(force, say = banner) {
+    if (!veilleOn() && !force) return;
+    if (getJob()) return;
+    if (!force && Date.now() - GM_getValue(LAST, 0) < EVERY) return;
+    GM_setValue(LAST, Date.now());
+    await waitAuth();
+    say('Hub Uni : veille Brio…');
+    const uid = (await api('https://identites.brioeducation.ca/auth/oauth2/userinfo/')).sub;
+    const sess = (await api(`/sites/sessions?idutilisateur=${uid}&idorganisation=${ORG()}`)).elements || [];
+    const code = cfg().session || sess[0]?.codeSession;
+    const list = (await api(`/sites/sommairessitescredites?idutilisateur=${uid}&codesession=${code}&idorganisation=${ORG()}&incluresitestravail=true`)).elements || [];
+    const sites = list.filter((s) => s.typeSite === 'COURS').map((s) => { const g = (s.groupeApprenantsPersonnalises || [])[0] || {}; return { id: s.idSite, code: g.codeCours || '', name: g.nomCours || s.nomSite, session: code }; });
+    const courses = [], files = [], evals = [];
+    let k = 0;
+    await pool(sites, 2, async (s) => {
+      const r = await safe(scanSite(s, uid));
+      say(`Hub Uni : veille ${++k}/${sites.length} ${s.code}…`);
+      if (!r) return;
+      courses.push(r.course); evals.push(...r.evals);
+      files.push(...r.files.map((f) => ({ ...f, key: s.id + ':' + f.key, courseId: r.course.id })));
+    });
+    // Avis Brio (30 derniers) et nouveautés des forums
+    const seen = GM_getValue(SEEN, { files: {}, notifs: {}, forums: {} });
+    const first = !seen.init?.[code];
+    const byCode = (cc) => courses.find((c) => c.code === cc);
+    const notifs = [];
+    const n = await safe(api(`/communications/notifications?idutilisateur=${uid}&taillepage=30`));
+    for (const x of n?.elements || []) {
+      const t = notifText(x), c = byCode(t.code), at = Date.parse(x.horodateCreation) || Date.now();
+      notifs.push({ id: x.idNotification, old: first || Date.now() - at > 14 * 864e5, feed: { id: 'feed-n-' + x.idNotification, kind: 'avis', courseId: c?.id || null, title: t.title, sub: c ? '' : t.site, url: t.url, at } });
+    }
+    const fo = await safe(api(`/forums/forums/-/utilisateurs/${uid}:recherchernouveautes?iduniteorganisation=${ORG()}&codesession=${code}&limite=5`));
+    for (const f of fo?.elements || []) {
+      const c = courses.find((x) => sites.find((s) => s.id === f.identifiantExterne)?.code === x.code);
+      for (const d of f.nouveautesDiscussion || []) notifs.push({ id: 'forum-' + d.idDiscussion, old: first, feed: { id: 'feed-d-' + d.idDiscussion, kind: 'forum', courseId: c?.id || null, title: 'Forum : ' + d.titreDiscussion, sub: d.nomCanal || '', url: c ? `${location.origin}/sites/${f.identifiantExterne}/` : '', at: Date.now() } });
+    }
+    if (first) { seen.init = { ...(seen.init || {}), [code]: Date.now() }; GM_setValue(SEEN, seen); }
+    const msg = await deliver({ courses, files, evals, notifs }, say);
+    say(`${msg} · v${VERSION}`);
+    GM_setValue('hubuni.veille.msg', `${new Date().toLocaleString('fr-CA')} : ${msg}`);
+    return msg;
+  }
+
+  // =====================================================================
+  // ---------- Mode test : cours simulé TEST-0001 ----------
+  // Chaque lancement ajoute un document, une évaluation et un avis de plus :
+  // le premier lancement télécharge tout, les suivants seulement le nouveau.
+  // =====================================================================
+  const TEST = { id: 'test0001', code: 'TEST-0001', name: 'Cours simulé (test)' };
+  const dataUrl = (txt) => 'data:text/plain;charset=utf-8,' + encodeURIComponent(txt);
+  async function simulate(say = banner) {
+    const n = GM_getValue('hubuni.test.run', 0) + 1;
+    GM_setValue('hubuni.test.run', n);
+    const day = (k) => { const d = new Date(); d.setDate(d.getDate() + k); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+    const hubSess = (GM_getValue('hubuni.courses', []).map((c) => c.session).filter(Boolean).sort().pop()) || 'H27';
+    const course = { ...TEST, session: hubSess };
+    const files = [
+      { key: 'test:plan', name: 'Plan de cours TEST-0001.txt', title: 'Plan de cours', folder: '01 Présentation du cours', txt: 'Plan de cours simulé.\nÉvaluations : Travail 1 (15 %), Examen (30 %).' },
+      { key: 'test:s1', name: 'Semaine 1 - Introduction.txt', title: 'Semaine 1 : Introduction', folder: '02 Semaine 1', txt: 'Notes de la semaine 1 (simulées).' },
+    ];
+    for (let i = 2; i <= n; i++) files.push({ key: 'test:s' + i, name: `Semaine ${i} - Notes.txt`, title: `Semaine ${i} : notes`, folder: `${pad(i + 1)} Semaine ${i}`, txt: `Notes de la semaine ${i} (simulées, lancement ${i}).` });
+    const evals = [
+      { id: 'brio-test-t1', source: 'brio', type: 'remise', title: 'Travail simulé 1', courseId: TEST.id, due: day(5), time: '23:59', weight: 15, url: '', notes: 'Évaluation simulée (mode test)' },
+      { id: 'brio-test-ex', source: 'brio', type: 'examen', title: 'Examen simulé', courseId: TEST.id, due: day(12), time: '09:30', weight: 30, url: '', notes: 'De 09:30 à 11:20 · local simulé' },
+    ];
+    for (let i = 2; i <= n; i++) evals.push({ id: 'brio-test-q' + i, source: 'brio', type: 'devoir', title: `Quiz simulé ${i}`, courseId: TEST.id, due: day(2 + i), time: '17:00', weight: 5, url: '', notes: 'Évaluation simulée (mode test)' });
+    const notifs = [{ id: 'test-avis-' + n, feed: { id: 'feed-test-avis-' + n, kind: 'avis', courseId: TEST.id, title: n === 1 ? 'Avis : bienvenue dans le cours simulé' : `Avis : changement de local (simulé ${n})`, sub: 'Mode test', at: Date.now() } }];
+    say(`Hub Uni : test n° ${n}…`);
+    // Après « retirer le cours simulé » : on le fait revenir
+    const edit = (data) => {
+      const now = Date.now(); let k = 0;
+      data.courses.filter((c) => c.id === TEST.id && c.deleted).forEach((c) => { c.deleted = false; c.session = hubSess; c.updatedAt = now; k++; });
+      data.items.filter((i) => i.courseId === TEST.id && i.deleted && evals.some((e) => e.id === i.id)).forEach((i) => { i.deleted = false; i.done = false; i.updatedAt = now; k++; });
+      return k;
+    };
+    const msg = await deliver({ courses: [course], files: files.map((f) => ({ ...f, url: dataUrl(f.txt), courseId: TEST.id, at: '' })), evals, notifs, test: true, edit }, say);
+    say(`🧪 Test n° ${n} : ${msg}`);
+    return msg;
+  }
+  async function clearTest() {
+    const s = GM_getValue(SEEN, { files: {}, notifs: {}, forums: {} });
+    Object.keys(s.files).filter((k) => k.startsWith('test:')).forEach((k) => delete s.files[k]);
+    Object.keys(s.notifs).filter((k) => k.startsWith('test-')).forEach((k) => delete s.notifs[k]);
+    GM_setValue(SEEN, s); GM_setValue('hubuni.test.run', 0);
+    await push([], [], [], (data) => {
+      const now = Date.now(); let n = 0;
+      data.items.filter((i) => i.courseId === TEST.id && !i.deleted).forEach((i) => { i.deleted = true; i.updatedAt = now; n++; });
+      data.courses.filter((c) => c.id === TEST.id && !c.deleted).forEach((c) => { c.deleted = true; c.updatedAt = now; n++; });
+      (data.feed || []).filter((f) => f.courseId === TEST.id && !f.deleted).forEach((f) => { f.deleted = true; f.updatedAt = now; n++; });
+      return n;
+    });
+    banner('🧹 Cours simulé retiré du hub (les fichiers téléchargés restent dans Brio/…/TEST-0001)');
+  }
+
+  const run = (fn) => async () => { try { await fn(); } catch (e) { banner('⚠️ ' + e.message); } setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 15000); };
+  GM_registerMenuCommand('Hub Uni : vérifier Brio maintenant', run(() => veille(true)));
+  GM_registerMenuCommand('Hub Uni : 🧪 mode test (cours simulé)', run(() => simulate()));
+  GM_registerMenuCommand('Hub Uni : retirer le cours simulé', run(() => clearTest()));
+  GM_registerMenuCommand('Hub Uni : veille auto (activer/désactiver)', () => { const v = !veilleOn(); GM_setValue('hubuni.veille', v); alert('Veille automatique ' + (v ? 'activée' : 'désactivée')); });
+  GM_registerMenuCommand('Hub Uni : dernière veille', () => alert(GM_getValue('hubuni.veille.msg', 'Aucune veille encore.')));
+
+  // Démarrage : poursuit une tâche en cours, sinon affiche les boutons, puis veille en arrière-plan
+  const ready = () => new Promise((r) => (document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', r, { once: true }) : r()));
   (async () => {
+    await ready();
     const busy = await runJob();
     if (busy) return;
     new MutationObserver(() => { route(false); recolor(); }).observe(document.documentElement, { childList: true, subtree: true });
     route(true);
+    try {
+      const m = await veille(false);
+      if (m) setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 15000);
+    } catch (e) {
+      if (!/Connexion Brio introuvable/.test(e.message)) banner('⚠️ Veille : ' + e.message);
+      GM_setValue(LAST, 0); // on réessaiera au prochain chargement
+      setTimeout(() => document.getElementById('hubuni-banner')?.remove(), 12000);
+    }
   })();
 })();

@@ -536,6 +536,7 @@ function bindEvents() {
       case 'addCourse': return openCourse();
       case 'editCourse': return openCourse(d.id);
       case 'addPerso': return openItem(null, { type: 'perso', courseId: '', due: ymd(today()) });
+      case 'feedSeen': localStorage.setItem('hubuni.feedSeen', String(Date.now())); return render();
       case 'saveCfg':
         cfg = { owner: $('#cOwner').value.trim(), repo: $('#cRepo').value.trim(), token: $('#cToken').value.trim() };
         saveCfg(); return sync(true);
@@ -642,6 +643,7 @@ function merge(local, remote) {
     items: mergeList(local.items, remote.items),
     study: mergeList(local.study, remote.study),
     games: mergeList(local.games, remote.games),
+    feed: mergeList(local.feed, remote.feed).sort((a, b) => (b.at || 0) - (a.at || 0)).slice(0, 200),
   };
 }
 
