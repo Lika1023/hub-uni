@@ -50,8 +50,9 @@ function colorDot(hex) {
   if (h < 300) return '🟣';
   return '🩷';
 }
-function courseOptions(sel, none) {
-  return (none ? `<option value="">${esc(none)}</option>` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${esc(c.code)}${none ? ' · ' + esc(cname(c)) : ''}</option>`).join('');
+function courseOptions(sel, none, it) {
+  const lsel = it && !it.courseId ? 'list:' + (it.list || 'perso') : '';
+  return (none ? `<optgroup label="Listes">${lists().map((l) => `<option value="list:${l.id}" ${lsel === 'list:' + l.id ? 'selected' : ''} style="color:${l.color};font-weight:700">${esc(l.name)}</option>`).join('')}</optgroup><optgroup label="Cours">` : '') + activeCourses().map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''} style="color:${c.color};font-weight:700">${esc(c.code)}${none ? ' · ' + esc(cname(c)) : ''}</option>`).join('') + (none ? '</optgroup>' : '');
 }
 
 // ---------- Tableau de bord ----------
@@ -61,7 +62,7 @@ function viewAccueil() {
   const week = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e);
   const sub = [fmtLong(t), w ? `semaine ${w} sur ${data.settings.sessionWeeks}` : '', `${week.length} livrable${week.length > 1 ? 's' : ''} cette semaine`].filter(Boolean).join(' · ');
   let h = `<div class="hello dash"><div class="mmasc">${mascot()}</div><div><h1>Bonjour ${esc(data.settings.name || '')} ${em('hello', '☁️')}</h1><p>${esc(sub)}</p></div></div>`;
-  h += '<div class="quick"><button data-tab="perso">✅ Tâches perso</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
+  h += '<div class="quick"><button data-tab="perso">✅ Rappels</button><button data-tab="notes">📊 Notes</button><button data-tab="calendrier">🗓️ Calendrier</button><button data-game="">🧩 Défis</button></div>';
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
   const mid = `${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div>
@@ -187,10 +188,10 @@ function brioBox() {
 
 function persoBox() {
   const l = live().filter((i) => i.type === 'perso' && (!i.done || i.due === ymd(today()))).sort((a, b) => a.done - b.done || byDue(a, b)).slice(0, 6);
-  return `<div class="box pbox"><div class="boxh"><h2>Tâches perso</h2><button class="plus" data-act="addPerso" aria-label="Ajouter une tâche">+</button></div>
+  return `<div class="box pbox"><div class="boxh"><h2>Rappels</h2><button class="plus" data-act="addPerso" aria-label="Ajouter une tâche">+</button></div>
     ${l.length ? l.map((i) => `<div class="pt ${i.done ? 'done' : ''}" data-edit="${i.id}"><button class="pchk" data-toggle="${i.id}" aria-label="Fait">${i.done ? '✓' : ''}</button>
-      <div><b>${esc(i.title)}</b><small>${esc(persoLabel(i))}</small></div></div>`).join('') : '<div class="empty">Aucune tâche perso.</div>'}
-    <a href="#" class="more" data-tab="perso">Toutes mes tâches ›</a></div>`;
+      <div><b>${esc(i.title)}</b><small>${esc(persoLabel(i))}</small></div></div>`).join('') : '<div class="empty">Aucun rappel.</div>'}
+    <a href="#" class="more" data-tab="perso">Tous mes rappels ›</a></div>`;
 }
 
 function miniCal() {
@@ -224,7 +225,7 @@ function endMin(i, start) {
 function dayTimeline(d) {
   const s = ymd(d), all = onDay(s);
   // Rappels perso avec heure de rappel ce jour-là, même si l'échéance est un autre jour
-  const remOnly = live().filter((i) => i.remind && i.remind.slice(0, 10) === s && i.due !== s);
+  const remOnly = live().filter((i) => calVis(i) && i.remind && i.remind.slice(0, 10) === s && i.due !== s);
   const timeOf = (i) => (i.remind && i.remind.slice(0, 10) === s ? i.remind.slice(11, 16) : i.time);
   const items = [...all, ...remOnly];
   const timed = items.filter((i) => timeOf(i)).map((i) => { const st = toMin(timeOf(i)); return { i, st, en: Math.max(st + 25, i.type === 'perso' ? st + 30 : endMin(i, st)) }; }).sort((a, b) => a.st - b.st);
@@ -252,7 +253,7 @@ function dayTimeline(d) {
 }
 // Événements d'un jour : avec heure (colonnes si chevauchement), toute la journée, rappels sans heure
 function dayEvents(s) {
-  const items = [...onDay(s), ...live().filter((i) => i.remind && i.remind.slice(0, 10) === s && i.due !== s)];
+  const items = [...onDay(s), ...live().filter((i) => calVis(i) && i.remind && i.remind.slice(0, 10) === s && i.due !== s)];
   const timeOf = (i) => (i.remind && i.remind.slice(0, 10) === s ? i.remind.slice(11, 16) : i.time);
   const timed = items.filter((i) => timeOf(i)).map((i) => { const st = toMin(timeOf(i)); return { i, st, t: timeOf(i), en: Math.max(st + 25, i.type === 'perso' ? st + 30 : endMin(i, st)) }; }).sort((a, b) => a.st - b.st);
   const lanes = [];
@@ -363,23 +364,88 @@ setInterval(() => { loadNews(); loadSports(); }, 30 * 60 * 1000);
 
 // ---------- Tâches perso ----------
 function viewPerso() {
-  const t = today(), tS = ymd(t), end = addDays(monday(t), 6);
-  const all = live().filter((i) => i.type === 'perso');
-  const open = all.filter((i) => !i.done);
-  const groups = [
-    ['⏰ En retard', open.filter((i) => i.due && i.due < tS)],
-    ["☀️ Aujourd'hui", open.filter((i) => i.due === tS)],
-    ['📅 Cette semaine', open.filter((i) => i.due && i.due > tS && parse(i.due) <= end)],
-    ['🔭 Plus tard', open.filter((i) => i.due && parse(i.due) > end)],
-    ['🗂️ Sans date', open.filter((i) => !i.due)],
+  const t = today(), tS = ymd(t), v = ui.rview || 'today';
+  const all = live().filter((i) => i.type === 'perso'), open = all.filter((i) => !i.done);
+  const smart = [
+    ['today', "Aujourd'hui", '📅', '#007aff', open.filter((i) => i.due && i.due <= tS)],
+    ['sched', 'Programmés', '🗓️', '#ff3b30', open.filter((i) => i.due)],
+    ['all', 'Tous', '🗂️', '#3a3a3c', open],
+    ['flag', 'Avec drapeau', '🚩', '#ff9500', open.filter((i) => i.flag)],
+    ['done', 'Terminés', '✓', '#8e8e93', all.filter((i) => i.done)],
   ];
-  if (ui.showDone) groups.push(['✓ Terminées', all.filter((i) => i.done).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)).slice(0, 30)]);
-  let h = hello('Tâches perso', `${open.length} à faire · rappels et récurrence`);
-  h += `<div class="filters"><button class="on" data-act="addPerso">+ Nouvelle tâche</button><button data-act="notifOn">🔔 Activer les rappels</button>
-    <button data-act="toggleDone" class="${ui.showDone ? 'on' : ''}" style="margin-left:auto">${ui.showDone ? '✓ ' : ''}terminées</button></div>`;
-  for (const [g, l] of groups) if (l.length) h += `<h2>${g} <small>${l.length}</small></h2><div class="list">${l.sort(byDue).map((i) => itemRow(i)).join('')}</div>`;
-  if (!open.length && !ui.showDone) h += '<div class="panel"><p>Aucune tâche. Ajoute tes courses, paiements, rendez-vous… avec un rappel ou une récurrence.</p></div>';
-  return h;
+  const ls = lists();
+  let side = `<div class="rtiles">${smart.map(([k, n, e, c, l]) => `<button class="rtile ${v === k ? 'on' : ''}" data-rview="${k}" style="--c:${c}"><i>${e}</i><b>${k === 'done' ? '' : l.length}</b><span>${n}</span></button>`).join('')}</div>
+    <div class="rlh">Mes listes</div><div class="rlists">${ls.map((l) => `<button class="rlist ${v === 'list:' + l.id ? 'on' : ''}" data-rview="list:${l.id}" style="--c:${l.color}"><i></i><span>${esc(l.name)}</span><b>${open.filter((i) => (i.list || 'perso') === l.id).length}</b></button>`).join('')}</div>
+    <button class="radl" data-act="addList">＋ Ajouter une liste</button>
+    <button class="radl" data-act="notifOn">🔔 Activer les notifications</button>`;
+  const row = (i, showList) => {
+    const late = i.due && !i.done && i.due < tS, l = listOf(i);
+    const when = i.due ? (i.due === tS ? "Aujourd'hui" : i.due === ymd(addDays(t, 1)) ? 'Demain' : i.due === ymd(addDays(t, -1)) ? 'Hier' : fmtLong(parse(i.due))) + (i.time ? ', ' + i.time.replace(':', ' h ').replace(' h 00', ' h') : '') : '';
+    const meta = [when && `<span class="${late ? 'late' : ''}">${esc(when)}</span>`, i.recur && i.recur !== 'none' ? '🔁' : '', alertTime(i) ? '⏰' : '', showList ? `<span style="color:${l.color}">${esc(l.name)}</span>` : ''].filter(Boolean).join(' · ');
+    return `<div class="rrow ${i.done ? 'done' : ''}" style="--c:${l.color}" data-edit="${i.id}"><button class="rck" data-toggle="${i.id}" aria-label="Terminé"></button>
+      <div class="rb"><div class="rt">${i.prio ? `<em>${'!'.repeat(i.prio)}</em> ` : ''}${esc(i.title)}</div>${i.notes ? `<div class="rn">${esc(i.notes.split('\n')[0])}</div>` : ''}${meta ? `<div class="rm">${meta}</div>` : ''}</div>${i.flag ? '<span class="rf">🚩</span>' : ''}</div>`;
+  };
+  let title, color, body = '', addList = 'perso', addDue = '';
+  const sm = smart.find((x) => x[0] === v);
+  if (sm) {
+    [, title, , color] = sm; const l = sm[4];
+    if (v === 'sched') {
+      const late = l.filter((i) => i.due < tS), byDay = {};
+      l.filter((i) => i.due >= tS).sort(byDue).forEach((i) => (byDay[i.due] = byDay[i.due] || []).push(i));
+      if (late.length) body += `<div class="rgh late">En retard</div>${late.sort(byDue).map((i) => row(i, true)).join('')}`;
+      for (const [d, li] of Object.entries(byDay)) body += `<div class="rgh">${d === tS ? "Aujourd'hui" : esc(fmtLong(parse(d)))}</div>${li.map((i) => row(i, true)).join('')}`;
+    } else if (v === 'all') {
+      for (const ll of ls) { const li = l.filter((i) => (i.list || 'perso') === ll.id); if (li.length) body += `<div class="rgh" style="color:${ll.color}">${esc(ll.name)}</div>${li.sort(byDue).map((i) => row(i)).join('')}`; }
+    } else if (v === 'done') body = l.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)).slice(0, 60).map((i) => row(i, true)).join('');
+    else body = l.sort(byDue).map((i) => row(i, true)).join('');
+    if (v === 'today') addDue = tS;
+  } else {
+    const l = ls.find((x) => 'list:' + x.id === v) || ls[0]; title = l.name; color = l.color; addList = l.id;
+    const li = all.filter((i) => (i.list || 'perso') === l.id);
+    body = li.filter((i) => !i.done).sort(byDue).map((i) => row(i)).join('');
+    const nd = li.filter((i) => i.done).length;
+    if (nd) body += `<button class="rshow" data-act="toggleDone">${ui.showDone ? 'Masquer' : 'Afficher'} les terminés (${nd})</button>` + (ui.showDone ? li.filter((i) => i.done).map((i) => row(i)).join('') : '');
+  }
+  const cnt = sm ? sm[4].length : all.filter((i) => !i.done && (i.list || 'perso') === addList).length;
+  const main = `<div class="rhead" style="--c:${color}"><h1>${esc(title)}</h1><b>${cnt}</b>${!sm ? `<button class="rmore" data-act="editList" data-id="${addList}" title="Modifier la liste">⋯</button>` : ''}</div>
+    <div class="rbody">${body || '<div class="rempty">Aucun rappel</div>'}
+    ${v !== 'done' ? `<div class="rrow radd" style="--c:${color}"><span class="rck"></span><input id="raddIn" data-list="${addList}" data-due="${addDue}" placeholder="Nouveau rappel" autocomplete="off"></div>` : ''}</div>`;
+  return `<div class="rapp"><aside class="rside">${side}</aside><section class="rmain">${main}</section></div>`;
+}
+
+// Ajout rapide (Entrée) et gestion des listes
+document.addEventListener('keydown', (e) => {
+  const inp = e.target.closest && e.target.closest('#raddIn');
+  if (!inp || e.key !== 'Enter' || !inp.value.trim()) return;
+  e.preventDefault();
+  upsertItem({ id: uid(), type: 'perso', title: inp.value.trim(), courseId: null, list: inp.dataset.list || 'perso', due: inp.dataset.due || '', time: '', notes: '', done: false, recur: 'none', alert: '' });
+  touch(); setTimeout(() => document.getElementById('raddIn')?.focus(), 30);
+});
+const LIST_COLORS = ['#ff3b30', '#ff9500', '#ffcc00', '#34c759', '#007aff', '#5856d6', '#af52de', '#a2845e', '#8e8e93'];
+function openList(id) {
+  const dlg = $('#dlg'), form = $('#dlgForm'), ex = id && lists().find((x) => x.id === id);
+  const l = ex ? { ...ex } : { id: uid(), name: '', color: LIST_COLORS[lists().length % LIST_COLORS.length] };
+  form.innerHTML = `<h3>${ex ? 'Modifier la liste' : 'Nouvelle liste'}</h3>
+    <div class="fgrid"><div class="f wide"><label>Nom</label><input name="name" required value="${esc(l.name)}" placeholder="Épicerie, Travail, Maison…"></div>
+    <div class="f wide"><label>Couleur</label><div class="lcols">${LIST_COLORS.map((c) => `<label style="--c:${c}"><input type="radio" name="color" value="${c}" ${c === l.color ? 'checked' : ''}><i></i></label>`).join('')}<input type="color" name="color2" value="${esc(l.color)}" title="Autre couleur"></div></div></div>
+    <p style="font-size:12px;color:var(--mut);margin:8px 0 0">Chaque liste est aussi un calendrier (à cocher dans Calendrier).</p>
+    <div class="btns">${ex && id !== 'perso' ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span><button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn">Enregistrer</button></div>`;
+  form.onchange = (e) => { if (e.target.name === 'color2') form.querySelectorAll('[name=color]').forEach((r) => (r.checked = false)); };
+  form.onsubmit = (e) => {
+    e.preventDefault(); const f = new FormData(form);
+    l.name = (f.get('name') || '').trim(); l.color = f.get('color') || f.get('color2') || l.color;
+    const all = lists().filter((x) => x.id !== l.id); data.settings = { ...data.settings, lists: [...all, l].sort((a, b) => (a.id === 'perso' ? -1 : b.id === 'perso' ? 1 : 0)), updatedAt: now() };
+    ui.rview = 'list:' + l.id; dlg.close(); touch();
+  };
+  form.onclick = (e) => {
+    const a = e.target.dataset.act;
+    if (a === 'cancel') dlg.close();
+    if (a === 'del' && confirm('Supprimer la liste ? Ses rappels vont dans « Rappels ».')) {
+      data.items.forEach((i) => { if (i.list === l.id) { i.list = 'perso'; i.updatedAt = now(); } });
+      data.settings = { ...data.settings, lists: lists().filter((x) => x.id !== l.id), updatedAt: now() }; ui.rview = 'today'; dlg.close(); touch();
+    }
+  };
+  dlg.showModal();
 }
 
 // ---------- Notes : seuil de passage propre à chaque cours ----------
@@ -511,8 +577,9 @@ function checkReminders() {
   const seen = load('hubuni.notified') || {}, nowMs = Date.now();
   let changed = false;
   for (const i of data.items) {
-    if (i.deleted || i.done || !i.remind || seen[i.id] === i.remind) continue;
-    if (new Date(i.remind).getTime() <= nowMs) { notify('⏰ ' + i.title, persoLabel(i)); seen[i.id] = i.remind; changed = true; }
+    const at = alertTime(i);
+    if (i.deleted || i.done || !at || seen[i.id] === at) continue;
+    if (new Date(at).getTime() <= nowMs && nowMs - new Date(at).getTime() < 3 * 864e5) { notify('⏰ ' + i.title, [course(i.courseId)?.code, i.due && rel(i).txt, i.time].filter(Boolean).join(' · ')); seen[i.id] = at; changed = true; }
   }
   if (changed) localStorage.setItem('hubuni.notified', JSON.stringify(seen));
   const nb = document.getElementById('nb'); if (nb) { const n = alerts().length; nb.textContent = n || ''; nb.hidden = !n; }
@@ -572,6 +639,8 @@ function openSearch() {
 
 // Actions propres à ces vues (appelé par le gestionnaire de clics d'app.js)
 function extraClick(t, d) {
+  if (d.rview) { ui.rview = d.rview; render(); return true; }
+  if (d.calhide) { ui.calHide = { ...(ui.calHide || {}), [d.calhide]: !(ui.calHide || {})[d.calhide] }; saveUi(); render(); return true; }
   if (d.loadf) { ui.loadF = d.loadf; render(); return true; }
   if (d.loadoff) { ui.loadOff = (ui.loadOff || 0) + Number(d.loadoff); render(); return true; }
   if (d.lwk !== undefined) { ui.wk = Number(d.lwk); ui.dash = 'semaine'; render(); return true; }

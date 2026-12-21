@@ -38,7 +38,7 @@ const ICONS = {
   reglages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>',
 };
 // [clé, libellé, émoji, libellé court iPhone (si dans la barre du bas)]
-const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Tâches perso', '✅'], ['notes', 'Notes', '📊'], ['jeux', 'Défis du jour', '🧩'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
+const TABS = [['accueil', 'Tableau de bord', '🏠', 'Accueil'], ['calendrier', 'Calendrier', '🗓️', 'Calendrier'], ['cours', 'Cours', '📚', 'Cours'], ['restants', 'Évaluations', '⏳', 'Évaluations'], ['perso', 'Rappels', '✅', 'Rappels'], ['notes', 'Notes', '📊'], ['jeux', 'Défis du jour', '🧩'], ['reglages', 'Réglages', '⚙️', 'Réglages']];
 
 // ---------- État ----------
 let data = load(LS_DATA) || DEFAULT_DATA();
@@ -57,7 +57,7 @@ ui.sel = null; ui.courseId = null;
 function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
 function saveLocal() { localStorage.setItem(LS_DATA, JSON.stringify(data)); }
 function saveCfg() { localStorage.setItem(LS_CFG, JSON.stringify(cfg)); }
-function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter, session: ui.session, dash: ui.dash, loadF: ui.loadF, newsTab: ui.newsTab })); }
+function saveUi() { localStorage.setItem(LS_UI, JSON.stringify({ tab: ui.tab, cal: ui.cal, filter: ui.filter, session: ui.session, dash: ui.dash, loadF: ui.loadF, rview: ui.rview, calHide: ui.calHide, newsTab: ui.newsTab })); }
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const now = () => Date.now();
 const $ = (s) => document.querySelector(s);
@@ -122,12 +122,29 @@ const activeCourses = () => allCourses().filter(inSess);
 const course = (id) => data.courses.find((c) => c.id === id && !c.deleted);
 // Éléments visibles : tâches perso toujours, livrables seulement si leur cours est dans la session choisie
 const live = () => data.items.filter((i) => !i.deleted && (!i.courseId || !course(i.courseId) || inSess(course(i.courseId))));
-const colorOf = (i) => (course(i.courseId) || {}).color || '#8b95a7';
+// Listes (Rappels) = calendriers perso, façon Apple
+const DEF_LIST = { id: 'perso', name: 'Rappels', color: '#ff9500' };
+const lists = () => { const l = data.settings.lists || []; return l.some((x) => x.id === 'perso') ? l : [DEF_LIST, ...l]; };
+const listOf = (i) => lists().find((x) => x.id === (i.list || 'perso')) || DEF_LIST;
+const colorOf = (i) => (course(i.courseId) || {}).color || (i.type === 'perso' || !i.courseId ? listOf(i).color : '') || '#8b95a7';
+// Alertes : minutes avant l'échéance ('' = aucune, 'custom' = date précise dans remind)
+const ALERTS = { '': 'Aucune', 0: "À l'heure", 5: '5 min avant', 15: '15 min avant', 30: '30 min avant', 60: '1 h avant', 120: '2 h avant', 1440: '1 jour avant', 2880: '2 jours avant', 10080: '1 semaine avant', custom: 'Date précise…' };
+function alertTime(i) {
+  if (i.alert === 'custom' || i.alert === undefined || i.alert === null || i.alert === '') return i.alert === '' ? null : i.remind || null;
+  if (!i.due) return null;
+  const [h, m] = (i.time || '09:00').split(':').map(Number), d = parse(i.due);
+  d.setHours(h, m - Number(i.alert), 0, 0);
+  return `${ymd(d)}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+// Calendriers masqués (vue Calendrier)
+let calF = false;
+const calKey = (i) => (i.courseId && course(i.courseId) ? i.courseId : 'list:' + (i.list || 'perso'));
+const calVis = (i) => !calF || !(ui.calHide || {})[calKey(i)];
 // Évaluations = remises et examens (pas les séances/lectures, devoirs libres ni tâches perso)
 const EVAL_TYPES = ['remise', 'examen'];
 const isEval = (i) => EVAL_TYPES.includes(i.type);
 const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '99').localeCompare(b.time || '99');
-const onDay = (s) => live().filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
+const onDay = (s) => live().filter((i) => i.due === s && calVis(i)).sort((a, b) => a.done - b.done || byDue(a, b));
 
 function touch() { saveLocal(); render(); scheduleSync(); }
 
@@ -198,6 +215,7 @@ function viewCalendrier() {
 
   const seg = `<div class="aseg">${[['jour', 'Jour'], ['semaine', 'Semaine'], ['mois', 'Mois']].map(([m, n]) => `<button data-cal="${m}" class="${ui.cal === m ? 'on' : ''}">${n}</button>`).join('')}</div>`;
   let label, body;
+  calF = true;
   const ML = (x) => `<b>${MONTHS_L[x.getMonth()].replace(/^./, (c) => c.toUpperCase())}</b> ${x.getFullYear()}`;
   if (ui.cal === 'mois') {
     label = ML(d) + `<small>${sub}</small>`;
@@ -211,7 +229,10 @@ function viewCalendrier() {
     body = dayTimeline(d);
   }
   const nav = `<div class="anav"><button data-nav="-1" aria-label="Précédent">‹</button><button data-nav="0" class="atoday">Aujourd'hui</button><button data-nav="1" aria-label="Suivant">›</button></div>`;
-  const bar = `<div class="abar"><div class="alab">${label}</div>${seg}${nav}</div>`;
+  calF = false;
+  const cals = [...activeCourses().map((c) => [c.id, c.code, c.color]), ...lists().map((l) => ['list:' + l.id, l.name, l.color])];
+  const chips = `<div class="acals">${cals.map(([k, n, c]) => `<button data-calhide="${esc(k)}" class="${(ui.calHide || {})[k] ? '' : 'on'}" style="--c:${c}"><i></i>${esc(n)}</button>`).join('')}</div>`;
+  const bar = `<div class="abar"><div class="alab">${label}</div>${seg}${nav}</div>${chips}`;
   h += ui.cal !== 'mois' ? `<div class="acal">${bar}${body}</div>` : `<div class="calwrap"><div class="acal">${bar}${body}</div><div class="stack calside">${eventsBox(d)}${todoBox()}${datesBox()}</div></div>`;
   return h;
 }
@@ -471,23 +492,28 @@ function openItem(id, preset = {}) {
     <div class="fgrid">
     <div class="f wide"><label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…"></div>
     <div class="f"><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, ic(k) + ' ' + v.label])), it.type)}</select></div>
-    <div class="f"><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div>
+    <div class="f"><label>Cours ou liste</label><select name="courseId" class="csel" style="--c:${colorOf(it)}">${courseOptions(it.courseId || '', 'x', it)}</select></div>
     <div class="f"><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
     <div class="f"><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div>
     <div class="f evalOnly"><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
     ${it.type !== 'perso' ? `<div class="f evalOnly"><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}
     <div class="f"><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div>
-    <div class="f"><label>Rappel</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
+    <div class="f"><label>Alerte</label><select name="alert">${Object.entries(ALERTS).map(([k, l]) => `<option value="${k}" ${String(it.alert ?? (it.remind ? 'custom' : it.type === 'perso' && it.time ? '0' : '')) === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+    <div class="f fcustom"><label>Date de l'alerte</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
+    <div class="f fflag"><label>Drapeau · priorité</label><div class="fprio"><label class="flagck"><input type="checkbox" name="flag" ${it.flag ? 'checked' : ''}> 🚩</label><select name="prio">${['Aucune', '! Basse', '!! Moyenne', '!!! Haute'].map((l, k) => `<option value="${k}" ${Number(it.prio || 0) === k ? 'selected' : ''}>${l}</option>`).join('')}</select></div></div>
     <div class="f wide"><label>Notes</label><textarea name="notes" rows="2">${esc(it.notes)}</textarea></div>
     </div>
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn" value="ok">Enregistrer</button></div>`;
-  form.onchange = (e) => { if (e.target.name === 'courseId') e.target.style.setProperty('--c', (course(e.target.value) || {}).color || '#8b95a7'); };
+  form.onchange = (e) => { if (e.target.name === 'courseId') e.target.style.setProperty('--c', e.target.value.startsWith('list:') ? listOf({ list: e.target.value.slice(5) }).color : (course(e.target.value) || {}).color || '#8b95a7'); };
   form.onsubmit = (e) => {
     e.preventDefault();
     const f = new FormData(form);
-    for (const k of ['title', 'type', 'courseId', 'due', 'time', 'notes', 'recur', 'remind']) it[k] = (f.get(k) || '').trim();
+    for (const k of ['title', 'type', 'courseId', 'due', 'time', 'notes', 'recur', 'remind', 'alert']) it[k] = (f.get(k) || '').trim();
+    if (it.alert !== 'custom') it.remind = '';
+    it.flag = f.get('flag') === 'on'; it.prio = Number(f.get('prio') || 0);
+    if (it.courseId.startsWith('list:')) { it.list = it.courseId.slice(5); it.courseId = ''; }
     if (f.has('grade')) it.grade = f.get('grade') === '' ? '' : Number(f.get('grade'));
     it.weight = f.get('weight') ? Number(f.get('weight')) : '';
     if (!it.courseId) it.courseId = null;
@@ -550,7 +576,7 @@ function bindEvents() {
     const dlg = $('#dlg');
     if (e.target.closest('.swatch')) return;
     if (e.target.closest('select,input:not([type=checkbox])')) return;
-    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-wk],[data-loadf],[data-loadoff],[data-lwk],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab],[data-game],[data-qa],[data-key],[data-cw],[data-cwgo]');
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-rview],[data-calhide],[data-wk],[data-loadf],[data-loadoff],[data-lwk],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab],[data-game],[data-qa],[data-key],[data-cw],[data-cwgo]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
     if (gameClick(t, d)) { e.preventDefault(); return; }
@@ -569,7 +595,9 @@ function bindEvents() {
       case 'toggleDone': ui.showDone = !ui.showDone; return render();
       case 'addCourse': return openCourse();
       case 'editCourse': return openCourse(d.id);
-      case 'addPerso': return openItem(null, { type: 'perso', courseId: '', due: ymd(today()) });
+      case 'addPerso': return openItem(null, { type: 'perso', courseId: '', list: (ui.rview || '').startsWith('list:') ? ui.rview.slice(5) : 'perso', due: ymd(today()), alert: '' });
+      case 'addList': return openList();
+      case 'editList': return openList(d.id);
       case 'feedSeen': localStorage.setItem('hubuni.feedSeen', String(Date.now())); return render();
       case 'saveCfg':
         cfg = { owner: $('#cOwner').value.trim(), repo: $('#cRepo').value.trim(), token: $('#cToken').value.trim() };
@@ -743,7 +771,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '37';
+const APP_VERSION = '38';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
