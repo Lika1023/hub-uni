@@ -453,10 +453,10 @@ function openItem(id, preset = {}) {
     <div><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div></div>
     <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
     <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
-    <div class="row"><div><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
+    <div class="row"><div class="evalOnly"><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
     <div><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div></div>
     <div class="row"><div><label>Rappel (notification)</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
-    ${it.type !== 'perso' ? `<div><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
+    ${it.type !== 'perso' ? `<div class="evalOnly"><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
     <label>Notes</label><textarea name="notes" rows="3">${esc(it.notes)}</textarea>
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
@@ -718,7 +718,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '24';
+const APP_VERSION = '25';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois

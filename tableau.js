@@ -377,7 +377,7 @@ function viewPerso() {
 const passOf = (c) => (Number(c.pass) > 0 ? Number(c.pass) : 50);
 
 function courseGrades(cid) {
-  const l = live().filter((i) => i.courseId === cid && i.type !== 'perso' && Number(i.weight) > 0).sort(byDue);
+  const l = live().filter((i) => i.courseId === cid && isEval(i) && Number(i.weight) > 0).sort(byDue);
   const sum = l.reduce((a, i) => a + Number(i.weight), 0), base = sum ? Math.max(sum, 100) : 0; // pondérations manquantes = reste à venir
   const g = l.filter((i) => i.grade !== undefined && i.grade !== null && i.grade !== '');
   const wDone = g.reduce((a, i) => a + Number(i.weight), 0);
@@ -406,7 +406,7 @@ function viewNotes() {
     <div class="kpi blue"><div class="kic">✏️</div><b>${rows.reduce((a, r) => a + r.g.l.filter((i) => i.grade !== undefined && i.grade !== '' && i.grade !== null).length, 0)}</b><small>Notes entrées</small><em>sur ${rows.reduce((a, r) => a + r.g.l.length, 0)} évaluations</em></div></div>`;
   h += '<div class="ngrid">';
   for (const { c, g, p } of rows) {
-    const all = live().filter((i) => i.courseId === c.id && i.type !== 'perso').sort(byDue);
+    const all = live().filter((i) => i.courseId === c.id && isEval(i)).sort(byDue);
     h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
       <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : Math.round(g.avg) + '%'}</span></div></header>
       <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `Moyenne actuelle <b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué`}</p>

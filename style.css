@@ -656,3 +656,6 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 @media (min-width:900px){ .kanban{grid-auto-columns:minmax(200px,1fr);gap:10px} }
 .kbody .item .t{font-size:12.5px;line-height:1.25}
 .kbody .item .meta{margin-top:1px}
+/* Pondération et note : seulement pour une remise ou un examen */
+#dlgForm .evalOnly{display:none}
+#dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .evalOnly{display:block}
