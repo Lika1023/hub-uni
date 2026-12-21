@@ -659,3 +659,19 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
 /* Pondération et note : seulement pour une remise ou un examen */
 #dlgForm .evalOnly{display:none}
 #dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .evalOnly{display:block}
+/* Progression des évaluations (v26) */
+.kprog{height:8px;border-radius:99px;background:#e3e9f8;overflow:hidden;margin:-8px 0 14px;max-width:420px}
+.kprog i{display:block;height:100%;background:linear-gradient(90deg,#5b86ff,#3f6ae8);border-radius:99px;transition:width .3s}
+.kbar{height:5px;border-radius:99px;background:color-mix(in srgb,var(--c) 15%,#fff);overflow:hidden;margin:0 4px 8px}
+.kbar i{display:block;height:100%;background:var(--c);border-radius:99px}
+.kcount{font-size:12px}
+@media (min-width:900px){
+  /* Barre latérale : défile si l'écran est trop petit */
+  .side{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+  .side .sp{min-height:12px}
+  /* Boutons du haut : une rangée à part, ils ne cachent plus le contenu */
+  .top{position:static;padding:14px 34px 0}
+  .top .topl{display:none}
+  #view{padding-top:0}
+  .hello{padding-right:0}
+}

@@ -335,7 +335,9 @@ function viewRestants() {
   if (!EVAL_TYPES.includes(ui.filter)) ui.filter = 'tout';
   const all = live().filter((i) => EVAL_TYPES.includes(i.type) && (ui.filter === 'tout' || i.type === ui.filter));
   const open = all.filter((i) => !i.done);
-  let h = hello('Évaluations', `${open.length} à faire · ${all.length - open.length} terminée${all.length - open.length > 1 ? 's' : ''}`);
+  const nd = all.length - open.length, pc = all.length ? Math.round((nd / all.length) * 100) : 0;
+  let h = hello('Évaluations', `${nd}/${all.length} terminées (${pc} %) · ${open.length} à faire`);
+  h += `<div class="kprog"><i style="width:${pc}%"></i></div>`;
   h += '<div class="filters">' + ['tout', ...EVAL_TYPES].map((f) =>
     `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('')
     + `<button data-act="toggleDone" class="${ui.showDone ? 'on' : ''}" style="margin-left:auto">${ui.showDone ? '✓ ' : ''}terminées</button></div>`;
@@ -345,7 +347,8 @@ function viewRestants() {
     const show = l.filter((i) => ui.showDone || !i.done).sort((a, b) => a.done - b.done || byDue(a, b));
     const late = l.filter((i) => !i.done && i.due && parse(i.due) < t).length;
     h += `<section class="kcol" style="--c:${c.color}"><header ${c.id ? `data-course="${c.id}"` : ''}><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
-      <span class="kcount">${l.filter((i) => !i.done).length}</span></header>
+      <span class="kcount" title="Terminées">${l.filter((i) => i.done).length}/${l.length}</span></header>
+      <div class="kbar"><i style="width:${l.length ? Math.round((l.filter((i) => i.done).length / l.length) * 100) : 0}%"></i></div>
       ${late ? `<div class="klate">⏰ ${late} en retard</div>` : ''}
       <div class="kbody">${show.length ? show.map((i) => itemRow(i, { hideCourse: true })).join('') : '<div class="empty">Rien à faire 🎉</div>'}</div></section>`;
   }
@@ -718,7 +721,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '25';
+const APP_VERSION = '26';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
