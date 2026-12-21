@@ -19,7 +19,7 @@ Menu Tampermonkey : *vérifier Brio maintenant*, *🧪 mode test (cours simulé)
 
 Tableau de bord Tampermonkey › Paramètres › Mode de configuration : **Avancé** › section **Téléchargements BETA** :
 - Mode de téléchargement : **API du navigateur** (nécessaire pour les sous-dossiers) ; accepter la permission « Téléchargements ».
-- Extensions autorisées : ajouter `pdf`, `pptx`, `ppt`, `docx`, `doc`, `xlsx`, `xls`, `zip`, `txt`, `csv`, `mp4`, `py`, `cpp`, `h`.
+- Extensions autorisées (une par ligne, avec le point) : `.pdf`, `.pptx`, `.ppt`, `.docx`, `.doc`, `.xlsx`, `.xls`, `.zip`, `.txt`, `.csv`, `.mp4`, `.py`, `.cpp`, `.h`.
 
 Dans Chrome/Edge, désactiver « Toujours demander où enregistrer les fichiers ».
 

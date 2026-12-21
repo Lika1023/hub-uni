@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.5.0
+// @version      1.5.1
 // @description  Veille Brio à chaque visite (documents, évaluations, avis) : télécharge les nouveaux fichiers par session et par cours, les envoie au Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -23,7 +23,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.5.0';
+  const VERSION = '1.5.1';
 
   // ---------- Jeton Brio ----------
   // Brio garde sa connexion dans localStorage « auth_etat » ({token, expiration}) et appelle
@@ -531,8 +531,8 @@
   function download(url, name) {
     return new Promise((res) => {
       try {
-        GM_download({ url, name, saveAs: false, conflictAction: 'overwrite', onload: () => res(true), onerror: (e) => { console.warn('[Hub Uni] téléchargement refusé', name, e); res(false); }, ontimeout: () => res(false) });
-      } catch (e) { console.warn('[Hub Uni]', e); res(false); }
+        GM_download({ url, name, saveAs: false, conflictAction: 'overwrite', onload: () => res(true), onerror: (e) => { console.warn('[Hub Uni] téléchargement refusé', name, e); res(String(e?.error || e?.details?.current || 'inconnu')); }, ontimeout: () => res('délai dépassé') });
+      } catch (e) { console.warn('[Hub Uni]', e); res(String(e.message || e)); }
     });
   }
 
@@ -552,11 +552,12 @@
       const c = courses.find((x) => x.id === f.courseId) || {};
       const path = ['Brio', c.session || 'Session', clean(c.code || 'Cours', 20), f.folder, clean(f.name, 90)].filter(Boolean).join('/');
       say && say(`Hub Uni : téléchargement ${++k}/${nf.length}…`);
-      if (await download(f.url, path)) {
+      const ok = await download(f.url, path);
+      if (ok === true) {
         seen.files[f.key] = Date.now();
         perCourse[c.code] = (perCourse[c.code] || 0) + 1;
         feed.push({ id: 'feed-f-' + f.key, kind: 'doc', courseId: c.id, title: f.title || f.name, sub: (f.folder ? f.folder + ' · ' : '') + f.name, path, at: Date.parse(f.at) || Date.now() });
-      } else failed.push(f.name);
+      } else failed.push(`${f.name} (${ok})`);
     }
     for (const n of notifs) { if (seen.notifs[n.id]) continue; seen.notifs[n.id] = 1; if (!n.old) feed.push(n.feed); }
     GM_setValue(SEEN, seen);
@@ -574,7 +575,9 @@
     if (na) lines.push(`${na} nouvel${na > 1 ? 's' : ''} avis`);
     notifyUser(lines);
     let msg = lines.length ? '📥 ' + lines.join(' · ') : `✓ Brio à jour${test ? ' (test)' : ''}, rien de nouveau`;
-    if (failed.length) msg += ` · ⚠️ ${failed.length} téléchargement(s) refusé(s) : voir réglages Tampermonkey`;
+    // Raisons Tampermonkey : not_whitelisted (extension non autorisée), not_enabled / not_permitted (mode API du navigateur), not_succeeded (réseau)
+    const why = { not_whitelisted: 'extension non autorisée', not_enabled: 'téléchargements désactivés', not_permitted: 'permission refusée', not_supported: 'non pris en charge', not_succeeded: 'échec réseau' };
+    if (failed.length) msg += ` · ⚠️ refusé : ${failed.slice(0, 3).map((x) => x.replace(/\(([a-z_]+)\)$/, (m, c) => `(${why[c] || c})`)).join(', ')}${failed.length > 3 ? '…' : ''}`;
     if (err) msg += ` · ⚠️ hub : ${err}`;
     return msg;
   }
