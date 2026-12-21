@@ -119,24 +119,30 @@ function weekBox() {
 
 // Charge des 8 prochaines semaines + alerte chevauchements
 function loadBox() {
-  const s0 = monday(today()), ev = live().filter((i) => i.type !== 'perso' && !i.done && i.due);
+  const f = ui.loadF || 'tout', off = ui.loadOff || 0, cur = ui.wk || 0;
+  const keep = (i) => f === 'eval' ? isEval(i) : f === 'faire' ? !isEval(i) : true;
+  const s0 = monday(today()), ev = live().filter((i) => !i.done && i.due && (f === 'faire' || i.type !== 'perso') && keep(i));
   const weeks = [];
-  for (let k = 0; k < 8; k++) {
+  for (let k = off; k < off + 8; k++) {
     const s = addDays(s0, 7 * k), e = addDays(s, 6);
     const l = ev.filter((i) => parse(i.due) >= s && parse(i.due) <= e);
-    weeks.push({ s, l, w: l.reduce((a, i) => a + (Number(i.weight) || 0), 0) });
+    weeks.push({ k, s, l, w: l.reduce((a, i) => a + (isEval(i) ? Number(i.weight) || 0 : 0), 0) });
   }
   const max = Math.max(1, ...weeks.map((x) => x.l.length));
   const heavy = weeks.reduce((a, x) => (x.l.length > a.l.length ? x : a), weeks[0]);
   const days = {};
-  ev.filter((i) => i.type === 'examen' || i.type === 'remise').forEach((i) => (days[i.due] = (days[i.due] || 0) + 1));
-  const clash = Object.entries(days).filter(([d, n]) => n > 1 && parse(d) >= s0).sort()[0];
+  ev.filter(isEval).forEach((i) => (days[i.due] = (days[i.due] || 0) + 1));
+  const clash = Object.entries(days).filter(([d, n]) => n > 1 && parse(d) >= weeks[0].s && parse(d) <= addDays(weeks[7].s, 6)).sort()[0];
   const lab = (x) => { const n = sessionWeek(x.s); return n ? 'S' + n : fmt(x.s).replace('.', ''); };
+  const word = f === 'faire' ? 'tâches' : f === 'eval' ? 'remises/examens' : 'éléments';
   let alert = '';
-  if (heavy.l.length >= 3) alert = `⚠️ ${sessionWeek(heavy.s) ? 'Semaine ' + sessionWeek(heavy.s) : 'Semaine du ' + fmt(heavy.s)} chargée : ${heavy.l.length} livrables${heavy.w ? ` (${heavy.w} %)` : ''}`;
+  if (heavy.l.length >= 3) alert = `⚠️ ${sessionWeek(heavy.s) ? 'Semaine ' + sessionWeek(heavy.s) : 'Semaine du ' + fmt(heavy.s)} chargée : ${heavy.l.length} ${word}${heavy.w ? ` (${heavy.w} %)` : ''}`;
   if (clash) alert += `${alert ? '<br>' : ''}⚠️ ${clash[1]} remises ou examens le ${fmt(parse(clash[0]))}`;
-  return `<div class="box load"><h2 style="margin:0 0 12px">Charge des semaines</h2>
-    <div class="lbars">${weeks.map((x, k) => `<div data-week="${ymd(x.s)}" title="${x.l.length} livrable(s)"><i class="${k === 0 ? 'now' : x.l.length >= 3 ? 'hot' : ''}" style="height:${Math.max(10, (x.l.length / max) * 100)}%"></i><span>${lab(x)}</span></div>`).join('')}</div>
+  return `<div class="box load"><div class="boxh"><h2 title="Charge des semaines">Charge</h2>
+    <div class="seg sm">${[['tout', 'Tout'], ['faire', 'À faire'], ['eval', 'Éval.']].map(([k, n]) => `<button data-loadf="${k}" class="${f === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
+    <div class="lwrap"><button class="lnav" data-loadoff="-8" aria-label="Semaines précédentes">‹</button>
+    <div class="lbars">${weeks.map((x) => `<div data-lwk="${x.k}" title="${x.l.length} ${word}"><em>${x.l.length || ''}</em><i class="${x.k === cur ? 'now' : x.l.length >= 3 ? 'hot' : ''}" style="height:${Math.max(8, (x.l.length / max) * 100)}%"></i><span>${lab(x)}</span></div>`).join('')}</div>
+    <button class="lnav" data-loadoff="8" aria-label="Semaines suivantes">›</button></div>
     <p class="lalert">${alert || '✨ Aucune semaine surchargée'}</p></div>`;
 }
 
@@ -566,6 +572,9 @@ function openSearch() {
 
 // Actions propres à ces vues (appelé par le gestionnaire de clics d'app.js)
 function extraClick(t, d) {
+  if (d.loadf) { ui.loadF = d.loadf; render(); return true; }
+  if (d.loadoff) { ui.loadOff = (ui.loadOff || 0) + Number(d.loadoff); render(); return true; }
+  if (d.lwk !== undefined) { ui.wk = Number(d.lwk); ui.dash = 'semaine'; render(); return true; }
   if (d.wk !== undefined) { ui.wk = d.wk === '0' ? 0 : (ui.wk || 0) + Number(d.wk); ui.dash = 'semaine'; render(); return true; }
   if (d.dash) { ui.dash = d.dash; if (ui.tab !== 'accueil') ui.tab = 'accueil'; render(); return true; }
   if (d.mini) { const b = ui.mini ? parse(ui.mini) : today(); ui.mini = ymd(new Date(b.getFullYear(), b.getMonth() + Number(d.mini), 1)); render(); return true; }

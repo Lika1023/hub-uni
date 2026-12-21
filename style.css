@@ -822,3 +822,13 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
   .dash3.fit .dcol,.dash3.fit .dweek,.dash3.fit .dweek .dlist{overflow:visible;min-height:0}
   .dash3.fit .dweek>.box{flex:none}
 }
+/* v32 : charge des semaines navigable + tri */
+.load .boxh{margin-bottom:8px}
+.lwrap{display:flex;align-items:flex-end;gap:4px}
+.lwrap .lbars{flex:1;min-width:0}
+.lnav{border:0;background:var(--acc2);color:var(--acc);width:22px;height:40px;border-radius:8px;font-size:16px;font-weight:800;cursor:pointer;margin-bottom:16px;flex:none}
+.lbars em{font-style:normal;font-size:10px;font-weight:800;color:var(--mut);min-height:12px}
+.dash3.fit .lbars{height:70px}
+.load .boxh{gap:6px}
+.load .boxh h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:15px}
+.load .seg button{white-space:nowrap;padding:4px 8px;font-size:11.5px}
