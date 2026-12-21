@@ -47,6 +47,8 @@ migrate();
 function migrate() {
   // Les 4 cours de départ sont ceux de l'hiver 2027
   for (const c of data.courses) if (!c.session && ['gin3220', 'bio1910', 'gif1003', 'gin3200'].includes(c.id)) c.session = 'H27';
+  // Une évaluation Brio est une remise ou un examen (les séances du plan restent des lectures)
+  for (const i of data.items) if (i.source === 'brio' && i.type === 'devoir' && !String(i.id).startsWith('brio-mod-')) i.type = 'remise';
 }
 let cfg = load(LS_CFG) || { owner: 'Lika1023', repo: 'hub-uni-data', token: '' };
 let ui = Object.assign({ tab: 'accueil', cal: 'mois', sel: null, filter: 'tout', courseId: null }, load(LS_UI) || {});
@@ -112,6 +114,9 @@ const course = (id) => data.courses.find((c) => c.id === id && !c.deleted);
 // Éléments visibles : tâches perso toujours, livrables seulement si leur cours est dans la session choisie
 const live = () => data.items.filter((i) => !i.deleted && (!i.courseId || !course(i.courseId) || inSess(course(i.courseId))));
 const colorOf = (i) => (course(i.courseId) || {}).color || '#8b95a7';
+// Évaluations = remises et examens (pas les séances/lectures, devoirs libres ni tâches perso)
+const EVAL_TYPES = ['remise', 'examen'];
+const isEval = (i) => EVAL_TYPES.includes(i.type);
 const byDue = (a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.time || '99').localeCompare(b.time || '99');
 const onDay = (s) => live().filter((i) => i.due === s).sort((a, b) => a.done - b.done || byDue(a, b));
 
@@ -146,7 +151,7 @@ function toggleDone(id) {
 
 // Progression d'un cours : part de la pondération terminée (sinon part des éléments)
 function progress(cid) {
-  const all = live().filter((i) => i.courseId === cid);
+  const all = live().filter((i) => i.courseId === cid && isEval(i));
   const w = all.reduce((s, i) => s + (Number(i.weight) || 0), 0);
   if (w > 0) return Math.round((all.filter((i) => i.done).reduce((s, i) => s + (Number(i.weight) || 0), 0) / w) * 100);
   return all.length ? Math.round((all.filter((i) => i.done).length / all.length) * 100) : 0;
@@ -159,7 +164,7 @@ function itemRow(i, opts = {}) {
   const meta = [
     c && !opts.hideCourse ? `<span class="chip" style="--c:${c.color}">${esc(c.code)}</span>` : '',
     `<span>${ic(i.type) || ''} ${TYPES[i.type]?.label || ''}</span>`,
-    i.weight ? `<span class="wpct">${esc(i.weight)} %</span>` : i.courseId && i.type !== 'perso' ? '<span class="wpct none">? %</span>' : '',
+    i.weight ? `<span class="wpct">${esc(i.weight)} %</span>` : i.courseId && isEval(i) ? '<span class="wpct none">? %</span>' : '',
     i.remind || (i.recur && i.recur !== 'none') ? `<span>${esc(persoLabel(i))}</span>` : '',
   ].join('');
   return `<div class="item ${i.done ? 'done' : ''}" style="--c:${colorOf(i)}" data-edit="${i.id}">
@@ -280,12 +285,13 @@ function viewCours() {
   const t = today();
   let left = hello('Activité des cours', `${t.getDate()} ${MONTHS_L[t.getMonth()]} ${t.getFullYear()}`);
   activeCourses().forEach((c, k) => {
-    const open = live().filter((i) => i.courseId === c.id && !i.done).sort(byDue);
+    const ev = live().filter((i) => i.courseId === c.id && isEval(i));
+    const open = ev.filter((i) => !i.done).sort(byDue);
     const p = progress(c.id);
     left += `<div class="ccard" style="--c:${c.color}" data-course="${c.id}">
       <div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${open.length}</div>
       <div><div class="name">${esc(c.name)}</div><div class="sub">${[c.prof, open[0] && 'prochain : ' + rel(open[0]).txt].filter(Boolean).map(esc).join(' · ')}</div></div>
-      <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${live().filter((i) => i.courseId === c.id && i.done).length} sur ${live().filter((i) => i.courseId === c.id).length} terminés</span><span class="go">voir →</span></div></div>`;
+      <div class="foot"><div class="ring sm" style="--p:${p};--c:${c.color}"><span>${p}%</span></div><span>${ev.length - open.length} sur ${ev.length} terminés</span><span class="go">voir →</span></div></div>`;
   });
   left += '<div class="btns" style="justify-content:flex-start"><button class="btn ghost" data-act="addCourse">+ ajouter un cours</button></div>';
 
@@ -303,38 +309,46 @@ function viewCours() {
 
 function viewCoursDetail(c) {
   if (!c) { ui.courseId = null; return viewCours(); }
-  const all = live().filter((i) => i.courseId === c.id).sort(byDue);
+  const mine = live().filter((i) => i.courseId === c.id).sort(byDue);
+  const all = mine.filter(isEval);
+  // À faire cette semaine (dimanche au samedi) : tout ce qui touche ce cours, séances comprises
+  const s = monday(today()), e = addDays(s, 6);
+  const week = mine.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e).sort((a, b) => a.done - b.done || byDue(a, b));
   let h = `<div class="btns" style="justify-content:space-between;margin:0 0 12px"><button class="btn ghost" data-act="back">‹ cours</button>
     <button class="btn ghost" data-act="editCourse" data-id="${c.id}">modifier</button></div>
     <div class="ccard" style="--c:${c.color};cursor:default"><div class="code"><label class="swatch" title="Changer la couleur"><input type="color" data-colorfor="${c.id}" value="${esc(c.color)}"></label>${esc(c.code)}</div><div class="badge">${all.filter((i) => !i.done).length}</div>
     <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(c.prof || '')}</div></div>
     <div class="foot"><div class="bar"><i style="width:${progress(c.id)}%"></i></div><span>${progress(c.id)} % de la pondération</span></div></div>`;
-  for (const [t, label] of [['examen', 'Examens'], ['devoir', 'Devoirs'], ['remise', 'Remises'], ['lecture', 'Lectures'], ['perso', 'Autres']]) {
+  h += `<h2>📌 À faire cette semaine <small>${fmt(s)} au ${fmt(e)}</small></h2>`
+    + (week.length ? `<div class="list">${week.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>` : '<div class="panel"><p>Rien cette semaine pour ce cours 🌿</p></div>');
+  for (const [t, label] of [['examen', 'Examens'], ['remise', 'Remises']]) {
     const l = all.filter((i) => i.type === t);
     if (l.length) h += `<h2>${ic(t)} ${label}</h2><div class="list">${l.map((i) => itemRow(i, { hideCourse: true })).join('')}</div>`;
   }
-  if (!all.length) h += '<div class="panel"><p>Aucun livrable pour ce cours.</p></div>';
+  if (!all.length) h += '<div class="panel"><p>Aucune remise ni examen pour ce cours.</p></div>';
   return h;
 }
 
 // ---------- Vue Évaluations : une colonne par cours ----------
 function viewRestants() {
   const t = today();
-  const all = live().filter((i) => ui.filter === 'tout' || i.type === ui.filter);
+  if (!EVAL_TYPES.includes(ui.filter)) ui.filter = 'tout';
+  const all = live().filter((i) => EVAL_TYPES.includes(i.type) && (ui.filter === 'tout' || i.type === ui.filter));
   const open = all.filter((i) => !i.done);
-  let h = hello('Évaluations', `${open.length} à faire · ${all.length - open.length} terminée${all.length - open.length > 1 ? 's' : ''}`);
-  h += '<div class="filters">' + ['tout', ...Object.keys(TYPES)].map((f) =>
+  const nd = all.length - open.length, pc = all.length ? Math.round((nd / all.length) * 100) : 0;
+  let h = hello('Évaluations', `${nd}/${all.length} terminées (${pc} %) · ${open.length} à faire`);
+  h += `<div class="kprog"><i style="width:${pc}%"></i></div>`;
+  h += '<div class="filters">' + ['tout', ...EVAL_TYPES].map((f) =>
     `<button data-filter="${f}" class="${ui.filter === f ? 'on' : ''}">${f === 'tout' ? 'Tout' : ic(f) + ' ' + TYPES[f].label}</button>`).join('')
     + `<button data-act="toggleDone" class="${ui.showDone ? 'on' : ''}" style="margin-left:auto">${ui.showDone ? '✓ ' : ''}terminées</button></div>`;
   const cols = activeCourses().map((c) => ({ c, l: all.filter((i) => i.courseId === c.id) }));
-  const perso = all.filter((i) => !i.courseId);
-  if (perso.length) cols.push({ c: { id: '', code: 'Perso', name: 'Tâches personnelles', color: '#8b95a7' }, l: perso });
   h += '<div class="kanban">';
   for (const { c, l } of cols) {
     const show = l.filter((i) => ui.showDone || !i.done).sort((a, b) => a.done - b.done || byDue(a, b));
     const late = l.filter((i) => !i.done && i.due && parse(i.due) < t).length;
     h += `<section class="kcol" style="--c:${c.color}"><header ${c.id ? `data-course="${c.id}"` : ''}><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
-      <span class="kcount">${l.filter((i) => !i.done).length}</span></header>
+      <span class="kcount" title="Terminées">${l.filter((i) => i.done).length}/${l.length}</span></header>
+      <div class="kbar"><i style="width:${l.length ? Math.round((l.filter((i) => i.done).length / l.length) * 100) : 0}%"></i></div>
       ${late ? `<div class="klate">⏰ ${late} en retard</div>` : ''}
       <div class="kbody">${show.length ? show.map((i) => itemRow(i, { hideCourse: true })).join('') : '<div class="empty">Rien à faire 🎉</div>'}</div></section>`;
   }
@@ -442,10 +456,10 @@ function openItem(id, preset = {}) {
     <div><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div></div>
     <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
     <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
-    <div class="row"><div><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
+    <div class="row"><div class="evalOnly"><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
     <div><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div></div>
     <div class="row"><div><label>Rappel (notification)</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
-    ${it.type !== 'perso' ? `<div><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
+    ${it.type !== 'perso' ? `<div class="evalOnly"><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
     <label>Notes</label><textarea name="notes" rows="3">${esc(it.notes)}</textarea>
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
@@ -707,7 +721,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '22';
+const APP_VERSION = '26';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois

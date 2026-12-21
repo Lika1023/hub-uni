@@ -152,7 +152,7 @@ function courseGrid() {
   const t = today(), cs = activeCourses();
   if (!cs.length) return '<div class="panel"><p>Aucun cours dans cette session.</p></div>';
   return `<div class="cgrid">${cs.map((c) => {
-    const all = live().filter((i) => i.courseId === c.id), done = all.filter((i) => i.done).length;
+    const all = live().filter((i) => i.courseId === c.id && isEval(i)), done = all.filter((i) => i.done).length;
     const ex = all.filter((i) => !i.done && i.type === 'examen' && i.due && parse(i.due) >= t).sort(byDue)[0];
     const nx = all.filter((i) => !i.done && i.due && parse(i.due) >= t).sort(byDue)[0];
     const extra = ex ? `examen dans ${diffDays(parse(ex.due), t)} j` : nx ? `${nx.title.slice(0, 18)} ${rel(nx).txt}` : '';
@@ -377,7 +377,7 @@ function viewPerso() {
 const passOf = (c) => (Number(c.pass) > 0 ? Number(c.pass) : 50);
 
 function courseGrades(cid) {
-  const l = live().filter((i) => i.courseId === cid && i.type !== 'perso' && Number(i.weight) > 0).sort(byDue);
+  const l = live().filter((i) => i.courseId === cid && isEval(i) && Number(i.weight) > 0).sort(byDue);
   const sum = l.reduce((a, i) => a + Number(i.weight), 0), base = sum ? Math.max(sum, 100) : 0; // pondérations manquantes = reste à venir
   const g = l.filter((i) => i.grade !== undefined && i.grade !== null && i.grade !== '');
   const wDone = g.reduce((a, i) => a + Number(i.weight), 0);
@@ -406,7 +406,7 @@ function viewNotes() {
     <div class="kpi blue"><div class="kic">✏️</div><b>${rows.reduce((a, r) => a + r.g.l.filter((i) => i.grade !== undefined && i.grade !== '' && i.grade !== null).length, 0)}</b><small>Notes entrées</small><em>sur ${rows.reduce((a, r) => a + r.g.l.length, 0)} évaluations</em></div></div>`;
   h += '<div class="ngrid">';
   for (const { c, g, p } of rows) {
-    const all = live().filter((i) => i.courseId === c.id && i.type !== 'perso').sort(byDue);
+    const all = live().filter((i) => i.courseId === c.id && isEval(i)).sort(byDue);
     h += `<section class="ncard" style="--c:${c.color}"><header><div><b>${esc(c.code)}</b><small>${esc(c.name)}</small></div>
       <div class="ring" style="--p:${g.avg === null ? 0 : Math.round(g.avg)};--c:${c.color}"><span>${g.avg === null ? '·' : Math.round(g.avg) + '%'}</span></div></header>
       <p class="nsum">${g.avg === null ? 'Aucune note encore.' : `Moyenne actuelle <b>${g.avg.toFixed(1)} %</b> sur ${g.wDone} % évalué`}</p>
@@ -435,9 +435,10 @@ function logStudy(min) {
   saveLocal(); scheduleSync();
 }
 function pomoLeft() { return pomo.running ? Math.max(0, Math.round((pomo.endAt - Date.now()) / 1000)) : pomo.left; }
+const HOURGLASS = '<svg viewBox="0 0 24 24" fill="none" stroke="#4f7cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Sablier"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 4 5 6 5 9s-5 5-5 9M17 3c0 4-5 6-5 9s5 5 5 9" /><path d="M9.5 18.5c1-1.2 4-1.2 5 0V21h-5z" fill="#4f7cff" stroke="none"/><path d="M9 6.5h6c-.6 1.4-2 2.4-3 3.2-1-.8-2.4-1.8-3-3.2z" fill="#a9bfff" stroke="none"/></svg>';
 function pomoHtml() {
   const l = pomoLeft(), c = course(pomo.courseId), wk = studyWeek(pomo.courseId);
-  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? '🍅' : '☕'}</div>
+  return `<div class="pomo ${pomo.mode}" style="--c:${c ? c.color : '#4f7cff'}"><div class="ptom">${pomo.mode === 'focus' ? HOURGLASS : '☕'}</div>
     <b class="ptime">${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}</b>
     <select data-pomocourse aria-label="Cours" class="csel">${'<option value="">Tous les cours</option>' + courseOptions(pomo.courseId)}</select>
     <div class="pdur"><label>Focus<select data-pomomin="fm" ${pomo.running ? 'disabled' : ''}>${[15, 20, 25, 30, 40, 45, 50, 60, 75, 90, 120].map((m) => `<option value="${m}" ${m === pDur('focus') ? 'selected' : ''}>${m} min</option>`).join('')}</select></label>
@@ -461,7 +462,7 @@ setInterval(() => {
   const l = pomoLeft();
   document.querySelectorAll('.ptime').forEach((el) => (el.textContent = `${pomo.mode === 'focus' ? 'Focus' : 'Pause'} ${pad(Math.floor(l / 60))}:${pad(l % 60)}`));
   if (l > 0) return;
-  if (pomo.mode === 'focus') { logStudy(pDur('focus')); notify('🍅 Focus terminé', `Prends ${pDur('pause')} minutes de pause.`); pomo.mode = 'pause'; }
+  if (pomo.mode === 'focus') { logStudy(pDur('focus')); notify('⏳ Focus terminé', `Prends ${pDur('pause')} minutes de pause.`); pomo.mode = 'pause'; }
   else { notify('☕ Pause terminée', `On repart pour ${pDur('focus')} minutes ?`); pomo.mode = 'focus'; }
   pomo.running = false; pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo();
 }, 1000);

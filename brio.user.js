@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hub Uni : extracteur Brio
 // @namespace    https://lika1023.github.io/hub-uni/
-// @version      1.6.0
+// @version      1.6.1
 // @description  Veille Brio à chaque visite (documents, évaluations, avis) : télécharge les nouveaux fichiers par session et par cours, les envoie au Hub Uni et colore les cours.
 // @match        https://www.brioeducation.ca/*
 // @grant        GM_getValue
@@ -23,7 +23,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.6.0';
+  const VERSION = '1.6.1';
 
   // ---------- Jeton Brio ----------
   // Brio garde sa connexion dans localStorage « auth_etat » ({token, expiration}) et appelle
@@ -70,8 +70,7 @@
 
   function guessType(title, dateText) {
     if (/examen|intra|final|quiz|test|contr[ôo]le/i.test(title)) return 'examen';
-    if (/date limite|remise/i.test(dateText)) return 'remise';
-    return 'devoir';
+    return 'remise'; // une évaluation est une remise ou un examen
   }
 
   // ---------- Infos du cours courant ----------
@@ -705,7 +704,7 @@
       { id: 'brio-test-t1', source: 'brio', type: 'remise', title: 'Travail simulé 1', courseId: TEST.id, due: day(5), time: '23:59', weight: 15, url: '', notes: 'Évaluation simulée (mode test)' },
       { id: 'brio-test-ex', source: 'brio', type: 'examen', title: 'Examen simulé', courseId: TEST.id, due: day(12), time: '09:30', weight: 30, url: '', notes: 'De 09:30 à 11:20 · local simulé' },
     ];
-    for (let i = 2; i <= n; i++) evals.push({ id: 'brio-test-q' + i, source: 'brio', type: 'devoir', title: `Quiz simulé ${i}`, courseId: TEST.id, due: day(2 + i), time: '17:00', weight: 5, url: '', notes: 'Évaluation simulée (mode test)' });
+    for (let i = 2; i <= n; i++) evals.push({ id: 'brio-test-q' + i, source: 'brio', type: 'remise', title: `Quiz simulé ${i}`, courseId: TEST.id, due: day(2 + i), time: '17:00', weight: 5, url: '', notes: 'Évaluation simulée (mode test)' });
     const notifs = [{ id: 'test-avis-' + n, feed: { id: 'feed-test-avis-' + n, kind: 'avis', courseId: TEST.id, title: n === 1 ? 'Avis : bienvenue dans le cours simulé' : `Avis : changement de local (simulé ${n})`, sub: 'Mode test', at: Date.now() } }];
     say(`Hub Uni : test n° ${n}…`);
     // Après « retirer le cours simulé » : on le fait revenir
