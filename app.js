@@ -705,7 +705,7 @@ async function sync(manual) {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(false); });
 
 // ---------- Démarrage ----------
-const APP_VERSION = '21';
+const APP_VERSION = '22';
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   // Nouvelle version installée : on recharge une fois
