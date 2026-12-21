@@ -12,8 +12,9 @@ Aucune donnée personnelle dans ce dépôt : uniquement le code.
 - **Évaluations** : ajoutées ou mises à jour dans le hub (dates, pondérations).
 - **Avis et forums** : ajoutés au fil « Nouveautés Brio » du tableau de bord.
 - **Notification** : « 3 nouveaux documents en GIN-3220 ».
+- **Plan des semaines** : chaque séance datée de « Contenu et activités » devient une tâche 📖 du cours (« Sem. 3 · Séance 03 : … ») au jour de la séance, avec dans les notes ce qu'il faut lire, regarder et faire.
 
-Menu Tampermonkey : *vérifier Brio maintenant*, *🧪 mode test (cours simulé)*, *retirer le cours simulé*, *veille auto (activer/désactiver)*, *dernière veille*.
+Menu Tampermonkey : *vérifier Brio maintenant*, *🧪 mode test (cours simulé)*, *📖 plan des semaines d'une autre session (sans téléchargement)*, *retirer le cours simulé*, *veille auto (activer/désactiver)*, *dernière veille*.
 
 ### Réglages Tampermonkey (une fois)
 
