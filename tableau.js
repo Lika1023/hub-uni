@@ -65,9 +65,9 @@ function viewAccueil() {
   h += statsRow();
   h += `<div class="gmob">${gamesCard()}</div>`;
   const mid = `${loadBox()}${cheerBox()}<div class="pomo-slot mob"></div>
-    <h2 class="dh2">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}${newsBox()}`;
+    <h2 class="dh2">Mes cours <small>${esc(ui.session === 'all' ? 'toutes les sessions' : sessLabel(ui.session))}</small></h2>${courseGrid()}`;
   const right = `<div class="gdesk">${gamesCard()}</div>${brioBox()}${persoBox()}${miniCal()}${datesBox()}`;
-  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div>`;
+  h += `<div class="dash3 fit"><div class="dcol dweek">${weekBox()}</div><div class="dcol stack">${mid}</div><div class="dcol stack">${right}</div></div><div class="newsfull">${newsBox()}</div>`;
   return h;
 }
 
@@ -113,8 +113,8 @@ function weekBox() {
   const empty = { semaine: wk ? 'Rien à remettre cette semaine-là' : 'Rien à remettre cette semaine 🌿', restants: 'Tout est fait 🎉', examens: 'Aucun examen à venir' }[mode];
   return `<div class="box wkswipe"><div class="boxh"><h2>${title}</h2>
     <div class="seg sm">${[['semaine', 'Semaine'], ['restants', 'Restants'], ['examens', 'Examens']].map(([k, n]) => `<button data-dash="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>${nav}
-    <div class="dlist">${l.length ? l.map(dashRow).join('') : `<div class="empty">${empty}</div>`}</div>
-    ${mode !== 'semaine' || l.length > 6 ? '<a href="#" class="more" data-tab="restants">Tout voir ›</a>' : ''}</div>`;
+    <div class="dlist">${l.length ? l.slice(0, 10).map(dashRow).join('') : `<div class="empty">${empty}</div>`}</div>
+    ${mode !== 'semaine' || l.length > 10 ? `<a href="#" class="more" data-tab="restants">${l.length > 10 ? `+${l.length - 10} autres · ` : ''}Tout voir ›</a>` : ''}</div>`;
 }
 
 // Charge des 8 prochaines semaines + alerte chevauchements
@@ -308,7 +308,7 @@ function when(iso) {
   return `${day} ${pad(d.getHours())} h ${pad(d.getMinutes())}`;
 }
 const inDays = (iso) => { const d = new Date(iso); return diffDays(new Date(d.getFullYear(), d.getMonth(), d.getDate()), today()); };
-function newsList(l, n = 6) {
+function newsList(l, n = 8) {
   return l && l.length ? `<div class="news">${l.slice(0, n).map((x) => `<a class="newsi" href="${esc(x.link)}" target="_blank" rel="noopener">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy">` : ''}<div><small>${esc(x.cat || x.src || '')}${x.ts ? ' · ' + esc(ago(x.ts)) : ''}</small><b>${esc(x.title)}</b></div></a>`).join('')}</div>` : '<div class="panel"><p>Les nouvelles arrivent bientôt (mises à jour aux 2 heures).</p></div>';
 }
 const tvChips = (l, note) => (l && l.length ? `<span class="tv">📺 ${l.map(esc).join(', ')}${note ? ` <i>${note}</i>` : ''}</span>` : '');

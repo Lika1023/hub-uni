@@ -892,3 +892,6 @@ dialog form{padding:16px}
   #view .ccard .foot{margin-top:2px}
 }
 @media (min-width:900px){ #view .month .cell{min-height:max(56px,calc((100vh - 230px) / 6))!important;height:auto} }
+/* v35 : Nouvelles et sport sur toute la largeur */
+.newsfull .newsh{margin:14px 2px 8px}
+@media (min-width:900px){ .newsfull .news{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px} .newsfull .newsi{padding:7px;border-radius:12px} }
