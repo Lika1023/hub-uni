@@ -451,16 +451,18 @@ function openItem(id, preset = {}) {
   const opts = (o, v) => Object.entries(o).map(([k, l]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${l}</option>`).join('');
   const courses = { '': 'Aucun (perso)', ...Object.fromEntries(activeCourses().map((c) => [c.id, c.code + ' · ' + c.name])) };
   form.innerHTML = `<h3>${ex ? 'Modifier' : 'Ajouter'}</h3>
-    <label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…">
-    <div class="row"><div><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, ic(k) + ' ' + v.label])), it.type)}</select></div>
-    <div><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div></div>
-    <div class="row"><div><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
-    <div><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div></div>
-    <div class="row"><div class="evalOnly"><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
-    <div><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div></div>
-    <div class="row"><div><label>Rappel (notification)</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
-    ${it.type !== 'perso' ? `<div class="evalOnly"><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}</div>
-    <label>Notes</label><textarea name="notes" rows="3">${esc(it.notes)}</textarea>
+    <div class="fgrid">
+    <div class="f wide"><label>Titre</label><input name="title" required value="${esc(it.title)}" placeholder="TP2, examen intra…"></div>
+    <div class="f"><label>Type</label><select name="type">${opts(Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, ic(k) + ' ' + v.label])), it.type)}</select></div>
+    <div class="f"><label>Cours</label><select name="courseId" class="csel" style="--c:${(course(it.courseId) || {}).color || '#8b95a7'}">${courseOptions(it.courseId || '', 'Aucun (perso)')}</select></div>
+    <div class="f"><label>Date</label><input name="due" type="date" value="${esc(it.due)}"></div>
+    <div class="f"><label>Heure</label><input name="time" type="time" value="${esc(it.time)}"></div>
+    <div class="f evalOnly"><label>Pondération (%)</label><input name="weight" type="number" min="0" max="100" step="0.5" value="${esc(it.weight)}"></div>
+    ${it.type !== 'perso' ? `<div class="f evalOnly"><label>Note obtenue (%)</label><input name="grade" type="number" min="0" max="100" step="0.1" value="${esc(it.grade ?? '')}"></div>` : ''}
+    <div class="f"><label>Récurrence</label><select name="recur">${opts(RECUR, it.recur || 'none')}</select></div>
+    <div class="f"><label>Rappel</label><input name="remind" type="datetime-local" value="${esc(it.remind || '')}"></div>
+    <div class="f wide"><label>Notes</label><textarea name="notes" rows="2">${esc(it.notes)}</textarea></div>
+    </div>
     ${it.url ? `<a class="linkbrio" href="${esc(it.url)}" target="_blank" rel="noopener">↗ Ouvrir dans Brio</a>` : ''}
     <div class="btns">${ex ? '<button type="button" class="btn bad" data-act="del">Supprimer</button>' : ''}<span class="sp"></span>
     <button type="button" class="btn ghost" data-act="cancel">Annuler</button><button class="btn" value="ok">Enregistrer</button></div>`;
@@ -530,7 +532,7 @@ function bindEvents() {
     const dlg = $('#dlg');
     if (e.target.closest('.swatch')) return;
     if (e.target.closest('select,input:not([type=checkbox])')) return;
-    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab],[data-game],[data-qa],[data-key],[data-cw],[data-cwgo]');
+    const t = e.target.closest('[data-toggle],[data-edit],[data-tab],[data-nav],[data-cal],[data-day],[data-filter],[data-course],[data-act],[data-dash],[data-wk],[data-mini],[data-mday],[data-calgo],[data-week],[data-newscat],[data-newstab],[data-game],[data-qa],[data-key],[data-cw],[data-cwgo]');
     if (!t || dlg.contains(t)) return;
     const d = t.dataset;
     if (gameClick(t, d)) { e.preventDefault(); return; }

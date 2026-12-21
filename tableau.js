@@ -101,15 +101,18 @@ function dashRow(i) {
 }
 
 function weekBox() {
-  const t = today(), s = monday(t), e = addDays(s, 6), mode = ui.dash || 'semaine';
+  const t = today(), wk = ui.wk || 0, s = addDays(monday(t), 7 * wk), e = addDays(s, 6), mode = ui.dash || 'semaine';
   const ev = live().filter((i) => i.type !== 'perso');
+  const sw = sessionWeek(s), f = (d) => `${d.getDate()} ${['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][d.getMonth()]}`;
+  const title = mode !== 'semaine' ? 'À faire' : wk === 0 ? 'Semaine en cours' : wk === 1 ? 'Semaine prochaine' : wk === -1 ? 'Semaine passée' : sw ? `Semaine ${sw}` : `Sem. du ${f(s)}`;
+  const nav = mode === 'semaine' ? `<div class="wknav"><button data-wk="-1" aria-label="Semaine précédente">‹</button><span>${sw ? `S${sw} · ` : ''}${f(s)} au ${f(e)}</span><button data-wk="1" aria-label="Semaine suivante">›</button>${wk ? '<button data-wk="0" class="wk0">Auj.</button>' : ''}</div>` : '';
   let l;
   if (mode === 'semaine') l = ev.filter((i) => i.due && parse(i.due) >= s && parse(i.due) <= e).sort((a, b) => byDue(a, b));
   else if (mode === 'restants') l = ev.filter((i) => !i.done).sort(byDue).slice(0, 8);
   else l = ev.filter((i) => !i.done && i.type === 'examen').sort(byDue);
-  const empty = { semaine: 'Rien à remettre cette semaine 🌿', restants: 'Tout est fait 🎉', examens: 'Aucun examen à venir' }[mode];
-  return `<div class="box"><div class="boxh"><h2>Semaine en cours</h2>
-    <div class="seg sm">${[['semaine', 'Semaine'], ['restants', 'Restants'], ['examens', 'Examens']].map(([k, n]) => `<button data-dash="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>
+  const empty = { semaine: wk ? 'Rien à remettre cette semaine-là' : 'Rien à remettre cette semaine 🌿', restants: 'Tout est fait 🎉', examens: 'Aucun examen à venir' }[mode];
+  return `<div class="box wkswipe"><div class="boxh"><h2>${title}</h2>
+    <div class="seg sm">${[['semaine', 'Semaine'], ['restants', 'Restants'], ['examens', 'Examens']].map(([k, n]) => `<button data-dash="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>${nav}
     <div class="dlist">${l.length ? l.map(dashRow).join('') : `<div class="empty">${empty}</div>`}</div>
     ${mode !== 'semaine' || l.length > 6 ? '<a href="#" class="more" data-tab="restants">Tout voir ›</a>' : ''}</div>`;
 }
@@ -563,6 +566,7 @@ function openSearch() {
 
 // Actions propres à ces vues (appelé par le gestionnaire de clics d'app.js)
 function extraClick(t, d) {
+  if (d.wk !== undefined) { ui.wk = d.wk === '0' ? 0 : (ui.wk || 0) + Number(d.wk); ui.dash = 'semaine'; render(); return true; }
   if (d.dash) { ui.dash = d.dash; if (ui.tab !== 'accueil') ui.tab = 'accueil'; render(); return true; }
   if (d.mini) { const b = ui.mini ? parse(ui.mini) : today(); ui.mini = ymd(new Date(b.getFullYear(), b.getMonth() + Number(d.mini), 1)); render(); return true; }
   if (d.mday) { ui.tab = 'calendrier'; ui.cal = 'jour'; ui.sel = d.mday; window.scrollTo(0, 0); render(); return true; }
@@ -600,3 +604,18 @@ function extraChange(el) {
   if (d.pomomin) { pomo[d.pomomin] = Number(el.value); if (!pomo.running) pomo.left = pDur(pomo.mode) * 60; savePomo(); renderPomo(); return true; }
   return false;
 }
+
+// Balayage gauche/droite (doigt ou pavé tactile) sur la boîte de la semaine
+(() => {
+  let x0 = null, y0 = 0, lock = 0;
+  const go = (n) => { ui.wk = (ui.wk || 0) + n; ui.dash = 'semaine'; render(); };
+  document.addEventListener('touchstart', (e) => { const b = e.target.closest('.wkswipe'); x0 = b ? e.touches[0].clientX : null; y0 = b ? e.touches[0].clientY : 0; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  document.addEventListener('wheel', (e) => {
+    if (!e.target.closest('.wkswipe') || Math.abs(e.deltaX) < 30 || Math.abs(e.deltaX) < Math.abs(e.deltaY) * 1.5) return;
+    const now = Date.now(); if (now - lock < 600) return; lock = now; go(e.deltaX > 0 ? 1 : -1);
+  }, { passive: true });
+})();

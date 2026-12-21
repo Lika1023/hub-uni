@@ -788,3 +788,29 @@ select.csel{background-color:color-mix(in srgb,var(--c,#8b95a7) 14%,#fff);border
   .dash3.fit .ccard .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .dash3.fit .ccard .foot{flex-wrap:wrap;row-gap:2px}
 }
+/* v31 : fenêtre d'ajout compacte, sans chevauchement */
+#dlgForm .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+#dlgForm .f{min-width:0}
+#dlgForm .f.wide{grid-column:1/-1}
+#dlgForm .f label{margin:0 0 3px}
+#dlgForm .f input,#dlgForm .f select,#dlgForm .f textarea{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#dlgForm textarea{min-height:54px;resize:vertical}
+#dlgForm .btns{margin-top:12px}
+#dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .f.evalOnly{display:block}
+@media (min-width:700px){
+  dialog:has(#dlgForm .fgrid){width:min(760px,94vw)}
+  #dlgForm .fgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #dlgForm .f[data-w2],#dlgForm .f:has([name=remind]){grid-column:span 2}
+}
+@media (min-width:700px){
+  #dlgForm .f:has([name=courseId]){grid-column:span 2}
+  #dlgForm .f.wide:has(textarea){grid-column:1/-1}
+  #dlgForm:has(select[name=type] option:checked:is([value=remise],[value=examen])) .f.wide:has(textarea){grid-column:span 2}
+}
+/* v31 : navigation semaine par semaine */
+.wknav{display:flex;align-items:center;gap:6px;margin:6px 0 2px;font-size:12px;font-weight:700;color:var(--mut)}
+.wknav span{flex:1;text-align:center}
+.wknav button{border:0;background:var(--acc2);color:var(--acc);width:28px;height:26px;border-radius:9px;font-size:17px;font-weight:800;cursor:pointer;line-height:1}
+.wknav button.wk0{width:auto;padding:0 9px;font-size:11.5px}
+.wkswipe{touch-action:pan-y}
+.wkswipe .boxh h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
