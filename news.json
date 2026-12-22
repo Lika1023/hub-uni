@@ -2,6 +2,102 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Restrictions sur les puces américaines : Pékin menace de prendre des « contre-mesures »",
+   "link": "https://ici.radio-canada.ca/article/info/2309083/pekin-contre-mesures-restrictions-puces-americaines",
+   "desc": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales.",
+   "ts": 1797969556000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+   "link": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve",
+   "desc": "L&#x27;Isle-aux-Coudres veut que la Société des traversiers du Québec bonifie son plan d’urgence.",
+   "ts": 1797969280000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stq-nm-joseph-savard-lisle-aux-coudres-saint-joseph-de-la-rive-charlevoix.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "En prison pour avoir utilisé une trottinette électrique",
+   "link": "https://ici.radio-canada.ca/article/info/2309009/prison-trottinette-electrique-levis",
+   "desc": "Récidiviste de l&#x27;alcool au volant, il pensait pouvoir conduire une trottinette électrique.",
+   "ts": 1797968500000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trottinette-electrique-accident-adolescent-winnipeg.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions",
+   "link": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee",
+   "desc": "Donald Trump avait déclaré que «&nbsp;quelque chose de très spectaculaire&nbsp;» se produirait à Cuba d&#x27;ici deux ans.",
+   "ts": 1797965825000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prison-cuba.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+   "link": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres",
+   "desc": "Le premier ministre du Québec aimerait changer la devise du Québec figurant sur les plaques d&#x27;immatriculation.",
+   "ts": 1797964702000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un mandat de grève sans équivoque des agents de WestJet",
+   "link": "https://ici.radio-canada.ca/article/info/2309056/vote-mandat-debrayage-vols-regionaux-westjet",
+   "desc": "S&#x27;il n&#x27;y a pas d&#x27;entente dans les prochaines semaines, ils prévoient d&#x27;aller en grève à compter du 14&nbsp;février.",
+   "ts": 1797963754000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/westjet-encore.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des milliers de personnes célèbrent le solstice d’hiver à Stonehenge",
+   "link": "https://ici.radio-canada.ca/article/info/2309035/milliers-personnes-celebrent-stonehenge-solstice",
+   "desc": "Les Britanniques se réunissent tous les solstices autour du monument préhistorique.",
+   "ts": 1797963017000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stonehenge-angleterre-solstice-hiver-soleil-73943.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+   "link": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec",
+   "desc": "Selon Santé Québec, cette situation touche tous les établissements de santé.",
+   "ts": 1797959945000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-dossiers-medicaux.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Zelensky discute avec Trump avant les trêves de fin d’année en Ukraine",
+   "link": "https://ici.radio-canada.ca/article/info/2309037/zelensky-discussion-trump-treve-noel",
+   "desc": "Les deux hommes ont aussi abordé la prochaine étape des échanges de prisonniers de guerre.",
+   "ts": 1797958596000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-volodymyr-zelensky-etats-unis-ukraine.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les droits de douane nommés une fois de plus « nouvelle canadienne » de l’année 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2309012/tarifs-americains-nouvelle-canadienne-2026",
+   "desc": "Les rédacteurs en chef de tout le pays ont retenu ce sujet pour la deuxième année consécutive.",
+   "ts": 1797957002000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-et-mark-carney-sommet-g7.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le nouveau PDG d’Air Canada fera face à une industrie en mutation",
+   "link": "https://ici.radio-canada.ca/article/info/2308998/air-canada-pdg-industrie-mutation",
+   "desc": "Le nouveau PDG du transporteur aérien, Anko van der Werff, entrera en fonction d&#x27;ici la fin de janvier&nbsp;2027.",
+   "ts": 1797956020000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/air-canada-phone-booking-charge.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Six accusés au procès de Maradona écopent de peines de prison allant jusqu’à 10 ans",
+   "link": "https://ici.radio-canada.ca/article/sports/2309024/peines-de-10-9-8-ans-pour-trois-accuses-proces-mort-maradona",
+   "desc": "Tous trois ont été reconnus coupables de négligences commises en sachant qu&#x27;elles pouvaient entraîner la mort.",
+   "ts": 1797954956000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/proces-mort-maradona-84282.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "La condamnation de Luis Rubiales pour agression sexuelle confirmée",
    "link": "https://ici.radio-canada.ca/article/sports/2308991/condamnation-ex-president-federation-soccer-espagnole-confirmee",
    "desc": "La plus haute juridiction espagnole rend ainsi définitif le jugement en première instance, confirmé en appel.",
@@ -23,6 +119,14 @@
    "desc": "Pendant plus de 13&nbsp;ans, Philip Young a violé et drogué sa femme et l&#x27;a livrée à des inconnus.",
    "ts": 1797951376000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/proces-philip-young-angleterre-mohammed-hassan.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Accord migratoire Canada-Inde : l’opposition demande plus de transparence",
+   "link": "https://ici.radio-canada.ca/article/info/2308981/accord-migratoire-canada-inde-opposition",
+   "desc": "L&#x27;accord accélérera le traitement des demandes de visa pour les professionnels et les étudiants, selon Ottawa.",
+   "ts": 1797950965000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-canada-inde.jpg"
   },
   {
    "cat": "Grands titres",
@@ -49,28 +153,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chanson-noel-chiens.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-   "link": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres",
-   "desc": "Le premier ministre du Québec aimerait changer la devise du Québec figurant sur les plaques d&#x27;immatriculation.",
-   "ts": 1797944608000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "La guerre des beignes au Québec en 2027",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2562356/economie-guerre-beignes-dunkin-doughnuts-krispy-kreme-tim-hortons",
    "desc": "La concurrence s’intensifie dans le secteur du café et des beignes au Canada. La société d&#x27;investissement torontoise Obelysk vient de racheter les activités canadiennes de Krispy Kreme.",
    "ts": 1797941323000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/krispy-kreme-canada-8101.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Elle peine à rétablir son crédit après avoir découvert des comptes ouverts en son nom",
-   "link": "https://ici.radio-canada.ca/article/info/2308695/mieke-maria-peeters-credit-equifax-transunion",
-   "desc": "Un an et demi après la découverte de comptes ouverts en son nom, elle peine toujours à rétablir son crédit.",
-   "ts": 1797930000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mieke-maria-peeters-nepean.jpg"
   },
   {
    "cat": "Grands titres",
@@ -82,19 +170,27 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Les vétérans plus nombreux que jamais à consommer du cannabis médical",
-   "link": "https://ici.radio-canada.ca/article/info/2308333/veterans-remboursement-cannabis-medical",
-   "desc": "Les vétérans sont d&#x27;ailleurs 50&nbsp;fois plus nombreux à en consommer qu&#x27;il y a une décennie.",
-   "ts": 1797930000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-legalisation-cannabis-drapeau-parlement-canada-4.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Des livres pour penser l’avenir",
    "link": "https://ici.radio-canada.ca/article/info/2308796/livre-ecologie-futur-espoir-climat",
    "desc": "Face à la crise climatique et au recul politique, huit livres inspirants pour imaginer un avenir désirable.",
    "ts": 1797930000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/suggestions-lecture-avenir-crise-climatique-2026.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Elle peine à rétablir son crédit après avoir découvert des comptes ouverts en son nom",
+   "link": "https://ici.radio-canada.ca/article/info/2308695/mieke-maria-peeters-credit-equifax-transunion",
+   "desc": "Un an et demi après la découverte de comptes ouverts en son nom, elle peine toujours à rétablir son crédit.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mieke-maria-peeters-nepean.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les vétérans plus nombreux que jamais à consommer du cannabis médical",
+   "link": "https://ici.radio-canada.ca/article/info/2308333/veterans-remboursement-cannabis-medical",
+   "desc": "Les vétérans sont d&#x27;ailleurs 50&nbsp;fois plus nombreux à en consommer qu&#x27;il y a une décennie.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-legalisation-cannabis-drapeau-parlement-canada-4.jpg"
   },
   {
    "cat": "Québec",
@@ -103,14 +199,6 @@
    "desc": "L’achalandage a augmenté de 10&nbsp;% cet hiver, par rapport à l’an dernier.",
    "ts": 1797930000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-noel-allemand-quebec-89795.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Jusqu’à cinq mois pour obtenir son dossier médical au CHU de Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec",
-   "desc": "L&#x27;importante hausse du nombre de demandes depuis l’entrée en vigueur d&#x27;une loi expliquerait les délais.",
-   "ts": 1797930000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-dossiers-medicaux.jpg"
   },
   {
    "cat": "Québec",
@@ -231,94 +319,6 @@
    "desc": "Le juge en chef a annoncé l&#x27;élimination progressive des documents judiciaires papier.",
    "ts": 1797888772000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-justice-cour-appel-nouvelle-ecosse.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "« On attend la glace! » : les brise-glaces prêts à partir dans le port de Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2308914/brise-glace-quebec-garde-cotiere",
-   "desc": "Depuis quelques jours, les équipages de trois brise-glaces sont prêts à prendre le large à tout moment.",
-   "ts": 1797888560000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/olivier-tremblay-commandant-garde-cotiere-navire-brise-glace.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "De basketteur universitaire à trafiquant de vapoteuses : la déchéance d’un sportif",
-   "link": "https://ici.radio-canada.ca/article/info/2308906/basketteur-universitaire-trafiquant-vapoteuses",
-   "desc": "Un ex-joueur de basket universitaire écope de 33&nbsp;mois pour avoir dirigé un réseau de vente de vapoteuses.",
-   "ts": 1797888103000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-justice-quebec-entree.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’industrie du voyage transformée par la crise à Cuba",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10841382/industrie-voyage-transformee-par-crise-a-cuba",
-   "desc": "Les voyages non essentiels sont toujours déconseillés à Cuba. Comment l’industrie du voyage s’est-elle adaptée au retrait de cette destination soleil fort populaire?",
-   "ts": 1797887849000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/cuba-plage-voyage-vacances-tout-inclus-penuries-ethique.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Ça y est, Caravane a tiré sa révérence… et on était au dernier spectacle",
-   "link": "https://ici.radio-canada.ca/videos/1-10841344/ca-y-est-caravane-a-tire-sa-reverence-et-on-etait-au-dernier-spectacle",
-   "desc": "Ça fait 20 ans que Dominic, Raphaël et William jouent ensemble. On a assisté au tout dernier spectacle du groupe de Québec Caravane, qui a tiré sa révérence samedi à l’Impérial Bell.",
-   "ts": 1797886436000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/caravane-musique-quebec-imperial-fin.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Découverte d’une mosaïque « magistrale » du temps d’Alexandre le Grand",
-   "link": "https://ici.radio-canada.ca/article/info/2308867/grece-decouverte-mosaique-mieza",
-   "desc": "Des archéologues ont mis au jour dans le nord de la Grèce une mosaïque de 150&nbsp;m2.",
-   "ts": 1797884216000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/grece-mosaique-mieza-decouverte.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Quand une église vend la cour de l’école d’à côté",
-   "link": "https://ici.radio-canada.ca/article/info/2308502/st-sauveur-paroisse-marguerite-bourgeoys-capitale",
-   "desc": "L’annonce laisse planer la possibilité pour un acheteur d’y développer un projet immobilier.",
-   "ts": 1797883272000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/cour-de-lecole-marguerite-bourgeoys-eglise-quartier-saint-sauveur-img0949.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Six ans après l’explosion au port de Beyrouth : arrestations de hauts responsables",
-   "link": "https://ici.radio-canada.ca/article/info/2308864/explosion-port-beyrouth-arrestations-responsables",
-   "desc": "La justice libanaise a pris des mesures sans précédent dans un pays miné par l&#x27;impunité.",
-   "ts": 1797882401000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/port-beyrouth-devaste.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Année exceptionnelle pour des musées de Québec",
-   "link": "https://ici.radio-canada.ca/videos/1-10841271/annee-exceptionnelle-pour-musees-quebec",
-   "desc": "Espace Riopelle, exposition record sur le Titanic : le Musée national des beaux-arts du Québec et le Musée de la civilisation ont connu une année hors de l’ordinaire. Entrevue avec les directrices générales Anne Élisabet",
-   "ts": 1797881632000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-guillaume-dumas-anne-elisabeth-thibault-mnbaq-julie-lemieux-musee-civilisation.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les élus américains approuvent l’achat d’hélicoptères Black Hawk par le Canada",
-   "link": "https://ici.radio-canada.ca/article/info/2308846/congres-achat-delicopteres-black-hawk-canada",
-   "desc": "Le projet d&#x27;achat avait été mis sur la glace l&#x27;été dernier, dans un contexte de guerre commerciale.",
-   "ts": 1797880892000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/defense-militaire-helicoptere-black-hawk-31208.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La croissance effrénée de Vooban, propulsée par la montée de l’IA",
-   "link": "https://ici.radio-canada.ca/videos/1-10841252/croissance-effrenee-vooban-propulsee-par-montee-ia",
-   "desc": "Vooban accompagne des entreprises dans leur transformation numérique depuis environ une décennie. Retour sur une année exceptionnelle pour l’entreprise de Québec avec Hugues Foltz, vice-président exécutif de Vooban.",
-   "ts": 1797880816000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-bruno-savard-hugues-foltz-vooban.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Au-delà de la volonté politique, la situation de l’itinérance pourra-t-elle s’améliorer en 2027?",
-   "link": "https://ici.radio-canada.ca/videos/1-10841218/au-dela-volonte-politique-situation-itinerance-pourra-t-elle-s-ameliorer-en-2027",
-   "desc": "Tous les paliers de gouvernement s’entendent sur l’importance d’investir des ressources dans la lutte contre l’itinérance. À quoi s’attendre pour la suite? Entrevue avec le directeur général de Lauberivière, Éric Boulay.",
-   "ts": 1797880089000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-eric-boulay-directeur-general-lauberiviere.jpg"
   }
  ]
 }
