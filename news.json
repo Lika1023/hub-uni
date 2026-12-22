@@ -2,6 +2,70 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Le nouveau premier ministre israélien va rencontrer Donald Trump mardi",
+   "link": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
+   "desc": "Gadi Eisenkot se rendra aux États-Unis pour sa première rencontre avec le président américain.",
+   "ts": 1797908065000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-premier-ministre-israel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Une demande d’action collective déposée contre Booking.com",
+   "link": "https://ici.radio-canada.ca/article/info/2308961/action-collective-booking-voyage",
+   "desc": "L&#x27;entreprise Booking.com fait l&#x27;objet d&#x27;une demande d&#x27;action collective pour des difficultés de remboursement.",
+   "ts": 1797905064000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/booking.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des voix s’élèvent contre une intervention américaine à Cuba pendant les Fêtes",
+   "link": "https://ici.radio-canada.ca/article/info/2308955/intervention-etats-unis-cuba-trump",
+   "desc": "Des craintes circulent quant à une opération des États-Unis semblable à celle au Venezuela pendant les Fêtes.",
+   "ts": 1797903925000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crise-humanitaire-cuba-havane.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Diagnostiquer la maladie de Parkinson avec un simple test sanguin?",
+   "link": "https://ici.radio-canada.ca/videos/1-10841527/diagnostiquer-maladie-parkinson-avec-un-simple-test-sanguin",
+   "desc": "Une étude démontre que seulement sept protéines distinguent les patients qui ont le parkinson de ceux qui ne l'ont pas. Le reportage de Guylaine Bussière.",
+   "ts": 1797897910000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tp-bussiere-detection-parkinson-chu-quebec.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des manifestations contre la privatisation dans quatre grands aéroports canadiens",
+   "link": "https://ici.radio-canada.ca/article/info/2308952/manifestations-contre-privatisation-aeroports-canada",
+   "desc": "Au pays, les aéroports commerciaux appartiennent à l’État et sont gérés par des autorités à but non lucratif.",
+   "ts": 1797897669000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifs-toronto-aeroport.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le Congrès américain adopte une loi pour limiter l’exportation de puces informatiques",
+   "link": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
+   "desc": "Approuvé par le Sénat dimanche, ce projet de loi est accepté par le&nbsp;Congrès américain.",
+   "ts": 1797897037000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Athlètes internationaux en NCAA : la LHJMQ estime le retour de 20 joueurs",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2561825/ncaa-devra-reduire-son-quota-athletes-internationaux",
+   "desc": "Au hockey, le projet de loi américain visant à plafonner à vingt pour cent les athlètes étrangers dans la NCAA dès 2029 suscite l&#x27;intérêt au pays.",
+   "ts": 1797894500000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hockey-ncaa-finale-frozen-four-8842.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage",
+   "link": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
+   "desc": "La fusée Starship, issue de la compagnie aérospatiale d&#x27;Elon Musk, a décollé du&nbsp;Texas lundi soir.",
+   "ts": 1797893828000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-decollage-musk.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Paul Martin, ancien premier ministre du Canada, aura des funérailles d’État",
    "link": "https://ici.radio-canada.ca/article/info/2308832/paul-martin-ancien-premier-ministre-funerailles-etat",
    "desc": "La cérémonie funéraire se tiendra le 30&nbsp;janvier&nbsp;2027 à Ottawa.",
@@ -106,7 +170,7 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Le Congrès américain approuve l’achat d’hélicoptères Black Hawk par le Canada",
+   "title": "Les élus américains approuvent l’achat d’hélicoptères Black Hawk par le Canada",
    "link": "https://ici.radio-canada.ca/article/info/2308846/congres-achat-delicopteres-black-hawk-canada",
    "desc": "Le projet d&#x27;achat avait été mis sur la glace l&#x27;été dernier, dans un contexte de guerre commerciale.",
    "ts": 1797880892000,
@@ -169,28 +233,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-20094.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Affaire Nvidia : la Chine promet une réponse « vigoureuse » aux restrictions américaines",
-   "link": "https://ici.radio-canada.ca/article/info/2308803/nvidia-pekin-reponse-restrictions-americaines",
-   "desc": "Singapour a élargi les investigations dans ce dossier qui continue de susciter la controverse.",
-   "ts": 1797871534000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-bourse-intelligence-artificielle-technologie-puces-81017.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Le chantier de l’Îlot Dorchester temporairement à l’arrêt",
    "link": "https://ici.radio-canada.ca/article/info/2308802/chantier-ilot-dorchester-temporairement-arret",
    "desc": "Le promoteur, Trudel, espère pouvoir relancer les travaux en janvier.",
    "ts": 1797871219000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ilot-dorchester-75095.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Lance Henriksen, acteur de Terminator et Aliens, est mort à 86 ans",
-   "link": "https://ici.radio-canada.ca/article/info/2308800/lance-henriksen-acteur-terminator-aliens-deces",
-   "desc": "L&#x27;acteur américain est également connu pour son rôle dans la série policière Millenium .",
-   "ts": 1797870818000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lance-henriksen-acteur-terminator-deces.jpg"
   },
   {
    "cat": "Grands titres",
@@ -271,54 +319,6 @@
    "desc": "Les prévisions météorologiques ne laissent que peu d&#x27;espoir d&#x27;avoir un Noël blanc.",
    "ts": 1797848807000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meteo-noel-vert-janvier-bordee-rimouski.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Mieux comprendre la vie et la mort des baleines du Saint-Laurent",
-   "link": "https://ici.radio-canada.ca/article/info/2308339/baleines-mammiferes-marins-etude-uqar-universite-montreal",
-   "desc": "Un projet de recherche de quatre ans sera mené par l&#x27;UQAR et l&#x27;Université de Montréal.",
-   "ts": 1797847200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/baleines-tourisme-canada-archves.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "À peine 98 places en français pour les poupons dans la plus grande ville du pays",
-   "link": "https://ici.radio-canada.ca/article/info/2304454/garderies-francophones-toronto-penurie-places",
-   "desc": "Des mères francophones doivent retarder leur retour au travail ou se tourner vers des garderies anglophones.",
-   "ts": 1797843600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bebe-surpris-place-garderie-francophone.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Frankie Valli, voix légendaire des Four Seasons, s’éteint à 92 ans",
-   "link": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans",
-   "desc": "Il est notamment connu pour des chansons à succès comme Sherry et Big Girls Don’t Cry .",
-   "ts": 1797830814000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/frankie-valli-mort.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "François-Philippe Champagne tente de rassurer les Canadiens au sujet des cyberattaques",
-   "link": "https://ici.radio-canada.ca/article/info/2308721/champagne-tente-rassurer-securite-banques",
-   "desc": "Le ministre a vanté la sécurité des institutions financières canadiennes.",
-   "ts": 1797825344000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le pont de Crimée de nouveau attaqué par l’Ukraine avant la trêve de Noël",
-   "link": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee",
-   "desc": "L&#x27;armée ukrainienne a revendiqué cette «&nbsp;attaque massive par drones ukrainiens&nbsp;» pour en finir avec le pont.",
-   "ts": 1797822261000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-crimee.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le circuit sportif universitaire américain devra réduire son quota d’athlètes étrangers",
-   "link": "https://ici.radio-canada.ca/article/sports/2308669/ncaa-hockey-canada-quota-internationaux",
-   "desc": "Le Sénat a adopté dimanche une loi limitant à 20&nbsp;% le quota de joueurs internationaux dans la NCAA.",
-   "ts": 1797819048000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ncaa-michigan-hockey-masculin.jpg"
   }
  ]
 }
