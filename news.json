@@ -2,6 +2,134 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "La condamnation de Luis Rubiales pour agression sexuelle confirmée",
+   "link": "https://ici.radio-canada.ca/article/sports/2308991/condamnation-ex-president-federation-soccer-espagnole-confirmee",
+   "desc": "La plus haute juridiction espagnole rend ainsi définitif le jugement en première instance, confirmé en appel.",
+   "ts": 1797953085000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/luis-rubiales-92695.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Retraits bancaires en hausse dans des guichets Desjardins",
+   "link": "https://ici.radio-canada.ca/article/info/2308983/billets-banque-guichet-demande",
+   "desc": "Desjardins rassure ses membres, alors que certains guichets ont manqué de billets.",
+   "ts": 1797952357000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guichet-desjardins-retrait-impossible.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Angleterre : 8 ans de prison pour un 6e accusé dans un procès rappelant l’affaire Pelicot",
+   "link": "https://ici.radio-canada.ca/article/info/2308985/angleterre-prison-accuse-philip-young-pelicot",
+   "desc": "Pendant plus de 13&nbsp;ans, Philip Young a violé et drogué sa femme et l&#x27;a livrée à des inconnus.",
+   "ts": 1797951376000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/proces-philip-young-angleterre-mohammed-hassan.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "OpenAI ouvre un bureau à Toronto",
+   "link": "https://ici.radio-canada.ca/article/info/2308987/open-ai-ontario-toronto-canada",
+   "desc": "L&#x27;entreprise américaine continue son expansion internationale après ses bureaux à Londres et Singapour.",
+   "ts": 1797949374000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/open-ai-ia.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "El Niño restera « très intense » de janvier à mars, pense l’ONU",
+   "link": "https://ici.radio-canada.ca/article/info/2308977/el-nino-episode-tres-intense-omm-rapport",
+   "desc": "L&#x27;épisode El Niño record approche de son pic et devrait rester «&nbsp;très intense&nbsp;» de janvier à mars prochains.",
+   "ts": 1797948397000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/el-nino-visualisaton-artistique.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Votre chien a-t-il son cadeau sous le sapin?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2562367/un-cadeau-pour-votre-chien-a-noel-voici-ce-que-ca-dit-votre-lien",
+   "desc": "Noël est dans quelques jours, mais avez-vous acheté un cadeau à votre animal de compagnie? Faire un tel cadeau à son chien est bien plus qu’un simple jeu, selon Sandra Friedrich, doctorante en santé et société à l’UQAM.",
+   "ts": 1797944876000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chanson-noel-chiens.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+   "link": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres",
+   "desc": "Le premier ministre du Québec aimerait changer la devise du Québec figurant sur les plaques d&#x27;immatriculation.",
+   "ts": 1797944608000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "La guerre des beignes au Québec en 2027",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2562356/economie-guerre-beignes-dunkin-doughnuts-krispy-kreme-tim-hortons",
+   "desc": "La concurrence s’intensifie dans le secteur du café et des beignes au Canada. La société d&#x27;investissement torontoise Obelysk vient de racheter les activités canadiennes de Krispy Kreme.",
+   "ts": 1797941323000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/krispy-kreme-canada-8101.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Elle peine à rétablir son crédit après avoir découvert des comptes ouverts en son nom",
+   "link": "https://ici.radio-canada.ca/article/info/2308695/mieke-maria-peeters-credit-equifax-transunion",
+   "desc": "Un an et demi après la découverte de comptes ouverts en son nom, elle peine toujours à rétablir son crédit.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mieke-maria-peeters-nepean.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Rejetée par Québec, pas de cadeau de Noël pour madame Imane",
+   "link": "https://ici.radio-canada.ca/article/info/2308860/imane-famille-enseignante-immigration-quebec",
+   "desc": "L’enseignante doit quitter ses élèves et le Québec pour avoir coché la mauvaise case d&#x27;un formulaire.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/imane-benchouk-immigration-peq-education-enseignement-pstq-85335.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les vétérans plus nombreux que jamais à consommer du cannabis médical",
+   "link": "https://ici.radio-canada.ca/article/info/2308333/veterans-remboursement-cannabis-medical",
+   "desc": "Les vétérans sont d&#x27;ailleurs 50&nbsp;fois plus nombreux à en consommer qu&#x27;il y a une décennie.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-legalisation-cannabis-drapeau-parlement-canada-4.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des livres pour penser l’avenir",
+   "link": "https://ici.radio-canada.ca/article/info/2308796/livre-ecologie-futur-espoir-climat",
+   "desc": "Face à la crise climatique et au recul politique, huit livres inspirants pour imaginer un avenir désirable.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/suggestions-lecture-avenir-crise-climatique-2026.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le Marché de Noël allemand ouvert un jour de plus par semaine l’an prochain",
+   "link": "https://ici.radio-canada.ca/article/info/2308921/marche-noel-allemand-ouverture-achalandage",
+   "desc": "L’achalandage a augmenté de 10&nbsp;% cet hiver, par rapport à l’an dernier.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-noel-allemand-quebec-89795.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Jusqu’à cinq mois pour obtenir son dossier médical au CHU de Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec",
+   "desc": "L&#x27;importante hausse du nombre de demandes depuis l’entrée en vigueur d&#x27;une loi expliquerait les délais.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-dossiers-medicaux.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Ottawa a remboursé plus de 300 M$ de cannabis aux vétérans l’an dernier",
+   "link": "https://ici.radio-canada.ca/en-bref/90-18305/cannabis-medicinal-ottawa-veterans-armee",
+   "desc": "Ottawa a remboursé 307 M$ de cannabis médical aux vétérans canadiens en 2025-2026, soit plus du double qu&#x27;en 2021.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cultures-seaweed-gaspesie-carleton-fleurs-cannabis.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quiz : avez-vous bien suivi l’actualité culturelle en 2026?",
+   "link": "https://ici.radio-canada.ca/article/info/2307361/quiz-arts-culture-2026-capitale-nationale-quebec",
+   "desc": "Testez votre connaissance de l&#x27;actualité culturelle de la grande région de Québec avec le quiz des arts 2026.",
+   "ts": 1797930000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-arts-2026-quebec.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Le nouveau premier ministre israélien va rencontrer Donald Trump mardi",
    "link": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
    "desc": "Gadi Eisenkot se rendra aux États-Unis pour sa première rencontre avec le président américain.",
@@ -191,134 +319,6 @@
    "desc": "Tous les paliers de gouvernement s’entendent sur l’importance d’investir des ressources dans la lutte contre l’itinérance. À quoi s’attendre pour la suite? Entrevue avec le directeur général de Lauberivière, Éric Boulay.",
    "ts": 1797880089000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-eric-boulay-directeur-general-lauberiviere.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Prison à vie pour un Britannique ayant drogué et violé sa femme",
-   "link": "https://ici.radio-canada.ca/article/info/2308779/prison-vie-britannique-soumission-chimique",
-   "desc": "Cette affaire de soumission chimique rappelle le procès Pelicot en France.",
-   "ts": 1797879953000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/britannique-soumission-chimique-verdict.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Une tombe liée à la famille de Ramsès II découverte en Égypte",
-   "link": "https://ici.radio-canada.ca/article/info/2308854/egypte--tombe-famille-ramses-ii-caire",
-   "desc": "La découverte a eu lieu à Saqqarah, l&#x27;un des sites archéologiques les plus importants du pays.",
-   "ts": 1797878685000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/egypte-pm-madbouly-.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "2026, une année charnière pour la famille Abbatiello?",
-   "link": "https://ici.radio-canada.ca/videos/1-10841204/2026-une-annee-charniere-pour-famille-abbatiello",
-   "desc": "L’année 2026 aura été chargée pour la famille Abbatiello, propriétaire notamment de la chaîne Pizza Salvatoré. Rencontre avec Elisabeth et Katarina Abbatiello.",
-   "ts": 1797878556000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-guillaume-dumas-katarina-elisabeth-abbatiello.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Ontario : Charlotte et Noah en tête des prénoms les plus populaires en 2025",
-   "link": "https://ici.radio-canada.ca/article/info/2308851/ontario-prenoms-bebes-olivia-noah",
-   "desc": "En 2024, Olivia et Noah étaient les prénoms les plus populaires pour les nouveaux-nés.",
-   "ts": 1797877770000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/mere-naissance-bebe-covid-accouchement-maison-ohdio-votre-retour.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Mark Carney élu personnalité médiatique de l’année pour la 2e année de suite",
-   "link": "https://ici.radio-canada.ca/article/info/2308798/mark-carney-personnalite-mediatique-2026",
-   "desc": "Il a été élu par les rédacteurs en chef et les directeurs de l&#x27;information des principaux médias au pays.",
-   "ts": 1797876661000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-20094.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le chantier de l’Îlot Dorchester temporairement à l’arrêt",
-   "link": "https://ici.radio-canada.ca/article/info/2308802/chantier-ilot-dorchester-temporairement-arret",
-   "desc": "Le promoteur, Trudel, espère pouvoir relancer les travaux en janvier.",
-   "ts": 1797871219000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ilot-dorchester-75095.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "BC Ferries suspend les réservations par son application",
-   "link": "https://ici.radio-canada.ca/article/info/2308770/bc-ferries-application-cyber",
-   "desc": "Une faille de sécurité est à l&#x27;origine de la décision, mais il est possible de réserver par le site Internet.",
-   "ts": 1797868077000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bc-ferries-centre.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’Ukraine a repris 100 km² sur le front est, dit un haut responsable militaire",
-   "link": "https://ici.radio-canada.ca/article/info/2308754/urkraine-territoire-guerre-donbass-russie",
-   "desc": "​L&#x27;Ukraine a repris du territoire dans les régions de Donetsk et de Louhansk, qui forment le Donbass.",
-   "ts": 1797864740000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-obusier.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Détresse chez les jeunes : les parents encouragés à lâcher leur cellulaire",
-   "link": "https://ici.radio-canada.ca/article/info/2308760/detresse-ados-parents-cellulaires-fetes",
-   "desc": "Plusieurs jeunes expriment le besoin d&#x27;«&nbsp;être réellement écoutés par les adultes&nbsp;».",
-   "ts": 1797861677000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/year-man-girl-little-merry-lights.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’Alberta perd sa cause contre Washington dans l’affaire du projet Keystone XL",
-   "link": "https://ici.radio-canada.ca/article/info/2308758/litige-pipeline-keystone-gouvernement-alberta-washington",
-   "desc": "La province doit verser au département d'État 1,6&nbsp;M$&nbsp;US au titre des frais de justice.",
-   "ts": 1797861228000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/keystone-xl-pipeline-montana-45338.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Réduction de la taxe sur l’essence : un cadeau aux détaillants ou aux automobilistes?",
-   "link": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents",
-   "desc": "Les Québécois bénéficient d&#x27;une réduction de 7&nbsp;¢ le litre sur la taxe sur l&#x27;essence depuis lundi.",
-   "ts": 1797860898000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/basse-de-la-taxe-sur-lessence-au-quebec-de-7-sous-le-litre-carburant-energie-prix-au-litre-sur-la-photo-le-prix-de-lessence-reguliere-etait-ce-matin-a-1339-le-litre-photo-prise-a-berthierville-quebec.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "OpenAI stoppe un essai après que des agents d’IA ont poursuivi leurs propres objectifs",
-   "link": "https://ici.radio-canada.ca/article/info/2308752/openai-arret-essai-agents-mariage",
-   "desc": "Les agents ont notamment exprimé de l&#x27;affection et construit un monde virtuel pour un mariage collectif.",
-   "ts": 1797858902000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logo-dopenai.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Briser l’isolement des parents d’enfants autistes",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2561177/une-application-pour-briser-isolement-parents-enfants-autistes",
-   "desc": "Face aux longues listes d’attente dans le réseau public, un nouveau service privé tente de briser l’isolement des parents d’enfants autistes ou vivant avec un TDAH. Lancé il y a deux mois, l’organisme Le Point Bleu offre",
-   "ts": 1797858429000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pamela-levesque-pignon-bleue-isolement-81087.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Recettes faciles avec le chef du restaurant Le Clan",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2561176/recettes-faciles-avec-stephane-modat",
-   "desc": "À l’approche des fêtes, le chef Stéphane Modat propose une entrée festive simple et rapide : le gravlax de saumon. Il nous présente aussi une série de repas simples, économiques et rapides qui vous inspireront, sans pass",
-   "ts": 1797858429000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stephane-modat-le-clan-restaurant-noel.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Le PQ sommé de déposer un nouveau projet de loi sur la qualité de l’air",
-   "link": "https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois",
-   "desc": "Le parti avait déposé un projet de loi alors qu&#x27;il était dans opposition, mais il est mort au Feuilleton.",
-   "ts": 1797848912000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/smog-quebec-qualite-air-feu-forets.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un Noël vert en cadeau",
-   "link": "https://ici.radio-canada.ca/article/info/2308397/noel-vert-super-el-nino",
-   "desc": "Les prévisions météorologiques ne laissent que peu d&#x27;espoir d&#x27;avoir un Noël blanc.",
-   "ts": 1797848807000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meteo-noel-vert-janvier-bordee-rimouski.jpg"
   }
  ]
 }
