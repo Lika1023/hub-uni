@@ -2,11 +2,91 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Le géant de Hollywood Clint Eastwood est mort",
+   "link": "https://ici.radio-canada.ca/article/info/2309180/geant-hollywood-clint-eastwood-est-mort",
+   "desc": "Il était connu pour ses rôles de cow-boys, de policier brutal puis de vieillard faussement misanthrope.",
+   "ts": 1797992687000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/mlarge-clint-eastwood-western.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions",
+   "link": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee",
+   "desc": "Donald Trump avait déclaré que «&nbsp;quelque chose de très spectaculaire&nbsp;» se produirait à Cuba d&#x27;ici deux ans.",
+   "ts": 1797992265000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prison-cuba.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des puces Nvidia retrouvées dans des drones iraniens",
+   "link": "https://ici.radio-canada.ca/article/info/2309172/puces-nvidia-drones-iraniens-new-york-times",
+   "desc": "Les puces auraient été acheminées en Iran via l&#x27;Asie du Sud-Est et la&nbsp;Chine.",
+   "ts": 1797986200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-logo-processeurs-cartes-graphiques.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les Choristes en ciné-concert revient au Grand Théâtre",
+   "link": "https://ici.radio-canada.ca/videos/1-10842380/choristes-en-cine-concert-revient-au-grand-theatre",
+   "desc": "Le film culte qui a touché plus de 15 millions de spectateurs reprend vie sur scène dans une expérience musicale unique où l’émotion du cinéma rencontre la puissance d’un orchestre symphonique.",
+   "ts": 1797984800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cine-concert-les-choristes-.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "L'industrie du voyage transformée par la crise à Cuba",
+   "link": "https://ici.radio-canada.ca/videos/1-10842378/industrie-voyage-transformee-par-crise-a-cuba",
+   "desc": "Les voyages non essentiels sont toujours déconseillés à Cuba. Comment l'industrie du voyage s'est-elle adaptée au retrait de cette destination soleil fort populaire? Les explications d'Edouard Dubois.",
+   "ts": 1797984621000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-tourisme-varadero-17928.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "La congestion liée au Marché de Noël dans le viseur du conseil de quartier",
+   "link": "https://ici.radio-canada.ca/videos/1-10842377/congestion-liee-au-marche-noel-dans-viseur-conseil-quartier",
+   "desc": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l’événement en 2027. Des résidents espèrent aussi des solut",
+   "ts": 1797984231000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Restrictions sur les puces américaines : Pékin menace de prendre des « contre-mesures »",
    "link": "https://ici.radio-canada.ca/article/info/2309083/pekin-contre-mesures-restrictions-puces-americaines",
    "desc": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales.",
-   "ts": 1797969556000,
+   "ts": 1797978177000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Famille décimée à Beauport : le chauffard recouvre une semi-liberté",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562973/famille-decimee-a-beauport-chauffard-recouvre-partiellement-sa-liberte",
+   "desc": "Éric Légaré, l’homme qui a tué quatre membres d’une même famille à Beauport en 2021 alors qu’il conduisait avec les facultés affaiblies, obtient une semi-liberté de six mois.&nbsp;",
+   "ts": 1797977570000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eric-legare-accident-mortel-dufferin-montmorency-beauport-quebec-45509.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les échecs technologiques de 2026",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562878/flops-techno-2026",
+   "desc": "En technologie, l&#x27;année 2026 aura été marquée par plusieurs revers majeurs. Selon le journaliste de La Presse Alain McKenna, OpenAI a fermé son outil vidéo Sora en mars, jugé trop énergivore et non rentable. Meta a ",
+   "ts": 1797977570000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tum-camionnette-tesla-presentation-pick-up-elon-musk.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Annulation de Seul ensemble : PKP verse 353 000 $ pour les artistes impayés",
+   "link": "https://ici.radio-canada.ca/article/info/2309142/don-pierre-karl-peladeau-seul-ensemble-artistes-impayes",
+   "desc": "La Fondation Éloize versera l&#x27;entièreté de la somme aux artistes, aux artisans et aux techniciens impayés.",
+   "ts": 1797976193000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crtc-pierre-karl-peladeau-3.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "SpaceX récupère le deuxième étage de sa mégafusée Starship, réussissant un doublé",
+   "link": "https://ici.radio-canada.ca/article/info/2309103/spacex-starship-fusee-espace-historique",
+   "desc": "Le géant aéronautique a réalisé une récupération historique après le retour réussi du propulseur la veille.",
+   "ts": 1797972572000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-6126.jpg"
   },
   {
    "cat": "Québec",
@@ -26,11 +106,11 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions",
-   "link": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee",
-   "desc": "Donald Trump avait déclaré que «&nbsp;quelque chose de très spectaculaire&nbsp;» se produirait à Cuba d&#x27;ici deux ans.",
-   "ts": 1797965825000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prison-cuba.jpg"
+   "title": "Un groupe inconnu revendique la cyberattaque contre l’Alberta",
+   "link": "https://ici.radio-canada.ca/article/info/2308992/revendication-piratage-systeme-informatique-gouvernement-albertain",
+   "desc": "La province dit qu&#x27;elle ne divulguera pas les noms des pirates en raison de l’enquête judiciaire en cours.",
+   "ts": 1797966018000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cyberattaque-ukraine-russie-41577.jpg"
   },
   {
    "cat": "Grands titres",
@@ -55,6 +135,14 @@
    "desc": "Les Britanniques se réunissent tous les solstices autour du monument préhistorique.",
    "ts": 1797963017000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stonehenge-angleterre-solstice-hiver-soleil-73943.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+   "link": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte",
+   "desc": "Elle comprend notamment une augmentation salariale de 17,4&nbsp;% sur cinq ans.",
+   "ts": 1797962037000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paramedics.jpg"
   },
   {
    "cat": "Grands titres",
@@ -231,94 +319,6 @@
    "desc": "L&#x27;entreprise Booking.com fait l&#x27;objet d&#x27;une demande d&#x27;action collective pour des difficultés de remboursement.",
    "ts": 1797905064000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/booking.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Des voix s’élèvent contre une intervention américaine à Cuba pendant les Fêtes",
-   "link": "https://ici.radio-canada.ca/article/info/2308955/intervention-etats-unis-cuba-trump",
-   "desc": "Des craintes circulent quant à une opération des États-Unis semblable à celle au Venezuela pendant les Fêtes.",
-   "ts": 1797903925000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crise-humanitaire-cuba-havane.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Diagnostiquer la maladie de Parkinson avec un simple test sanguin?",
-   "link": "https://ici.radio-canada.ca/videos/1-10841527/diagnostiquer-maladie-parkinson-avec-un-simple-test-sanguin",
-   "desc": "Une étude démontre que seulement sept protéines distinguent les patients qui ont le parkinson de ceux qui ne l'ont pas. Le reportage de Guylaine Bussière.",
-   "ts": 1797897910000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tp-bussiere-detection-parkinson-chu-quebec.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Des manifestations contre la privatisation dans quatre grands aéroports canadiens",
-   "link": "https://ici.radio-canada.ca/article/info/2308952/manifestations-contre-privatisation-aeroports-canada",
-   "desc": "Au pays, les aéroports commerciaux appartiennent à l’État et sont gérés par des autorités à but non lucratif.",
-   "ts": 1797897669000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifs-toronto-aeroport.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le Congrès américain adopte une loi pour limiter l’exportation de puces informatiques",
-   "link": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
-   "desc": "Approuvé par le Sénat dimanche, ce projet de loi est accepté par le&nbsp;Congrès américain.",
-   "ts": 1797897037000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Athlètes internationaux en NCAA : la LHJMQ estime le retour de 20 joueurs",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2561825/ncaa-devra-reduire-son-quota-athletes-internationaux",
-   "desc": "Au hockey, le projet de loi américain visant à plafonner à vingt pour cent les athlètes étrangers dans la NCAA dès 2029 suscite l&#x27;intérêt au pays.",
-   "ts": 1797894500000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hockey-ncaa-finale-frozen-four-8842.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage",
-   "link": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
-   "desc": "La fusée Starship, issue de la compagnie aérospatiale d&#x27;Elon Musk, a décollé du&nbsp;Texas lundi soir.",
-   "ts": 1797893828000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-decollage-musk.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Paul Martin, ancien premier ministre du Canada, aura des funérailles d’État",
-   "link": "https://ici.radio-canada.ca/article/info/2308832/paul-martin-ancien-premier-ministre-funerailles-etat",
-   "desc": "La cérémonie funéraire se tiendra le 30&nbsp;janvier&nbsp;2027 à Ottawa.",
-   "ts": 1797892816000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-martin-premier-ministre-canada-deces-funerailles.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’histoire des sacres québécois",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2561809/origine-sacres-quebecois",
-   "desc": "Contrairement à une idée répandue, les sacres québécois ne datent pas du dix-neuvième siècle. Selon le linguiste Jean-François Joubert, ils remonteraient plutôt au début de la Nouvelle-France.",
-   "ts": 1797891187000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-francois-joubert-auteur-sacres-quebecois.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "On a assisté au tout dernier spectacle de Caravane",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10841435/on-a-assiste-au-tout-dernier-spectacle-caravane",
-   "desc": "Ça fait 20 ans que Dominic, Raphaël et William jouent ensemble. On a assisté au tout dernier spectacle du groupe de Québec Caravane, qui a tiré sa révérence samedi à l’Impérial Bell.",
-   "ts": 1797891041000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/caravane-musique-quebec-imperial-fin-86529.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "COVID-19 et influenza : vers un pic des hospitalisations pendant les Fêtes",
-   "link": "https://ici.radio-canada.ca/article/info/2308884/sante-quebec-maladies-urgences-fetes",
-   "desc": "Santé Québec demande de prendre les précautions nécessaires pour limiter la transmission de maladies virales.",
-   "ts": 1797890132000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Transition numérique majeure en cours dans les tribunaux de la N.-É.",
-   "link": "https://ici.radio-canada.ca/article/info/2308893/transition-numerique-tribunal-intelligence-artificielle",
-   "desc": "Le juge en chef a annoncé l&#x27;élimination progressive des documents judiciaires papier.",
-   "ts": 1797888772000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-justice-cour-appel-nouvelle-ecosse.jpg"
   }
  ]
 }
