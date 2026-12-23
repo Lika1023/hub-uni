@@ -1,206 +1,107 @@
 {
- "at": 1798025734865,
+ "at": 1798052716816,
  "news": {
   "hockey": [
    {
-    "title": "Avant les Fêtes | Une prolongation fatale pour les Canadiens à Columbus",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUm50bmZYM0FSRzhKREtXR1lYMEU0d1ZocU82TzQwbW9KREpyVTQ3a2UzaXpqYnkwNXZRQ0kyQW9mbkxmZDZ3SWo5TnRWVXhObFRUdlN3NUtNMDJHNFpKNEsxSG1YSlg2dkREZ2JkV3VUSE9Zcld4SnJvdF9PZEtlVlY2UXFWVTFqd3FBMnhzb1Y?oc=5",
-    "ts": 1798023957000,
-    "src": "98.5 Montréal",
-    "img": ""
-   },
-   {
-    "title": "Un bon retour pour Kreider, qui aurait bien pris le point supplémentaire",
-    "link": "https://www.rds.ca/hockey/canadiens/article/un-bon-retour-pour-kreider-qui-aurait-bien-pris-le-point-supplementaire/",
-    "ts": 1798011686000,
+    "title": "Le CH en trois chiffres révélateurs : entre exploits et dérapages",
+    "link": "https://www.rds.ca/hockey/canadiens/article/le-ch-en-trois-chiffres-revelateurs-entre-exploits-et-derapages/",
+    "ts": 1798060276000,
     "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/MOPNGCJC5JCN7NMYQRTJR2NUPE.jpg?auth=1e3357129caf0b4637867ae34394a081a61f2319abbac6bbfd9cfa4c7846c9e3&smart=true&width=3298&height=2199"
+    "img": "https://www.rds.ca/resizer/v2/GTTZRRZFZRGQJDRO74HBCXUOHY.png?auth=8e3ea01ecfbf33ef5274fe8527e554b8e2072a6acbe3d66051e9926d8f2a28b4&smart=true&width=1920&height=1080"
    },
    {
-    "title": "Canadiens de Montréal - Blue Jackets de Columbus - 22 déc. 2026",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OV0FpZ3FIeTFLTmwzbEJVY290dTdINk0zQXlYNzV6UFlBbk1XdTAzQVRNMDd0d3V0SExRTzQtd096eWRESzB1UXJnXzRvZURnUWpWa1dDeFF5cE1IT1MzWFZrb2VRY3BtZTJydGtVMFZGd1g2?oc=5",
-    "ts": 1798008426000,
-    "src": "NHL.com",
+    "title": "Une révélation explique enfin le départ de Phillip Danault vers le Canadien",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rRHlwRVBBd04waHNvN2k3SmhoUHpnNWcxaC1zcEN4ZGcwTnE4Z2FmRFYzSEVsZUk5ZERYOWxrTnp5Mk01NG9jbmI4aVlJbldPSDRxdzRzSVE2T1FDc3c?oc=5",
+    "ts": 1798051334000,
+    "src": "Marqueur.com",
     "img": ""
    },
    {
-    "title": "Coyle coule les Canadiens en prolongation",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmZYbFB6aEZjVmRiWEFGbzlkOFF3dm9CRndzQU1seUxXWHhpLUlxTk5jNnJQNHZvYVFPX193ekhvM0tCbGFHbmxubVlUSmhnR0pyVGgxWFdIdTVxS1A5ckhtSGFpRkUwOEpoSWtDekNicFdDVmU5Qmd5NjJ4OE1WaWVFa24?oc=5",
-    "ts": 1798005012000,
-    "src": "NHL.com",
+    "title": "Les joueurs du Canadien de Montréal en famille",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTBTLXFXMkpzSU55NGhBdDhMYjZ2UG4xUjZWTFpGbHFUUTZEV2tkMGkxbmFMenh1T1VOOGt1OWh5ZE9xUWlqdm5tOFE0ZGg3N09wWWVxZExzekExSWtPTzMwM0xLU04zTkdNdGFrLVItVXFiQWx4djBUOUJtMzdkRzlmT2dJZUU1T1RZ?oc=5",
+    "ts": 1798050612000,
+    "src": "Radio-Canada",
     "img": ""
    },
    {
-    "title": "Michel Therrien se confie sur son plus grand regret derrière le banc du Canadien",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekVOS1lQUF8xT2hySDdoQWVOU1hUVFZyNXluLWdWVWEtTXRLNW9wcHJTcnFNdngzSXVEVlluUk5oLUUwcUVtdXg0TVEzMGpHeXFsZTJIZW5rLU9xaThBa3ZLX3NmOHNzT1VFMlIycE9TR0w1RVBaRE93Y0NlUmNrYzExcG1YU3lyTkRRdkVaSnJOUjZOR3RzM25UZENMUEZWNVBseGV5X25oc2oyTC1MVm56YzluUWpla2VXSGd0R1A0NlVCbEpNZUVROURXZVE3N3EyZHRoWEFJTjc3?oc=5",
-    "ts": 1798002000000,
+    "title": "Transaction: Kent Hughes pourrait préparer un autre gros coup avec le Canadien, selon Darren Dreger",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOckRjdTFEUUdGcy1mTXhfSUpKTjA1dElrOElsZFQ3RWk5V1JxcnRCbHRfTHVOWkpKZ1o1Yl85UEFpSkpHV2RJV0VvZU1USjZmYld4T3dxRUxhMkpIcGtDc0lMS3dmdmJMMm5CUWxSSFJnOFFyeWR6ajVDYThJNTVQTDM3TWZhNzZNRnAzX2VNS3JPWl9Xek5xeVd2Vi10NUVLNDR5SGZjN0xSa3o0NXdLdUN3eEczcE5WbVlZNjRfbHUteTh4VmYyWnBhZXBQT19qRlpfRG9PTU5LSHVnb3dhV0pOUUx0MUQ5dklyN1U1bTVIVzJTanFXcndJbw?oc=5",
+    "ts": 1798048253000,
+    "src": "Rumeurs de Transaction",
+    "img": ""
+   },
+   {
+    "title": "Pierre LeBrun croit que Samuel Montembeault pourrait être échangé à Ottawa",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ3ZnWGN0aHdtNW5sUURQZEZzWmtyb3cwSlhRM0lqRGhEbUg3N3BhbmtOeUlmZmNsamFSbXI0QktTTXNSVFVkN0M2NDZvUVFBeU9qWVFOcktjZVVZSGJmN0g5c2xRZzFHSVVXNlZWSm1KcHlTM2hhSUV2UkJCLS11T2RoRVNxMWUybFJqbEk1bmhTQzVLaVNzUFBWcEhWZEt3VkhOMUNvekdiZEV1UjN2Vm1vQUR2dw?oc=5",
+    "ts": 1798046237000,
+    "src": "HabsolumentFan",
+    "img": ""
+   },
+   {
+    "title": "Canadiens : Le CH en trois chiffres révélateurs : entre exploits et dérapages",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHE5MU9vUTBKWHlZeFN4RkZmUVZKNzg0ZjV5YXl6ME9tc2Q0TzFUTG16ZVZzNHR3T1pCN3Q1U0pFaUxwbVgzZ0tKdlhWS1dyd255dzNlUkxkamViOEZ1emp1Wi1VcHQzRmN1emx2UGpXNEFkTGc1V2VpNGl5c1BsbUcwanRKelBYM2JLN0VDb3pyeUg2LUUxVXlnZUlEZnJFN3RUQU1sWVJsNENn?oc=5",
+    "ts": 1798045876000,
+    "src": "RDS",
+    "img": ""
+   },
+   {
+    "title": "Claude Julien n’était plus assez bon pour être entraîneur-chef, mais un mois plus tard il a reçu une offre particulière de Bob Gainey",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNTBpLTFqcjVER1ZPUkVKLTBDQm9Kb0NScjBXWGhueUswZWlKaFRIYUZCak5QSGdaSTZSYUgyY3BGcUZlSEVyMjdGRVFNbTczcG44MHVOYUxEYVV4T1JkM2RtSzRWaVVIUjlOS01tSWJwVkpabjhLV29GNi1ucTdrNnpoRWExWThlcC1VUDN5Zlh6THZLZmNQZ0I0TEVuY2otRV9vZzc3dExwZDdPSXVXRG14WVlncExGM044Um9NZ21DTVNTaWxuNlBCbnpTWXlIYnBEQkIyZ2lpalZCMnNwR2RISFZ3UDh1dDJEa3VyYWt3OGJwM3hpdVlpa2ZQaWhLYlJRaVRsSQ?oc=5",
+    "ts": 1798045200000,
     "src": "Le Journal de Montréal",
     "img": ""
    },
    {
-    "title": "Canadiens / Blue Jackets – 22 décembre 2026 | Le match en chiffres",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1NPdXVWTmFWTGtLSHR3VlQtV1poTnpmeGF4TVMxMm9YQXNYQjhSdm1IaUxNck81ME5uZWNMV2V2ZWh4bFpubndvU1IyTlVKektyMVRwUS1mc3QxY2N1UUpWcjlkdXhHcFhOMmZtUUEtemU2TG81em5sMllCQ0hsTFJtNEN6MFp3OGdKV0pYckVsZUNINWVvZ0Y5dzFvcDV6QVA2UExodE9TbWFVQXFqQ1M5clo0QQ?oc=5",
-    "ts": 1797998107000,
+    "title": "Samuel Montembeault pourrait être échangé à un grand rival du Canadien",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbjU0TkwwTG9mbEtPbDFDTDJuODhxMldBNVlXVFptaVRZbEFoMTJiQlpBTFdiNkpEN2t2U1hQRHpNXzNsZGlqRlFUNGN4VVNNSXZ3akhxWGg5ZjB1Tnc?oc=5",
+    "ts": 1798044432000,
+    "src": "Marqueur.com",
+    "img": ""
+   },
+   {
+    "title": "Mauvaise nouvelle pour le Canadien avant de partir en congé de Noël",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblJoV1pjZlh3bjNTYVduZmNXaDhLbUxtZEVzeW9WQ2NTMTZZeFJpUGtEa2c0U1RiSEYyTFk0cEhrcGZzRDVzYWlZbXFENGlrWDFSNEJIdUlVUGFwQXJCdGRGQ05iVmV3NWl2ZHJDdVJxeHo5UXlkUXdlRnVFM19qNy1NTWR2Z3BNeTY2Z09mdmpDWk9HNzQ0My00b3dpS1F4TFpUYW5WN293RGVmVzRyWVJUaFAwci1yNmZLUXdlT0FDcUFyalJSR0JOYVVDMW0zdFI0?oc=5",
+    "ts": 1798044255000,
+    "src": "Rumeurs de Transaction",
+    "img": ""
+   },
+   {
+    "title": "Columbus Blue Jackets bat Montreal Canadiens 4-3 en prolongation et réalise sa quatrième victoire consécutive",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVi1TWGJKcnBETk15OWRfbm1CX1lQR2hxcDhBMW4wXzFYS3ctVV9vLTFLeF9PZmRuRHAyTXJJZzQwOGlUcGw1WVBDM3p0bDNwVEJuQ0QyaWEtdzFvZGFsQzRqSkNhQWJXWW5JczRMRXpMUWtNZE5lOEY4NXhoSThvZ0JBWVhBLWVEYnVSYUVEMUc2QnlDZnlvb25pdHVKc0NlRUgxRmJyS1V4YXVaTUNXemJLQ3dlbXJDNkVFakdhWmlmeERBX2xzVzBzVUdKT1VET0tyWG4xZHI0b1JvYkpr?oc=5",
+    "ts": 1798041460000,
+    "src": "arabcanadanews.ca",
+    "img": ""
+   },
+   {
+    "title": "Le prix payé pour Dylan Larkin commence à se justifier",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpBZjVaUk9YRWQwUVVHLVZFb2Z1S3lWeC1sOTdaaWZfaVVlRm5rNFM0WjZVb0FGZkdNZ1hiUlQxbkpGUjI0YnM2T0IwbnZoZjByNnpmZlg3VFZSY3RRdl8wS2JtdFpnN0NNTDd2Yzc0Uy1ya0RQdm42dm1ibVJTMG1xTWNtV2I2SkJ1ZDkxdi1XcU50NHV6RU5PcFZQSnZjV0hVU3Z4aV85NzZGSXc?oc=5",
+    "ts": 1798041138000,
     "src": "TSLH",
     "img": ""
    },
    {
-    "title": "Une tourtière qui aura un goût amer pour le CH",
-    "link": "https://www.rds.ca/hockey/canadiens/article/une-tourtiere-qui-aura-un-gout-amer-pour-le-ch/",
-    "ts": 1797997903000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/YB3V2UJJJFB5HO5JHALVK7J7BQ.jpg?auth=1ed617fd4bad91f8e74f6421a782ce85418003731004a554ea205ce9779b1227&smart=true&width=4991&height=3328"
-   },
-   {
-    "title": "Défaite contre les Blue Jackets : Le Grincheux est passé dans le vestiaire",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVNuU0tVS1pIbGRjcnBLcXE2eENSM1FkRHg5c1lpa0dGbmQ4YUQ4NFdkNU1BMHg5VUNDVUlhS2xFWGFwNTc1TFZmcEZnQWhtalR1NW5HMXoxQVBienNUTm56ZWlRMHN2Q1BhSW5pZU5uWGJvVWxCLW9sQk12MDFNRThmTTluNmhCMlZlQm1IYmg3VU5XOVhaZkdUcXd5OGNsTmRFZVJFaExDc3dIdEZIMWxJOFhDeWg5a2c?oc=5",
-    "ts": 1797997534000,
-    "src": "Le Journal de Montréal",
-    "img": ""
-   },
-   {
-    "title": "Défaite contre les Blue Jackets : Le Grincheux est passé dans le vestiaire",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFVFVnlmUkNMbXkxcHdERjl2SXItdnVLQXZSd0w5VGZuSW1QcDNjSUV0a2YwVzU1dWRnS1R6a21nQkVoQXFreHlUYmVBRGQ2blVkMkRLQzgtcHRVQkFubkxaOE5EX296RXpLTTIwRjhCZFlzRlpDcUo5eHBKTUVrbm1XZzR5eHZ4WWZtUDhQR1pwejdkZlZlQkt5bmpVYVZTV29SOG5hVkNEWmNDYjRCVHRtSG1Ednc?oc=5",
-    "ts": 1797997534000,
-    "src": "Journal de Québec",
-    "img": ""
-   },
-   {
-    "title": "MTL@CBJ : Résumé du match",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xZFNMN1BOTE81VHlpZE5uV2xaY3Y3WnJqdnJ2ZU9SZkxpdGlwWG0zZjlyN0h1VnJVbTZfbFVDcUZCQkNsaWtVQnJHcG8wVkwza0xKTGxYRkNzcTVwQWFjNU9iMlM0cnRnR3ZaVW1ySjVlN1pNWWdKMnpnUFFiUQ?oc=5",
-    "ts": 1797997215000,
-    "src": "NHL.com",
-    "img": ""
-   },
-   {
-    "title": "MTL vs CBJ | 22/12/2026 | Résumé",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeEMzX1NKSVAzeDUzZW1hcXRON2lFZWlDd2s3elh6SzRHczduQW5HX0o4aG12X040VnFVSmtyc1VLZEVVdzVaV1NsSVBWMFBHS3QzanowVWpwM2gwdHV2S1RkaXptNHE3X3ExMzEzODNiWXBfYzdlYXZ4OHBtWktFYzBSMDAzTjh3ZXM2Tmt0OUFmRFhkc3owRnZlMERlX1N4LWdsbk1R?oc=5",
-    "ts": 1797996873000,
-    "src": "NHL.com",
-    "img": ""
-   },
-   {
-    "title": "Martin St-Louis cible une lacune précise du Canadien après le revers à Columbus",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45OERCSUVyUnZ4R0thVWE1UGRvdHh0VW9CZlJEZ0htN0Y4V041cWtRTHZUTktRR05vajluQ1JCQVZJOXBOU0tjLS1yM3dHUUt0ZFlFMld0T3F2bVNzanc?oc=5",
-    "ts": 1797996431000,
-    "src": "Marqueur.com",
+    "title": "Un ancien du Canadien se prononce sur la blessure subie par Ivan Demidov",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTXgtZFJVcUpVZWd2WnlORWJmbDRGWl9ZYlVCdVlqSllwdGx4eWU1VU5xaWVqSlBuMHNGVG0wd2dZNkNYMEZvZXpERUZnM1NweXJwZGxSWkZHQkZzU3p2b3c2TmZEWEdZRU5jemxpQjEyNFl2ZUFHVFBXMGkyS1c2c2YwenRHV3NvWnlrSDJ5LW9KMUNGaEk3Qzk2NHRYanotN2QxTVM5UUxyNFBaM19pVUItVmVwY1pOam5wWnd0bFNteG10Wlp4cVFhejJsa0E3d3lOLVZHd3BnQQ?oc=5",
+    "ts": 1798038496000,
+    "src": "Rumeurs de Transaction",
     "img": ""
    }
   ],
-  "f1": [
-   {
-    "title": "Verstappen Racing dévoile son trio de Daytona pour la saison 2027",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOE5FUFNSZTVrelBjTkt0bU1Rdnd3X3pwZm9iSDZWakN2dTBWUVhUQXl0ZjB2NUYydE02TXpzZlBFMmY3dEpxODFJQmlqQXc0RlFLNnJSSUtHelIwN2tPalBmY2kwSlhrYjJQTmo3WjExa2NVanpRc3FGWUNGdmtpekhJT1dmR2V6YUlmcC1SaXdSYWVUeWhRNm5yTks3QQ?oc=5",
-    "ts": 1798025241000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "5 des duels les plus intenses entre coéquipiers en 2026",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQ08tUFNkcXgzSi1UUk9jNnY2RjA4ZXdKTTJsLWpKdTJOU2Yycy1VMlZ4TVA1N2pBeUFRVEhPRTU1T04td05Mam5kNzBmSGVweXZyeDBib3ZjV3RGMXZGcWFpa0w5c3NyZ2dDVEhZOF9ja2tlSjBNRFRib0doeEJhUWY1dHZYOGlfMnVocUlNNzlIUWNQakdfSmhvNmhmMmhQNzl2SmkyZnRmVXhzWl9wNGVnTmFqaDMzNm5QcHg3M0N1X2VwRUhGd2JkZ1FmYW40MjI3d0gxQVRXXzMxa1N1bUdOU2dDcmEyZThvSTdNZU4yTzRVQjY0dXk0N0ZRakVtZXhOTElxcUVCMExQaTU3cg?oc=5",
-    "ts": 1798023660000,
-    "src": "Formula 1",
-    "img": ""
-   },
-   {
-    "title": "Entraînement d'un pilote de F1 : la semaine type, du cou au cardio et aux réflexes",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmc3SkJJVW9SMU16cWNoUWtGSEJKZDVWc2J4ajhKUTZhSmtucHlQaURLQkZPMTNLVk5vLUNrc2JGREZhSkNhZHFodnYzSUZneXE2RGV0bU1na0REWi1TUGMwUXJnYWRyRmRNNXB1am1OY1RiWk5ramJscUNaSjB2QmRQcE80T2JlMElpeFFYZWFjUEdaT1ZVank0RExNbi1Ld2txZlR0SFBXYXg5bDNXYw?oc=5",
-    "ts": 1798023600000,
-    "src": "Formule 1 FR",
-    "img": ""
-   },
-   {
-    "title": "Mansell fustige la F1 moderne et souhaite un retour aux pneus de qualification",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPalM3UDRfVUJXRzVFdHYtMXJpZXVWRzJqdnpIRlpIQjFEUEJqb0VaZkVuMzNQTXlKVkE4bU5tcms3SC1KZDQ2cXpHT2JDNDBDV3F0TXRNX3lCVWhoVElaVDV4QVQyb0lGaEpWTkpKcGY5bUtWLUg5ZFVCUjNRcVcydU9oMTJlYWN1b1psT0RMRFFkNzR2cTlYSUhQLTdlOUR3WWxjQ2Y4QmpvVjE5emNKb1lyZ0dHMm5LYzF1bDFqV0R2Y3ZNYXprRTBCUmJic0p6QWVaUEhR?oc=5",
-    "ts": 1798020900000,
-    "src": "Nextgen-Auto.com",
-    "img": ""
-   },
-   {
-    "title": "Pourquoi Mekies ne regrette pas le pari de 2025 qui a pénalisé Red Bull en 2026",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmxkYlBjczZjdVc3N25VWHlvdDJqSXV4RnFqTlBhV2hmeTJnVmhKNlVXSVJ0eXZlS2RTWFBkVEFMbDBHQWoxMHlQc0UxNnFEUXoxSVlBSWJlM2VtajVNdmFSdnZsQklWcWp3WG82MDQwVmliVWlPbHZuU29qYlpYRExPR09GNW9mZUQ4VGlId3Fac2ttWmI3N1hBMmhRNVpVcFRONTc0a0NNRGVubjktZlpn?oc=5",
-    "ts": 1798020135000,
-    "src": "Motorsport.com France",
-    "img": ""
-   },
-   {
-    "title": "Formule E : les jeunes pilotes à suivre à l'aube de l'ère Gen4",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWw0WkloNUNIaEhBblFYNzR4YmFhRGtrcW5TNXRqNWk5ck9DWE1sdUlKd3AtSmhlOVA1TlpkcE5zNTEyWmN6YmVheEpsNk1CRzFna0c2ZEJXeUN4SEhZUDRnNzFyUTJRR1pnRG5EU1o3Y3FlOVg5a0VSTG8tdGc5dDJqOUh0b1g3WXNaZ09kTzJNeDNZRmdj?oc=5",
-    "ts": 1798020001000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "Charles Leclerc - pilote F1 pour Ferrari",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qcjJuVHdSUi1IeVoydl9nNzhFUXFHN0ZtdURzVERYN2xrY28yWjhLRF9ENkkwcC1SRnZLd2t0Z3FZVkFSTXhXSjBkVlduNzJxMHNhVXQtMU9TeWpIelJLZnNFV0E?oc=5",
-    "ts": 1798019134000,
-    "src": "Formula 1",
-    "img": ""
-   },
-   {
-    "title": "Alpine annonce la date de présentation de sa saison 2027 et accueille Gucci comme partenaire principal",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWlBmcnBRR195eFUxRjdVdkRqZGE5UGJoMWFtbk9kSGY3QmdOUlp6WVREVGtHQ3I0TWxrLUl3WmdUajZ0ZlJ6NlloQkpTdFRQdXlGWElZNFFHSHV2a1g5WEpOSC1rTFhzd1VMZmxuSnV2czJYR2J1cWxsX09VSERxbGdIZjZ5Q0pLczFhaXFQYTREVk80T09kNUhNX3o5NkVyTDBCbFVReWVUWlNPZUVpMVpheGY2YVg2UXRnQk16VUZ1dXl5NFBqWWd5NGR6Z2NiSUJmWjMtZG5SYVJMQ0ZnQw?oc=5",
-    "ts": 1798017900000,
-    "src": "Formula 1",
-    "img": ""
-   },
-   {
-    "title": "Sans dormir jusqu'à Brooklyn : quand Gasly a été expédié dans une Formule E",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3JaVDZjMXdlSldSZ2I3THpqOXBMYXFzc2lvTVJuMXBUVHZESm02VnRWd2txakhiaHBUZFBZV1ZOdjRmaUc2ck5jR2lPZHhZVmRLM0wxOTBEWmJ1WWJBemgtRVQwSkt0ZWh3ZkRwWjc3UEdud3NMWV9KUC0zeHVfZmRqYU1iZUZERWc?oc=5",
-    "ts": 1798016480000,
-    "src": "Motorsport.com France",
-    "img": ""
-   },
-   {
-    "title": "L'écurie de F1 d'Alpine deviendra officiellement Gucci Racing en 2027",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0FJY2FjN3BaT0NweUhHR1Ixckhsc3RTRWJGSWZkd0R0SDhQWjA1WEJGa05LYjBtWFRvWXNxaUxfbWxER01ZRFNWZzVtRVRaaXhZck1tX0I1aFpDanoySXBxOHd3UzhuVDZtSHpUejJMT193bFBrVXpWOGR0aURrYXRIaEpCaklsLUtSWV94emNUWFc4?oc=5",
-    "ts": 1798015392000,
-    "src": "Hypebeast",
-    "img": ""
-   },
-   {
-    "title": "Temps en soufflerie en 2027 : combien chaque écurie de F1 obtient-elle ?",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXNEeHNtUUhwNmFZSUhCWi1qMl9XMUFBZzFnd0U1OWkwVVBLSE82di1OWmpLc1lWa05jV3k5eHdvQWxlb3lvUF9CTE9IdVV0YVhDbDlFbnFlX2dZZHF3UFJKU0V6VGl5dVppSXBVLXFmZjRlODhsTl9aT3doMXoxUU5GNGJHak0xa3BPMUxUeUdLRzNoS0c0?oc=5",
-    "ts": 1798012802000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "OFFICIAL RACE PROGRAMME - 2025 Sao Paulo Grand Prix",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaWVEVm1PN0NsZm5jandfSWo1ZnhHd05VQnRYYUhDSkJZeng2SnJWeWJDM25nQWFqX0ZjMVBhMzBaUmZLNWtSSWRYajZWSjE2anNTOHFSMmhwdXhiWWpUUDA3dnFOXzdMUGJGVUFJeW9MeVBKZ0dmMzJ1TGZmZDMtWVM0RE03MkNIYUlKb2pZOWZzMVhFR0VOOXFMUTJKUDBLUi1MV2N1c0tuTjUwdGhfVzJnRjNhWlRoWVhEeGhTdFpSd3VOVzFCNmpfeGNQd2xjNDZTOHFpd2tNTkRLenIwUUdkekhNX0RLamdqaVdkUXZ4UUF5?oc=5",
-    "ts": 1797991241000,
-    "src": "Formula 1",
-    "img": ""
-   }
-  ],
+  "f1": [],
   "football": [
    {
-    "title": "NFL : cette année pour Noël, cadeaux pour les QB remplaçants",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkdrQnZzRjJ4QjI4OU96VmJoUm9WcnRHWXM1Z1d3SWxBNGozRUdqTlpJYlZ6ejZ0LUFTWk9tRWVPQzhhS2FqSklwOWU1Ym5jSm1SVmpiZUhSUUZnOV9JUzVhNWhEQ25IaXl2M3ZHeFlGZ2JVZjVFM1dqdW1uTnpBV2lvOU9VN0MxRVVEb1g1YjRxYm5oR3p0Y2dHYWJOMWRfa0RYU3htTEM3WW5oQXY2VXdNZ3JEc1VybkhZMg?oc=5",
-    "ts": 1798025131000,
-    "src": "DAZN",
-    "img": ""
+    "title": "Charlie Becker prêt à passer au prochain niveau",
+    "link": "https://www.rds.ca/football/universitaire/article/charlie-becker-pret-a-passer-au-prochain-niveau/",
+    "ts": 1798066061000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/ARDGUTVSDJF2FOTZGM72VS64LY.jpg?auth=b8b8b97ff3d7917b9f4ec82fd13a58a39490c0db024709be1d35ce823da10420&smart=true&width=1120&height=630"
    },
    {
-    "title": "PSG. L’actionnaire Arctos lève 3,4 milliards de dollars",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVlEMnJ4Z2NSOExkelhPTUlTdGlWNTI1d09BYm5jRldDZjhwQkNYWGtzWFV3ZWRCZzBWNXRCcHg2TkYyUGxYRHJhM2d2QXRnODdWZXpybWNwMnVqVUFmbm5LVjRma1I4OGNVV1htZFJvYTNSSE5aYWU4ZEZ3TFV6Z1diVnJWc2VzOHVOOVBMOFlSNmxXeHh0SkliTEthbm1NM2ozWG5YT0dXT2JMYmgtZkN5Zw?oc=5",
-    "ts": 1798022112000,
-    "src": "Sportune",
-    "img": ""
-   },
-   {
-    "title": "Seahawks : le plan de Seattle pour tenir jusqu’aux Rams",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3VwUnhadDZyTXZTYjY4Y2tlLUF4bWZaNEN0ejg2aklMV0NnMXlKZ3llcjR4aC1CMWZZQUw5clBnV29abmlZUk9LWTNUSEVHbXJWN2ZRbEpmbUZlSEtNQV9iTGJTQTJlM09FRlNRUkUwS3Y3Mkg4T2s1M0RKUGhQSU5GQlJqbzZpeEpkZ0Y1aHF1ZnkzbmduNDE5MzVMRTFTNFhXeDVNOXo4d0tFRkgwci16ZDlpa1E?oc=5",
-    "ts": 1798018855000,
-    "src": "DAZN",
-    "img": ""
-   },
-   {
-    "title": "AFC Higher Remaining Seed joue contre AFC Lower Remaining Seed le 31 janv. 2027 à 22:00:00 UTC.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONTJ0Tk9JbXUycFVuamVOeGJaQzNIWC15QmpKb1FBTk1GWkttR0FYRjZLZEZIZjJmZnlub1FJTG9SeXgwdWNDZ3hDQlFPU2JBRXNWak9jdmVUNEdJaEVaZUZKbGtNUVR5S1lpNjRDU21iTXA4dENneDNVd253dVdvbjVmZFY0czdRNzcwS043R0kyNXlwcUlsXzFjZjZfUzh5eGJVVG1aZ0E1ZDhDS0ZyYUVBQQ?oc=5",
-    "ts": 1798011492000,
-    "src": "Sofascore",
-    "img": ""
+    "title": "Saison terminée pour Joe Milton",
+    "link": "https://www.rds.ca/football/nfl/article/saison-terminee-pour-joe-milton/",
+    "ts": 1798058824000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/M4NSMPJSDETVQYZZDHPAQ4ULP4.jpg?auth=0e598a4da7c48b0c17c15893531a438fff477f185c3a902c390175902ee2b638&smart=true&width=1400&height=933"
    },
    {
     "title": "Les 49ers mettent 3 botteurs à l'essai en vertu des ennuis de Eddy Pineiro",
@@ -217,34 +118,6 @@
     "img": "https://www.rds.ca/resizer/v2/2HFGKEZDLYS5L26KAKUPLOVVZE.jpg?auth=fc8f05c9f7b2d1a31e44b36222a2aeb742537e6733cf793227051648af2fdc8f&smart=true&width=1400&height=933"
    },
    {
-    "title": "Green Bay Packers / Houston Texans",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JVWZicXd2SjRLbXpseXJsdWhueDBzcjdWUjZObmhncXpYenR1eFJTbHJ4cHk0QkhrRUF2V2hHdW5oRld5b2Qtd015UWN6N1ltNFIwblpfMk9oaDViU3g3T2FkZmlNWFNuNk51ZU9ORjJTVG9Hb3NXdmVadHhmbUk?oc=5",
-    "ts": 1797989053000,
-    "src": "CANAL+",
-    "img": ""
-   },
-   {
-    "title": "CJ2K intronisé à l’anneau d’honneur des Titans lors d’une cérémonie privé",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeFhlY0liZWdzUGd5Q2NCeWhCTkpqVHVwaWRPa1VjWG53SzNMZmFoa01wOVpPbnFIOVk3djZ1dGJPWTA0bjNLMzVvNjRHb2FzSngxbGxFdEtkRDFPYVhnbnduX3FWRVI2MVl6Z3ROYm1hLXJzUDlDRV91NVYtWmxOZU5OZzZkN0NNRHRKbWtodVY3YUh1aXZ4dFBGNkM4bjJfZnk2WGk4djhXMl9IUDdB?oc=5",
-    "ts": 1797979387000,
-    "src": "RDS",
-    "img": ""
-   },
-   {
-    "title": "Kaelon Black — Statistiques NFL",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84QXZZSmEtajBtN3ZaZXRZRDhpMXlLNDhXYW8xRnhNdGJMaWxfTkFPM3NUbVgzYkI4LVE5UmdxRmlxa3c1cVNhX213blVmZHpYbllyV21mYVhiMjgwaTNDMmdZSG5kM0E?oc=5",
-    "ts": 1797979280000,
-    "src": "arsenalsports.ca",
-    "img": ""
-   },
-   {
-    "title": "Chronique Football | Le train de la NFL n'arrête jamais!",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00bnlnQlgwWjhOaGFtd2w1S0dzaHV3cmViOTg4eUE3VVByOVY1YXdpX0JiWTFLMmphRUN1SmhTZWppeWoxYld1akh0VENTbThwMkIwVjJvOWc2bThNU2NQdmh6NmlkcFptU0thNGJlTlM1MmVMT1V5d1R3?oc=5",
-    "ts": 1797978780000,
-    "src": "95.7 KYK",
-    "img": ""
-   },
-   {
     "title": "Daniel Jones serait le partant des Falcons",
     "link": "https://www.rds.ca/football/nfl/article/daniel-jones-serait-le-partant-des-falcons/",
     "ts": 1797978056000,
@@ -257,6 +130,48 @@
     "ts": 1797977157000,
     "src": "rds.ca",
     "img": "https://www.rds.ca/resizer/v2/ZRUFYZFGXYIBY5MP6KBQEKXK4Y.jpg?auth=bddaef9a81fe3402c2bfd7df4bc327a2488ae751150b67b4b669409f6ea81188&smart=true&width=1400&height=933"
+   },
+   {
+    "title": "Sortez vos calculatrices, c’est l’heure des probabilités!",
+    "link": "https://www.rds.ca/football/nfl/article/sortez-vos-calculatrices-cest-lheure-des-probabilites/",
+    "ts": 1797955106000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/TTSBXBNSOBCE7KIA7OEEFL6T6A.png?auth=2c7cf01c9a5ab2b7db6d56bdcc63489489518e3dd450a5905880b7d6b7bf8f05&smart=true&width=1920&height=1080"
+   },
+   {
+    "title": "DeVito se prend pour Mahomes à Kansas City",
+    "link": "https://www.rds.ca/football/nfl/article/devito-se-prend-pour-mahomes-a-kansas-city/",
+    "ts": 1797928628000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/LB3GCVQ6OBEGFDH6EYFT7VLGHM.jpg?auth=e62647f2c0d2b7342e2c05f653eeb1c63f919f41eec00e23b8376ce0ce4110e5&smart=true&width=5101&height=2869"
+   },
+   {
+    "title": "Howard aura la saison des Steelers entre les mains",
+    "link": "https://www.rds.ca/football/nfl/article/howard-aura-la-saison-des-steelers-entre-les-mains/",
+    "ts": 1797901973000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/SQCPMNSC5MD5DC6K2AI4A2FUDI.jpg?auth=0eae879e46592f096eac9b397b88ce2ffa260afeaf5ff7d2101741e309514e34&smart=true&width=1400&height=933"
+   },
+   {
+    "title": "Réactions exagérées : les Panthers c’est du sérieux, Mayfield vers la sortie",
+    "link": "https://www.rds.ca/football/nfl/article/reactions-exagerees-les-panthers-cest-du-serieux-mayfield-vers-la-sortie/",
+    "ts": 1797873121000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/2HDNS5IYOZDPRHOCFDJVXY6PH4.png?auth=274c95dab52024231f6424f225d525d48da1e856ad3c5645c9f5603cbd9be747&smart=true&width=1920&height=1080"
+   },
+   {
+    "title": "Un duel aux allures d’éliminatoires",
+    "link": "https://www.rds.ca/football/nfl/article/rds-des-20-h-15-un-duel-aux-allures-deliminatoires/",
+    "ts": 1797871775000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/REYK5TXLIFF4PBYBMRM5VWGR6U.png?auth=0cdb72b2d77b51d2f934910f21cc297b7878d7b56e3fcb931cd36be3f7313627&smart=true&width=1920&height=1080"
+   },
+   {
+    "title": "Les exploits de Gibbs ternis par la perte de St. Brown",
+    "link": "https://www.rds.ca/football/nfl/article/les-exploits-de-gibbs-ternis-par-la-perte-de-st-brown/",
+    "ts": 1797844153000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/KCLEFYUEDJESPBETQP5G27OEWU.jpg?auth=27ceaffbd5df10e4ec152c386d84039ed692193090efe75d66aace3bed894da0&smart=true&width=1024&height=683"
    }
   ]
  },
@@ -935,5 +850,7 @@
    }
   ]
  },
- "log": []
+ "log": [
+  "https://news.google.com/rss/search?q=Formule+1+when%3A3d&hl=fr-CA&gl=CA&ceid=CA%3Afr : HTTP Error 429: Too Many Requests"
+ ]
 }
