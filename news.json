@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "cat": "Grands titres",
+   "title": "L’Acadie perd un grand bâtisseur : Jean-Marie Nadeau n’est plus",
+   "link": "https://ici.radio-canada.ca/info/en-direct/1014767/jean-marie-nadeau-mort-deces",
+   "desc": "Le militant, chroniqueur et auteur acadien Jean-Marie Nadeau est décédé mercredi à l&#x27;âge de 78&nbsp;ans.",
+   "ts": 1798071562000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-marie-nadeau-acadien-deux.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+   "link": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone",
+   "desc": "Trois courtes trêves sont prévues pour les fêtes de fin d&#x27;année, dont une qui débute en soirée.",
+   "ts": 1798070107000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kiev-incendie-drone-maison.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les transports américains perturbés au jour le plus chargé de l’année dans les aéroports",
+   "link": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
+   "desc": "Un record de près de 50&nbsp;000&nbsp;vols sont programmés lors de la seule journée de mercredi aux&nbsp;États-Unis.",
+   "ts": 1798068976000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/delta-american-airlines-compagnies-aeriennes.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les sachets de nicotine causent de plus en plus d’intoxications accidentelles",
+   "link": "https://ici.radio-canada.ca/article/info/2309352/sachets-nicotine-intoxications-accidentelles",
+   "desc": "Les intoxications accidentelles par sachets de nicotine sont en hausse, selon des centres antipoison.",
+   "ts": 1798068267000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/zonnic-ontario-sachet-nicotine.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Violence à l’école : ce que cachent les 178 614 cas",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2563660/comprendre-violence-chez-enfants",
+   "desc": "Alors que le ministère de l’Éducation a dévoilé un portrait détaillé indiquant que 178 614 incidents de violence avaient été recensés en 2025-2026 dans les écoles québécoises, l’enjeu a fait beaucoup réagir dans les dern",
+   "ts": 1798067237000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violences-enfants.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+   "link": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
+   "desc": "Québec veut retirer des symboles juifs comme la ménorah, alors que l’étoile au sommet des sapins est épargnée.",
+   "ts": 1798064879000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/une-menorah-a-ete-installe-devant-lhotel-de-ville-de-westmount-quebec-demande-de-retirer-les-menorahs-juives-des-edifices-municipaux-sur-la-photo-menorah-signes-religieux-laicite-gouvernement-du-89811.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "6h d’attente à Québec pour un panier de Noël",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2563826/aide-alimentaire-six-heures-attente-pour-obtenir-denrees-a-quebec",
+   "desc": "Selon des bénévoles, une file record s’est formée pour les 1600 paniers distribués à La Bouchée Généreuse près de Fleur de Lys à Québec, alors qu’environ 600 personnes attendaient mercredi matin. Pour discuter de la situ",
+   "ts": 1798063913000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-alimentaire-bouchee-genereuse-paniers-dinde-file-4642.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les marchés boursiers défieront-ils encore l’incertitude économique?",
+   "link": "https://ici.radio-canada.ca/article/info/2309308/marches-boursiers-incertitude-economique",
+   "desc": "En 2026, l’indice S&amp;P/TSX à Toronto a progressé de près de 10&nbsp;% et le S&amp;P 500 a avancé d’environ 7&nbsp;%.",
+   "ts": 1798057419000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-bourse-stock-exchange-immeuble-40781.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Liban : la mobilisation du Hezbollah s’intensifie, des routes bloquées à Beyrouth",
+   "link": "https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth",
+   "desc": "Les partisans ont intensifié leur mobilisation contre le gouvernement qui veut désarmer le groupe pro-iranien.",
+   "ts": 1798056031000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liban-manifestation-conflit-desarmement-beyrouth.jpg"
+  },
+  {
    "cat": "Québec",
    "title": "S’imposer dans un marché des jeux de société en ébullition : le pari de Gladius",
    "link": "https://ici.radio-canada.ca/article/info/2305943/editions-gladius-jeux-societe-levis",
@@ -10,19 +82,19 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Ukraine : des frappes russes touchent un bâtiment abritant des travailleurs canadiens",
-   "link": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone",
-   "desc": "Trois&nbsp;courtes trêves sont prévues pour les fêtes de fin d&#x27;année, dont une qui débute mercredi en soirée.",
-   "ts": 1798050989000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-kiev-41357.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Les logiques impériales contre l’ONU",
    "link": "https://ici.radio-canada.ca/article/info/2309257/logiques-imperiales-contre-onu-analyse",
    "desc": "L&#x27;ONU n&#x27;a toujours pas de secrétaire général permanent, car le Conseil de sécurité ne peut s&#x27;entendre.",
    "ts": 1798048072000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/onu-assemblee-generale.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le PIB a progressé de 0,2 % en octobre grâce à l’extraction de ressources",
+   "link": "https://ici.radio-canada.ca/article/info/2309239/pib-hausse-canada-extraction-mine",
+   "desc": "Les secteurs de l’extraction minière, de pétrole et de gaz ont enregistré de fortes hausses en octobre.",
+   "ts": 1798046848000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/petrole-gaz-investissement-canada-prix-87208.png"
   },
   {
    "cat": "Québec",
@@ -34,14 +106,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "« Tout était simple avec lui » : le Québécois Yves Bélanger se souvient de Clint Eastwood",
-   "link": "https://ici.radio-canada.ca/article/info/2309246/mort-clint-eastwood-reactions-belanger-campanelli",
-   "desc": "Il laisse le souvenir d’un cinéaste qui travaillait à l&#x27;instinct aux Québécois qui ont collaboré avec lui.",
-   "ts": 1798044839000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/clint-eastwood-cas-richard-jewell.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Mémoires de Harper : sa version d’Idle No More critiquée par des historiens",
    "link": "https://ici.radio-canada.ca/article/autochtones/2309256/memoires-harper-idle-no-more-critiquee-historiens",
    "desc": "L’ex-premier ministre minimise le mouvement autochtone et s’en prend aux politiques de Justin Trudeau.",
@@ -50,7 +114,7 @@
   },
   {
    "cat": "Québec",
-   "title": "Aide alimentaire: six heures d’attente pour obtenir des denrées à Québec",
+   "title": "Aide alimentaire : six heures d’attente pour obtenir des denrées à Québec",
    "link": "https://ici.radio-canada.ca/article/info/2309222/aide-alimentaire-bouche-genereuse-record",
    "desc": "Au moins 1600 paniers de denrées alimentaires seront distribués seulement dans la journée du 23&nbsp;décembre.",
    "ts": 1798044500000,
@@ -60,17 +124,9 @@
    "cat": "Grands titres",
    "title": "Wab Kinew veut revoir les mandats des autorités de santé, dont Soins communs",
    "link": "https://ici.radio-canada.ca/article/info/2309236/kinew-soins-communs-changement-sante",
-   "desc": "Le premier ministre manitobain dit qu’il y a un potentiel pour fusionner Soins communs et l’ORSW.",
+   "desc": "Le premier ministre manitobain dit qu’il y a un potentiel pour fusionner Soins communs et&nbsp;l’ORSW.",
    "ts": 1798042978000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rancongiciel-hsc-winnipeg-cybersecurite.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
-   "link": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
-   "desc": "Québec veut retirer des symboles juifs comme la ménorah, alors que l’étoile au sommet des sapins est épargnée.",
-   "ts": 1798042704000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/une-menorah-a-ete-installe-devant-lhotel-de-ville-de-westmount-quebec-demande-de-retirer-les-menorahs-juives-des-edifices-municipaux-sur-la-photo-menorah-signes-religieux-laicite-gouvernement-du-89811.jpg"
   },
   {
    "cat": "Québec",
@@ -111,6 +167,14 @@
    "desc": "Voici un tour d&#x27;horizon de certaines des questions les plus fréquemment posées.",
    "ts": 1798034992000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/episodique/16x9/ca-sexplique-proteger-donnes-personnelles-cybersecurite-audionumerique.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Arts : Un chanteur de Québec devient la vedette de Star Academy en France",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2563109/arts-un-chanteur-quebec-devient-vadette-star-academy-en-france",
+   "desc": "",
+   "ts": 1798034920000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/emission/16x9/sprite-visuel-premiere-heure-ph-ohdio-2025.jpg"
   },
   {
    "cat": "Québec",
@@ -255,70 +319,6 @@
    "desc": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l’événement en 2027. Des résidents espèrent aussi des solut",
    "ts": 1797984231000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Sephora Kids : de quoi la peau des jeunes a-t-elle vraiment besoin?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562896/nouvelles-regionales",
-   "desc": "",
-   "ts": 1797980845000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Circulation avec Marc-André Boivin",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562897/sephora-kids-quoi-peau-jeunes-a-t-elle-vraiment-besoin",
-   "desc": "",
-   "ts": 1797980845000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Restrictions sur les puces américaines : Pékin menace de prendre des « contre-mesures »",
-   "link": "https://ici.radio-canada.ca/article/info/2309083/pekin-contre-mesures-restrictions-puces-americaines",
-   "desc": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales.",
-   "ts": 1797978177000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Famille décimée à Beauport : le chauffard recouvre une semi-liberté",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562973/famille-decimee-a-beauport-chauffard-recouvre-partiellement-sa-liberte",
-   "desc": "Éric Légaré, l’homme qui a tué quatre membres d’une même famille à Beauport en 2021 alors qu’il conduisait avec les facultés affaiblies, obtient une semi-liberté de six mois.&nbsp;",
-   "ts": 1797977570000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eric-legare-accident-mortel-dufferin-montmorency-beauport-quebec-45509.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les échecs technologiques de 2026",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562878/flops-techno-2026",
-   "desc": "En technologie, l&#x27;année 2026 aura été marquée par plusieurs revers majeurs. Selon le journaliste de La Presse Alain McKenna, OpenAI a fermé son outil vidéo Sora en mars, jugé trop énergivore et non rentable. Meta a ",
-   "ts": 1797977570000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tum-camionnette-tesla-presentation-pick-up-elon-musk.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Annulation de Seul ensemble : PKP donne 353 000 $ pour les artistes impayés",
-   "link": "https://ici.radio-canada.ca/article/info/2309142/don-pierre-karl-peladeau-seul-ensemble-artistes-impayes",
-   "desc": "La Fondation Éloize versera l&#x27;entièreté de la somme aux artistes, aux artisans et aux techniciens impayés.",
-   "ts": 1797976193000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crtc-pierre-karl-peladeau-3.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "SpaceX récupère le deuxième étage de sa mégafusée Starship, réussissant un doublé",
-   "link": "https://ici.radio-canada.ca/article/info/2309103/spacex-starship-fusee-espace-historique",
-   "desc": "Le géant aéronautique a réalisé une récupération historique après le retour réussi du propulseur la veille.",
-   "ts": 1797972572000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-6126.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
-   "link": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve",
-   "desc": "L&#x27;Isle-aux-Coudres veut que la Société des traversiers du Québec bonifie son plan d’urgence.",
-   "ts": 1797969280000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stq-nm-joseph-savard-lisle-aux-coudres-saint-joseph-de-la-rive-charlevoix.jpg"
   }
  ]
 }
