@@ -2,6 +2,22 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale",
+   "link": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce",
+   "desc": "Cette prolongation vise à «&nbsp;éviter des interruptions évitables à l&#x27;économie&nbsp;», selon le secrétaire au Trésor.",
+   "ts": 1798088491000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-xi-jinping-67969.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "« Le chemin de Noël » de retour pour une 10e année",
+   "link": "https://ici.radio-canada.ca/videos/1-10843172/chemin-noel-retour-pour-une-10e-annee",
+   "desc": "Le comédien Rémy Girard et le chef d'orchestre Bernard Labadie seront du concert « Le chemin de Noël » au Palais Montcalm mercredi soir.",
+   "ts": 1798072735000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/remy-girard-chemins-noel-palais-montcalm-quebec.png"
+  },
+  {
+   "cat": "Grands titres",
    "title": "L’Acadie perd un grand bâtisseur : Jean-Marie Nadeau n’est plus",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014767/jean-marie-nadeau-mort-deces",
    "desc": "Le militant, chroniqueur et auteur acadien Jean-Marie Nadeau est décédé mercredi à l&#x27;âge de 78&nbsp;ans.",
@@ -12,7 +28,7 @@
    "cat": "Grands titres",
    "title": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
    "link": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone",
-   "desc": "Trois courtes trêves sont prévues pour les fêtes de fin d&#x27;année, dont une qui débute en soirée.",
+   "desc": "Cette série de frappes russes a endommagé une installation de travailleurs du gouvernement du&nbsp;Canada.",
    "ts": 1798070107000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kiev-incendie-drone-maison.jpg"
   },
@@ -20,7 +36,7 @@
    "cat": "Grands titres",
    "title": "Les transports américains perturbés au jour le plus chargé de l’année dans les aéroports",
    "link": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
-   "desc": "Un record de près de 50&nbsp;000&nbsp;vols sont programmés lors de la seule journée de mercredi aux&nbsp;États-Unis.",
+   "desc": "Un record de près de 50&nbsp;000&nbsp;vols sont prévus mercredi aux&nbsp;États-Unis.",
    "ts": 1798068976000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/delta-american-airlines-compagnies-aeriennes.jpg"
   },
@@ -194,14 +210,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions",
-   "link": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee",
-   "desc": "Donald Trump avait déclaré que «&nbsp;quelque chose de très spectaculaire&nbsp;» se produirait à Cuba d&#x27;ici deux ans.",
-   "ts": 1798030030000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prison-cuba.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "En 2027, Lorne Doerkson a plusieurs priorités, dont l’abrogation de la DRIPA",
    "link": "https://ici.radio-canada.ca/article/info/2309129/entrevue-fin-2026-lorne-doerkson",
    "desc": "Le premier ministre de la Colombie-Britannique souhaite stimuler l&#x27;économie en&nbsp;2027.",
@@ -281,22 +289,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/touristes-hiver-redoux-printemps-vieux-quebec-rue-saint-jean-pluie.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "« Pas de plan immédiat » sur l’Iran, affirme Trump après sa rencontre avec Eisenkot",
-   "link": "https://ici.radio-canada.ca/article/info/2309161/eisenkot-rencontre-trump-premier-echange-floride",
-   "desc": "La veille de cette rencontre, l’ex-premier ministre Nétanyahou a critiqué son successeur.",
-   "ts": 1797992590000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eisenkot-trump-66893.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Des puces Nvidia retrouvées dans des drones iraniens",
-   "link": "https://ici.radio-canada.ca/article/info/2309172/puces-nvidia-drones-iraniens-new-york-times",
-   "desc": "Les puces auraient été acheminées en Iran via l&#x27;Asie du Sud-Est et la&nbsp;Chine.",
-   "ts": 1797986200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nvidia-logo-processeurs-cartes-graphiques.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Les Choristes en ciné-concert revient au Grand Théâtre",
    "link": "https://ici.radio-canada.ca/videos/1-10842380/choristes-en-cine-concert-revient-au-grand-theatre",
@@ -319,6 +311,14 @@
    "desc": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l’événement en 2027. Des résidents espèrent aussi des solut",
    "ts": 1797984231000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Sephora Kids : de quoi la peau des jeunes a-t-elle vraiment besoin?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562896/nouvelles-regionales",
+   "desc": "",
+   "ts": 1797980845000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
   }
  ]
 }
