@@ -2,6 +2,54 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Météo : près de 26 000 adresses privées de courant en ce matin de Noël",
+   "link": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
+   "desc": "Un système météo provoquant de la neige, de la pluie et du vent se déplace au&nbsp;Québec.",
+   "ts": 1798210218000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-generique-nuit-camion-pannes-hydro-quebec-10-octobre-logo-hydro-quebec-62273.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’objet abattu dans le ciel de la Finlande serait un missile de croisière russe",
+   "link": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
+   "desc": "Un tel évènement n&#x27;est pas arrivé en Finlande depuis la Seconde Guerre mondiale.",
+   "ts": 1798203387000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/filande-missile-russe-64102.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Maire le jour, Père Noël pendant les Fêtes",
+   "link": "https://ici.radio-canada.ca/article/info/2309124/marc-dupuis-maire-mattice",
+   "desc": "Depuis 25 ans, Marc Dupuis incarne le père Noël tout en étant maire de Mattice-Val-Côté depuis 2018.",
+   "ts": 1798192800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-dupuis-maire-pere-noel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les hauts et les bas de l’olympisme en 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
+   "desc": "Des Jeux de Milan-Cortina au sous-financement des athlètes canadiens, l&#x27;année a été fertile en événements.",
+   "ts": 1798189200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/klaebo-50-km-ski-de-fond.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Robert Charlebois, toujours aussi passionné",
+   "link": "https://ici.radio-canada.ca/article/info/2309374/robert-charlebois-toujours-aussi-passionne-entrevue",
+   "desc": "Patrice Roy a rencontré Robert Charlebois lors d’une journée grise, dans son chalet des Laurentides",
+   "ts": 1798189200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/robert-charlebois-entrevue-patrice-roy-7855.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’Hôtel Rocher-Blanc, lieu mythique du Bas-du-Fleuve",
+   "link": "https://ici.radio-canada.ca/article/info/recit/18104/auberge-jeunesse-temple-rimouski-archives",
+   "desc": "Cet hôtel, rasé par les flammes en&nbsp;1979, a été le témoin de plusieurs époques fascinantes.",
+   "ts": 1798189200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-rocher-blanc-archives-rimouski-histoire-conducteur.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
    "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
    "desc": "Le président américain semble écarter la perspective d&#x27;une intervention contre l&#x27;île avant la fin de l&#x27;année.",
@@ -15,14 +63,6 @@
    "desc": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.",
    "ts": 1798166280000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/topix-christmas-bestof-horizontal-essential-pope.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Pannes de courant dans plusieurs régions du Québec à la veille de Noël",
-   "link": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec",
-   "desc": "Les principales régions touchées par ces pannes sont la Montérégie et l&#x27;Estrie.",
-   "ts": 1798165202000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meteo-noel-hiver-verglas-pluie-verglacante-gel-sapin.jpg"
   },
   {
    "cat": "Grands titres",
@@ -279,46 +319,6 @@
    "desc": "Dans un texte de La Presse , on peut y lire plusieurs témoignages de parents qui parlent de la dépendance de leurs enfants aux jeux de hasard en ligne. Pour discuter de ce phénomène grimpant, Anne Elizabeth Lapointe, dir",
    "ts": 1798031242000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casino-en-ligne-poker-adolescent-jeune-garcon.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Ouvert ou fermé pendant les congés de Noël?",
-   "link": "https://ici.radio-canada.ca/article/info/2309123/ouvert-ferme-conges-de-noel-24-25-26-decembre-fetes",
-   "desc": "Aperçu des commerces ouverts ou fermés les 24, 25 et 26 décembre.",
-   "ts": 1798016400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/bouteille-vin-saq.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Seuls sur une île, mais unis par l’entraide",
-   "link": "https://ici.radio-canada.ca/article/info/2309025/isles-grues-dernier-bateau-soutien-domicile",
-   "desc": "Les résidents de L’Isle-aux-Grues s’apprêtent à passer un autre hiver sans services de soutien à domicile.",
-   "ts": 1798016400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/isles-aux-grues-dernier-bateau.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Pluie et verglas mettront la table pour un Noël vert à Québec dès mercredi",
-   "link": "https://ici.radio-canada.ca/article/info/2309106/noel-pluie-verglas-region-quebec",
-   "desc": "Les précipitations feront vraisemblablement fondre la neige au sol.",
-   "ts": 1798016400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/touristes-hiver-redoux-printemps-vieux-quebec-rue-saint-jean-pluie.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les Choristes en ciné-concert revient au Grand Théâtre",
-   "link": "https://ici.radio-canada.ca/videos/1-10842380/choristes-en-cine-concert-revient-au-grand-theatre",
-   "desc": "Le film culte qui a touché plus de 15 millions de spectateurs reprend vie sur scène dans une expérience musicale unique où l’émotion du cinéma rencontre la puissance d’un orchestre symphonique.",
-   "ts": 1797984800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cine-concert-les-choristes-.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "L'industrie du voyage transformée par la crise à Cuba",
-   "link": "https://ici.radio-canada.ca/videos/1-10842378/industrie-voyage-transformee-par-crise-a-cuba",
-   "desc": "Les voyages non essentiels sont toujours déconseillés à Cuba. Comment l'industrie du voyage s'est-elle adaptée au retrait de cette destination soleil fort populaire? Les explications d'Edouard Dubois.",
-   "ts": 1797984621000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-tourisme-varadero-17928.jpg"
   }
  ]
 }
