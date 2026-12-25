@@ -2,6 +2,54 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
+   "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
+   "desc": "Le président américain semble écarter la perspective d&#x27;une intervention contre l&#x27;île avant la fin de l&#x27;année.",
+   "ts": 1798169902000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
+   "link": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
+   "desc": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.",
+   "ts": 1798166280000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/topix-christmas-bestof-horizontal-essential-pope.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Pannes de courant dans plusieurs régions du Québec à la veille de Noël",
+   "link": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec",
+   "desc": "Les principales régions touchées par ces pannes sont la Montérégie et l&#x27;Estrie.",
+   "ts": 1798165202000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meteo-noel-hiver-verglas-pluie-verglacante-gel-sapin.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Neige, vent et pluies torrentielles : le ciel se déchaîne sur les États-Unis avant Noël",
+   "link": "https://ici.radio-canada.ca/article/info/2309541/etats-unis-tempete-meteo-noel",
+   "desc": "Jeudi, plus de 6600&nbsp;vols ont été retardés et plus de 700 annulés aux États-Unis.",
+   "ts": 1798160833000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etats-unis-noel-intemperies.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les précipitations jouent les trouble-fêtes dans la grande région de Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2309531/pluie-inondation-riviere-surveillance",
+   "desc": "Des municipalités surveillent attentivement l’état des cours d’eau.",
+   "ts": 1798154528000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-beauport-inondation-24-decembre-2026.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+   "link": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor",
+   "desc": "Le Conseil du Trésor impose aux fonctionnaires d’être au bureau quatre jours par semaine depuis le 6&nbsp;juillet.",
+   "ts": 1798153174000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonction-publique-edifice-ottawa.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Le Canadien Kutryk dans l’espace pour réparer en urgence un système de refroidissement",
    "link": "https://ici.radio-canada.ca/article/info/2309436/astronaute-canadien-joshua-kutryk-sortie-espace-ssi",
    "desc": "L&#x27;objectif était de résoudre un problème de refroidissement dans la Station spatiale internationale.",
@@ -34,11 +82,11 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
-   "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
-   "desc": "Le président américain semble écarter la perspective d&#x27;une intervention contre l&#x27;île avant la fin de l&#x27;année.",
-   "ts": 1798147093000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png"
+   "title": "Trump n’opposera pas son veto à la loi sur la restriction des exportations de puces",
+   "link": "https://ici.radio-canada.ca/article/info/2309518/trump-loi-restriction-exportations-puces",
+   "desc": "Le président américain en a fait l’annonce jeudi, malgré ses réserves et le risque d’une riposte de Pékin.",
+   "ts": 1798147872000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-g20-coral-miami.jpg"
   },
   {
    "cat": "Grands titres",
@@ -63,14 +111,6 @@
    "desc": "Le courant a été coupé par mesure préventive, donc les artisans doivent s’adapter.",
    "ts": 1798138126000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tue-du-tresor.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
-   "link": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor",
-   "desc": "Le Conseil du Trésor impose aux fonctionnaires d’être au bureau quatre jours par semaine depuis le 6&nbsp;juillet.",
-   "ts": 1798138105000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonction-publique-edifice-ottawa.jpg"
   },
   {
    "cat": "Grands titres",
@@ -127,14 +167,6 @@
    "desc": "Rencontre avec deux bénévoles de la maison de soins de fin de vie Marie-Élisabeth, à Rimouski.",
    "ts": 1798102800000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maison-marie-elisabeth-palliatifs-lise-robitaille.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "10 albums d’ici à surveiller en 2027",
-   "link": "https://ici.radio-canada.ca/article/info/2309345/nouveaux-albums-quebec-canada-sorties-2027",
-   "desc": "De Charlotte Cardin à Lisa LeBlanc, 2027&nbsp;s&#x27;annonce riche en nouveautés musicales de nombreux artistes.",
-   "ts": 1798102800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/charlotte-cardin-nouvel-album-midnight-mon-amour.jpg"
   },
   {
    "cat": "Québec",
@@ -287,38 +319,6 @@
    "desc": "Les voyages non essentiels sont toujours déconseillés à Cuba. Comment l'industrie du voyage s'est-elle adaptée au retrait de cette destination soleil fort populaire? Les explications d'Edouard Dubois.",
    "ts": 1797984621000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-tourisme-varadero-17928.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La congestion liée au Marché de Noël dans le viseur du conseil de quartier",
-   "link": "https://ici.radio-canada.ca/videos/1-10842377/congestion-liee-au-marche-noel-dans-viseur-conseil-quartier",
-   "desc": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l’événement en 2027. Des résidents espèrent aussi des solut",
-   "ts": 1797984231000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Sephora Kids : de quoi la peau des jeunes a-t-elle vraiment besoin?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562896/nouvelles-regionales",
-   "desc": "",
-   "ts": 1797980845000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Circulation avec Marc-André Boivin",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562897/sephora-kids-quoi-peau-jeunes-a-t-elle-vraiment-besoin",
-   "desc": "",
-   "ts": 1797980845000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Famille décimée à Beauport : le chauffard recouvre une semi-liberté",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562973/famille-decimee-a-beauport-chauffard-recouvre-partiellement-sa-liberte",
-   "desc": "Éric Légaré, l’homme qui a tué quatre membres d’une même famille à Beauport en 2021 alors qu’il conduisait avec les facultés affaiblies, obtient une semi-liberté de six mois.&nbsp;",
-   "ts": 1797977570000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eric-legare-accident-mortel-dufferin-montmorency-beauport-quebec-45509.jpg"
   }
  ]
 }
