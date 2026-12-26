@@ -2,27 +2,51 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Météo : plus de 15 000 adresses privées de courant",
+   "title": "Inondations et pannes de courant au Québec pour le jour de Noël",
    "link": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
-   "desc": "Un système météo provoquant de la neige, de la pluie et du vent se déplace au&nbsp;Québec.",
-   "ts": 1798231177000,
+   "desc": "Un système météo qui provoque de la neige, de la pluie et du vent se&nbsp;déplace au&nbsp;Québec.",
+   "ts": 1798251000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-quebec-panne-55015.jpg"
   },
   {
-   "cat": "Québec",
+   "cat": "Grands titres",
+   "title": "Fin de la trêve de Noël entre la Russie et l’Ukraine, des explosions entendues à Kiev",
+   "link": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
+   "desc": "La première de trois trêves pour les Fêtes a&nbsp;pris fin vendredi soir.",
+   "ts": 1798248186000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-guerre-militaire-zaporijia-repas-souper-noel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des pirates informatiques ont accédé aux données des clients de HelloFresh",
+   "link": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",
+   "desc": "HelloFresh est une multinationale connue pour ses repas à cuisiner.",
+   "ts": 1798245096000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hellofresh-boite.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+   "link": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
+   "desc": "Cet événement survient alors que la Finlande a abattu un&nbsp;engin volant mercredi.",
+   "ts": 1798243747000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/filande-missile-russe-64102.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un groupe irakien allié de l’Iran revendique une attaque contre le Koweït",
+   "link": "https://ici.radio-canada.ca/article/info/2309591/kataeb-hezbollah-irak-iran-attaque-koweit",
+   "desc": "Le groupe affirme riposter à une attaque américaine survenue lundi.",
+   "ts": 1798238018000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/irak-militaire-hezbollah-drone-etats-unis.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
    "link": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel",
    "desc": "Les évacués avaient regagné leur domicile ou avaient été relogés dans la nuit de jeudi à vendredi.",
    "ts": 1798226823000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/inondations-sinistres-pluie-evacuations-noel-7840.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’objet abattu dans le ciel de la Finlande serait un missile de croisière russe",
-   "link": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
-   "desc": "Un tel évènement n&#x27;est pas arrivé en Finlande depuis la Seconde Guerre mondiale.",
-   "ts": 1798222151000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/filande-missile-russe-64102.jpg"
   },
   {
    "cat": "Grands titres",
@@ -42,27 +66,11 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Une attaque russe fait deux morts; Moscou et Kiev s’accusent d’avoir violé la trêve",
-   "link": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
-   "desc": "La première de trois trêves pour les Fêtes doit prendre fin vendredi soir.",
-   "ts": 1798213542000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-sapin-filet-drones.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Maire le jour, Père Noël pendant les Fêtes",
+   "title": "Maire le jour, père Noël pendant les Fêtes",
    "link": "https://ici.radio-canada.ca/article/info/2309124/marc-dupuis-maire-mattice",
-   "desc": "Depuis 25 ans, Marc Dupuis incarne le père Noël tout en étant maire de Mattice-Val-Côté depuis 2018.",
+   "desc": "Depuis 25 ans, Marc Dupuis incarne le père Noël tout en étant maire de Mattice-Val Côté depuis&nbsp;2018.",
    "ts": 1798192800000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-dupuis-maire-pere-noel.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les hauts et les bas de l’olympisme en 2026",
-   "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
-   "desc": "Des Jeux de Milan-Cortina au sous-financement des athlètes canadiens, l&#x27;année a été fertile en événements.",
-   "ts": 1798189200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/klaebo-50-km-ski-de-fond.jpg"
   },
   {
    "cat": "Grands titres",
@@ -74,27 +82,19 @@
   },
   {
    "cat": "Grands titres",
+   "title": "Les hauts et les bas de l’olympisme en 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
+   "desc": "Des Jeux de Milan-Cortina au sous-financement des athlètes canadiens, l&#x27;année a été fertile en événements.",
+   "ts": 1798189200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/klaebo-50-km-ski-de-fond.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "L’Hôtel Rocher-Blanc, lieu mythique du Bas-du-Fleuve",
    "link": "https://ici.radio-canada.ca/article/info/recit/18104/auberge-jeunesse-temple-rimouski-archives",
    "desc": "Cet hôtel, rasé par les flammes en&nbsp;1979, a été le témoin de plusieurs époques fascinantes.",
    "ts": 1798189200000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-rocher-blanc-archives-rimouski-histoire-conducteur.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
-   "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
-   "desc": "Le président américain semble écarter la perspective d&#x27;une intervention contre l&#x27;île avant la fin de l&#x27;année.",
-   "ts": 1798169902000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
-   "link": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
-   "desc": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.",
-   "ts": 1798166280000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/topix-christmas-bestof-horizontal-essential-pope.jpg"
   },
   {
    "cat": "Québec",
