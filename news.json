@@ -2,11 +2,51 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "La science en 2026",
+   "link": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
+   "desc": "Rétrospective des découvertes et des réalisations scientifiques qui ont marqué les 12﻿&nbsp;derniers mois.",
+   "ts": 1798275600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/revue-science-2026.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le Code d’épicerie fonctionne-t-il? Les avis sont partagés après un an",
+   "link": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee",
+   "desc": "Loblaw, Metro, Empire/Sobeys, Walmart et Costco y ont adhéré, mais des fournisseurs se plaignent de problèmes.",
+   "ts": 1798275600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epicerie-legumes-supermarche.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "2026, l’année du retour en force du cinéma",
+   "link": "https://ici.radio-canada.ca/article/info/2309336/2026-annee-retour-force-cinema",
+   "desc": "Le cinéma en salle n’a jamais été aussi populaire depuis la pandémie de COVID-19.",
+   "ts": 1798275600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/tttt-entrevue-odyssee.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "10 moments qui ont marqué la planète soccer en 2026",
+   "link": "https://ici.radio-canada.ca/article/sports/2297879/bilan-soccer-2026-coupe-monde-canada-infantino-roses-cfm",
+   "desc": "Le parcours du Canada à la Coupe du monde et les critiques envers la FIFA ont marqué les esprits.",
+   "ts": 1798275600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fifa-canada-stephen-eustaquio.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Inondations et pannes de courant au Québec pour le jour de Noël",
    "link": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
    "desc": "Un système météo qui provoque de la neige, de la pluie et du vent se&nbsp;déplace au&nbsp;Québec.",
-   "ts": 1798251000000,
+   "ts": 1798260935000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-quebec-panne-55015.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Brésil : Sao Paulo vit son 25 décembre le plus chaud en 83 ans",
+   "link": "https://ici.radio-canada.ca/article/info/2309606/bresil-record-chaleur-noel",
+   "desc": "4086&nbsp;personnes ont été prises en charge pour des complications «&nbsp;possiblement liées à la chaleur&nbsp;».",
+   "ts": 1798254371000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bresil-63315.jpg"
   },
   {
    "cat": "Grands titres",
@@ -279,46 +319,6 @@
    "desc": "Les résidents de L’Isle-aux-Grues s’apprêtent à passer un autre hiver sans services de soutien à domicile.",
    "ts": 1798016400000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/isles-aux-grues-dernier-bateau.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Pluie et verglas mettront la table pour un Noël vert à Québec dès mercredi",
-   "link": "https://ici.radio-canada.ca/article/info/2309106/noel-pluie-verglas-region-quebec",
-   "desc": "Les précipitations feront vraisemblablement fondre la neige au sol.",
-   "ts": 1798016400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/touristes-hiver-redoux-printemps-vieux-quebec-rue-saint-jean-pluie.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les Choristes en ciné-concert revient au Grand Théâtre",
-   "link": "https://ici.radio-canada.ca/videos/1-10842380/choristes-en-cine-concert-revient-au-grand-theatre",
-   "desc": "Le film culte qui a touché plus de 15 millions de spectateurs reprend vie sur scène dans une expérience musicale unique où l’émotion du cinéma rencontre la puissance d’un orchestre symphonique.",
-   "ts": 1797984800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cine-concert-les-choristes-.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "L'industrie du voyage transformée par la crise à Cuba",
-   "link": "https://ici.radio-canada.ca/videos/1-10842378/industrie-voyage-transformee-par-crise-a-cuba",
-   "desc": "Les voyages non essentiels sont toujours déconseillés à Cuba. Comment l'industrie du voyage s'est-elle adaptée au retrait de cette destination soleil fort populaire? Les explications d'Edouard Dubois.",
-   "ts": 1797984621000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-tourisme-varadero-17928.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La congestion liée au Marché de Noël dans le viseur du conseil de quartier",
-   "link": "https://ici.radio-canada.ca/videos/1-10842377/congestion-liee-au-marche-noel-dans-viseur-conseil-quartier",
-   "desc": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l’événement en 2027. Des résidents espèrent aussi des solut",
-   "ts": 1797984231000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Sephora Kids : de quoi la peau des jeunes a-t-elle vraiment besoin?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2562896/nouvelles-regionales",
-   "desc": "",
-   "ts": 1797980845000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/visuel-cest-encore-mieux-lapres-midi-ceml-quebec-ohdio-2025.jpg"
   }
  ]
 }
