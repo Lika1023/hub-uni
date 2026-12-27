@@ -1,7 +1,42 @@
 {
- "at": 1798390768518,
+ "at": 1798410281191,
  "news": {
   "hockey": [
+   {
+    "title": "Dès 18 h 30 sur RDS : le CH sans Larkin et Slaf face aux Stars; Berard rappelé",
+    "link": "https://www.rds.ca/hockey/canadiens/article/des-18-h-30-avec-ou-sans-larkin-et-slaf-le-ch-veut-poursuivre-sa-sequence/",
+    "ts": 1798410936000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/CIEZI363S5GKVPNMKIYDMOZR4I.jpg?auth=8090aa6ad1be4e73788b4bd6106a2a5bfd2533fadd2cee74de42bf9751f9539f&smart=true&width=1024&height=683"
+   },
+   {
+    "title": "Canadien-Stars : deux autres absents de taille confirmés pour le match",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2Z3OEhKR2s4RWZLa19OcUZSNXRIY19KcEJlN0pSZEF0bXIwTE0yRTVGaVBWWm9KbkM2SVE3YW9tVENKcVJveF9TbmY2MkRFamt4UWJtNzdsbmt2eEp1TUstMDUtbTN2cjdrUFd6aVNLSUE3aUZTdHpmb2xnYmo5bnVOVkFXeXJ6MjBDMzM2MDVCVDhNVzNLRUhvekV5OGVGbUpxbzRlZmtKb21IQzdxS1Z5aGdaUHRaSFNEYkNuMlczSm5jazN5a1RQa080VHp4TTQybw?oc=5",
+    "ts": 1798407201000,
+    "src": "Rumeurs de Transaction",
+    "img": ""
+   },
+   {
+    "title": "L'hécatombe au centre pourrait forcer le Canadien à viser une supervedette",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YzhIejJGWmo2Nm5aUzdCLWFhMHI0aHBTaXJyMlhMdV9zMmM5UEMzbG9WV1NVTW5hM0pXRDFrblZIU1hHS19jR21WRVRkbE52ZS1yTmQyWHRPZEE0QkE?oc=5",
+    "ts": 1798406900000,
+    "src": "Marqueur.com",
+    "img": ""
+   },
+   {
+    "title": "Canadiens de Montréal : Slafkovsky et Larkin absents",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcllrcUs1R2J2Y2h3dS01WUxLLTJEaURwVnFLY2dDdlB6ZWptM0xyZTQ0YWc2ajRmM0JZWWZ5eEhLd3FZaE5GeFoxa1c0N2UzLUdWa0FyS3Noa3lSbFRwcWlnUVhWMHJTSHl3ejZ6LU1CbzZ0Q0Rab1FtX3NSajYwVklzV0hyZjdETTQwWlY4R254OFM5Rm45VjVSWGFCSEl3U3hLYjdhVnpSUExqT29uQkFWRUtCaTQ?oc=5",
+    "ts": 1798406290000,
+    "src": "KarloBag.eu",
+    "img": ""
+   },
+   {
+    "title": "Blessure de Larkin : il faudrait rouvrir la porte à Sidney Crosby à Montréal",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTMzTS1kcG8xTFhyNjBWODdCNUc1cmVnVld1aVM4bXhqcUgzOHktNXlfZXp5M2doUVM2dE5TMzBNcVAzM3VLRFhkR1U0NWJpWUdNOW9WVi00WWhYbVVVLVNmaU5JcW8tM0dIa1Z4dk1OUlhERmRFTF83NDg2elQ5VVRTMlRzcXF3aUZyOGhoRllsVFFWX0EwV2pnbWtyWEJFUV9vcXpOU09BRVJX?oc=5",
+    "ts": 1798405425000,
+    "src": "DansLesCoulisses.com",
+    "img": ""
+   },
    {
     "title": "Ivan Demidov consultera un spécialiste à New York",
     "link": "https://www.rds.ca/hockey/canadiens/article/ivan-demidov-consultera-un-specialiste-a-new-york/",
@@ -10,170 +45,163 @@
     "img": "https://www.rds.ca/resizer/v2/5N2U67L5NBFPPGWUIUM7L7RZPU.jpg?auth=027ba943c306e6a4fd207f2bcd9410b9c76455e28161867668d541d4df1e7202&smart=true&width=3000&height=1963"
    },
    {
-    "title": "Dès 18 h 30 sur RDS : le CH sans Larkin et Slaf face aux Stars; Berrard rappelé",
-    "link": "https://www.rds.ca/hockey/canadiens/article/des-18-h-30-avec-ou-sans-larkin-et-slaf-le-ch-veut-poursuivre-sa-sequence/",
-    "ts": 1798401730000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/CIEZI363S5GKVPNMKIYDMOZR4I.jpg?auth=8090aa6ad1be4e73788b4bd6106a2a5bfd2533fadd2cee74de42bf9751f9539f&smart=true&width=1024&height=683"
-   },
-   {
-    "title": "Le Canadien | Larkin et Slafkovský absents pour une période indéterminée",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3ZjT3g1ZGF6N1haYlBHQ19UZWpVbW40cWtCVkRPU2RpMVd6WWpwSVdhVWlTd1h2M2JwTjJySy1xUEVJcWE4T3lGTllWV1JOa2xrd2UwMTdhTVJpcVNHNTJ4VzFUVWRTaE5wa3hfNHEzU1JZbEZMWXRHd0JkZFZTQnlvXzY2SW8tM0lsSkRWS0xQYmFTZWRTblZrZTh1T1cwZDJmMExuaVM4QUNMQldHZXRvNk9Tb0p5NlhBajZjWlY?oc=5",
-    "ts": 1798389888000,
-    "src": "La Presse",
+    "title": "Dallas débarque au Centre Bell sans ses meilleurs éléments",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1FrblE3eDZsTWhvOUEzMmNJdVZjcmVxb1NaQ1FxQWt4VzNDcl84bHBQWlVXc3JDSENCeW4wMV84Z0ZBT2RJbk91ckVTeDlBMjVocU5kcHdzSENiZEFoLVhYanNnWEtfWHVPV1FYcVVwaksxSDlQMkpqd1dZcHhqWWh1VEFBRTNJYXpOSFVERzlkVlcwY210N1BUckgtSTJYZEJ6RDdjSldaLVlObmg3M1R3dw?oc=5",
+    "ts": 1798403614000,
+    "src": "TSLH",
     "img": ""
    },
    {
-    "title": "Canadiens : Ivan Demidov consultera un spécialiste à New York",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDBoS0czaHY4Y1lsM3hoNVJGYlZSWFYtdXR5S09yQUVXekZWdXN6d0ticzdXSzJJckNyZG96OFB3OXY3dU9lYkJiMWN1UUh4b1VBd0VpLU1COVZBNEhxQllTTnJETXhlek0wVURGZ010WmNSVkY4MnN3cDdpcnVxeFpqaV92b29iengwb1pXNU1uMmlDNHo0WGl3?oc=5",
-    "ts": 1798389636000,
-    "src": "RDS",
+    "title": "Le Canadien s'ennuie-t-il de Kirby Dach?",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWVJDa0VPRENpMTdOSklOUWNCR2NMYUpoVjBEeDh3ZndJR0ZBelg4ek5abmRjUzNtSVc1TUNKVVRIbmgwa2oxV3RXbjNRUzlEaW9WVnFkeUtVY1hEbmk5NjI2M2lUajJ5X2hLeVF0SVJtVzZCLXdYUE0tTXo2eFhIZmN0andWS2JETXRn?oc=5",
+    "ts": 1798402247000,
+    "src": "Le Journal de Montréal",
     "img": ""
    },
    {
-    "title": "Le Canadien effectue une annonce concernant les blessures de Dylan Larkin, Juraj Slafkovsky et Ivan Demidov",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbG43emVBQ2VKVzBuR0ZpMlFsV3F0TnNNN2VITlZXd05ZUEU5VEw1R1hsbFROUmRCTS11cGttU0dMSEE5ZUxwNlFpdy1GNlF1R0ppSDJwa3l5QXJST0Zpa01pYWdDM1R2dy1yM2d6UXp4YUNyaE1lcEhwRW9UZnFLTmpfS1BLMmM5RWtYcTlLNnpRQjhjeEExYldZUW8yYjVZM3RuZ3JwdndJTU1lUjdaQmN0MDZybGxUQmFwc2lPZGhhMUkwUVhXeTdtRGZOb1k5V1pDSjM2UkZGV0VFZGNuMXlKMWluampPR2tISTAzV3lrWUpfOE44cHRMTVFpcm1ieXZXN0w3QQ?oc=5",
-    "ts": 1798389391000,
-    "src": "Rumeurs de Transaction",
-    "img": ""
-   },
-   {
-    "title": "Un jeune attaquant du Canadien quitte d'urgence pour New York et deux autres tombent au combat",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDdEhCTk1WenpkN3dhcTFZenBlZnZDNkMwcmZnNmZqVVJBS2JaZnBabm1tc29iOHk4UGVGOFNHQ2dDc0dGR1cwNnQzWHpWd09nLXVPNTYzOG5PdGRsNmc?oc=5",
-    "ts": 1798389357000,
-    "src": "Marqueur.com",
-    "img": ""
-   },
-   {
-    "title": "Pas de bonnes nouvelles en provenance de l'infirmerie du Canadien",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmJyRkI3VmZtaWkyekhHcTBRNThaNU9vWjBhTTJnc3VTeWtHZ1BIRlpVOWtMQzFZQjZLZkhqYnFiRDFxR1VWQm50VWR4cHlDNWxGTTVoZDd6WS1CbFhBVFFBRkljTjg0cER1aVRDOW5lbGRDT1plemoyVUw0eHJqQ1dUMENpYUtFdGpua3hITkc2dzYyc0VyTUVBQUh5SFJvQVRhTDVVYnRxbloyY2c?oc=5",
-    "ts": 1798389134000,
+    "title": "Le Canadien s'ennuie-t-il de Kirby Dach?",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFNkaXhaZV9ad21nWlhtUkhFa1doeUdsSFljRUhRal9yeEJFX0hIbjdXRFFKWlVEQnRQbTBLQmozLThPaHlQb2ZxX2VmTzVuc29GcmFzZnp4NF9EXzNONkViUGdUb1FnVGFuVzZmc1JJQUk3WmQyazBDamlmOUxwcDczdkNUcUtSbDZj?oc=5",
+    "ts": 1798402247000,
     "src": "TVA Sports",
     "img": ""
    },
    {
-    "title": "Pas de bonnes nouvelles en provenance de l'infirmerie du Canadien",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVdoeThGVHpOV2tOczAxSWp2alJnMHhDcUhKbFNsR251WkVFTklBZTF4MWJTeXE0Y1JPOC0xUnVnQi1tTGJxYlJ5M2ZJVTlCN3drakoxZTdtUzVNN0llYy1OZGVKUGV6TUFzalhtY0JScFdsUlNVRmdLUExhRXFpazA0OHR1dkJnZUtSYlh1SDdKc1VMVC1DOGZYQmZvOGVPQjh3M0F3?oc=5",
-    "ts": 1798389134000,
-    "src": "QUB Radio",
-    "img": ""
-   },
-   {
-    "title": "Pas de bonnes nouvelles en provenance de l'infirmerie du Canadien",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1Fodi1HcThqekdfXzgxMC1tcnN1Zkc4anZmSVlGX1V3bHBZYVU5bC03Y0c5by1FSEhXT2x3TTFzeHc4X2FoQkY1cFdVODM5azJXZWZVa1UxMFFZeGoyY2h4QmlCb2dlc0tWQkZNVkFQWEdseldtS3JMX19mWEk2cE9lS0tDV1JNbVFSY295TE1WWndmREYycVlsdWxiNktqSjhyWG9R?oc=5",
-    "ts": 1798389134000,
-    "src": "TVA Nouvelles",
-    "img": ""
-   },
-   {
-    "title": "Le Canadien annonce une absence indéterminée pour deux attaquants clés",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NNDl2ckg1S2tTd2RkX0VNcnRicFV0VmFFbGtzSm9fUVpETmljV1NQcFEwdW5fV1ZMMEQ4ZWJrektKNGRLZEpvNEdkWnJheVppNXM1Y3Y2T2RvVkRBNnc?oc=5",
-    "ts": 1798389021000,
-    "src": "Marqueur.com",
-    "img": ""
-   },
-   {
-    "title": "«Ottawa a su profiter de ses opportunités et des erreurs de La Victoire»",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGJfQ3p2ai1aMnN6cUhtM05FdjN4X29FTWFTaHNmdk13RTlvZzF1WmdBTEZiU1dWalh1UXlvNWZkS1lLRjdPaDBLbzNQdWx0QmZkMC1lQnJJRXgwTXBMbG5WNEJXU191Sk5ldWVUaTNjRDhLeC1jR1UxRFFGSGVicHFYSzRNMFNSMzBNbFNYeVg3RnRnSm5aMzMzMENpYzJFUVJWamVxSlFlZw?oc=5",
-    "ts": 1798388229000,
-    "src": "95.7 KYK",
-    "img": ""
-   },
-   {
-    "title": "Elliotte Friedman brise le silence concernant la blessure d'Ivan Demidov et c'est plus inquiétant que prévu",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYlZxVUU4TzREWUZiUVZEd3F6eFR0WVNaaXloUzE5NmZfbTBaY3ZhU1Q4OFVfMWJINExONVFQV3V1TVJLejRFeElXeTlFeXBvbjhPakRfdV9Nc2ZHdDVmWXZkV1dEMWM1cnlHZENmNkxlSUJOaE83X1N1Nm4xTTJZN3JhSDc0Q3M2bGl1NTdKeEZOdG1tWFBvS0hBNEM3Ul96UVZva1hEblhhY3hLVFIxMm1kbHFpalZnT3lBN0pRUWgzVUNaWGt0U1ZrbEUyYnVORkx2ZEFLeG5lTUwwalVUVGV1RlJIWXRLZk9GNU1ZRlh1cHB3WmdpLUV0QlBzNFg0N2p0YVlvNm4?oc=5",
-    "ts": 1798388097000,
+    "title": "Ça brasse : une controverse éclate chez le Canadien avant le match contre Dallas",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTi1MczVHR0c4R3FsUUV4c3Zzbks2amFlcmZaNG9ORmRJR09KN09HRG9BUHZWbmhxZVhveDdwXzloRk9uTFVlaXFLalIzVzAzZUVHVEVHVVgtUU5GeFN6OXp1VGV5R2xnbm1KQVJIdlgwc3hFV1RRUXpMMFFmby1raWFFSzNsWGFzZEhndEtVSXB5bm1FNEJUVEpYV08xLW1rSkpnaHVGZkJDU3duVExSMHgzME9UZmY3OVV3SFlUSkZsV2diSlRjaU9fMmphNEloUFE5QU4ySllldjRrWl9DZjdn?oc=5",
+    "ts": 1798402190000,
     "src": "Rumeurs de Transaction",
+    "img": ""
+   },
+   {
+    "title": "Mal en point, le Canadien entreprend une étape cruciale",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFVFWklEVVlXaUh4azFmNXJrQXhwcHRyLWpiby1Ndy1Jd1RqNlZLdlFhVWdYYnhTcl85MjVUUGFlamVGQUREZ2toNXhPa3Zldm4tZzAzaFJLcm8yQ2tiUXF2SUREUk0yM3pwZEJMZXQ5aWFxSVBtb2p4UWl4cnYtU1paWVczU2xjUlIyY3kzZWFJaUxxWlhxQjAzNWdMa3g0UVhr?oc=5",
+    "ts": 1798401052000,
+    "src": "Radio-Canada",
+    "img": ""
+   },
+   {
+    "title": "Infirmerie du CH : le top 6 fond, Demidov reste une énigme",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3pmZGdNN3lHRVpMSTZpeHhLTG03akYwSm9yNkVISlZ6eDR4ekpBR1BVT3NOSS1VaXo0eVZ4WDVVUXc2ZUloUzViODZQRThaaWRaY1pYOEVDVG5id3FJSWhhR2VCTmVlelJsMUtIeFlSX05wUHU2N0lEM3dkd3VWeE9sejhuVFZZNlp5Y0Q0SGtCd3RlUlhQTGxtc19LeGRxZXptazk5bVRhTHpTS1Vz?oc=5",
+    "ts": 1798399708000,
+    "src": "TSLH",
     "img": ""
    }
   ],
   "f1": [
    {
-    "title": "Bilan de la saison F1 2026 - Rafael Câmara : des débuts anticipés mais difficiles",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQejVFQ0lfc0FGV1BMMm1KeUtFdDZpbjNrWFlPVjlFSk9QZFhpc1p1bURoYlByeHBXTEFhMmdMMzdyb3V2NTNZU2dIMTZ0eFVqZ0RUeUNJLWR6YmQzVV9GbFI5QmhZcVl6TWluemU0R21EQm9PTUEwSUtXUTZDdVc5VjkwUEhYQmN5QndJUWRxTHAwMW03Tl9JTmFrR3BMMG01VkpvT1B6X3JxblVFRVlvTXBvUVpwQUMyd2IyMFFmZEtpWVZjck1KM01mS1pqY1hhUVF4VQ?oc=5",
-    "ts": 1798389420000,
-    "src": "Nextgen-Auto.com",
+    "title": "Aston Martin aurait cherché en coulisses un autre motoriste que Honda, selon David Croft",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVldYVXozeU55V0VNQU1adWZOSElvZUZ6c1BHSVlYd3pzYkJDVTVCZFNRMEdueVFERXM1X1JsQ09CUXlwVnAwZGIwLWJ5T2VtQWJlVXl4UWw2eU9sYWQwbTdhVXR0Y2ZJTFd3ZTlhdFFTVHhIYlNLQXI5WWxTdzBQQ3ZJazlITjJJUVZDcUpEY3lpYXRFMFlleUJSZWw4VXlNaU1NdXBGZHQ1RE9zTWZoWjJB?oc=5",
+    "ts": 1798407300000,
+    "src": "Formule 1 FR",
     "img": ""
    },
    {
-    "title": "Dix podiums et cinq victoires lors de ses onze dernières courses: aux yeux de nombreux observateurs, Max Verstappen a été le pilote de l'année. Même si le titre mondial est revenu à son ami Kimi Antonelli.",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXd3d21TT0pJQ05fSEtpcUZMYmpmbjZmMFYybjBwTmVpcEl4ZDFheFdtR0hFODBVbjZ1SUF3N0Z2X1o2bnlfWW5hUnhWZ3QzdHZvdGZibVhnVl9oU2lvT1k3cnB3Ml9tUm92MEllWXdWa2lVM3hvRXNOUVg3c0ZUSmFEMmNNUlZPSUhSVzNyNTZyZVpWLWZTVUYzX09PVkEycjlqMV94elBKMWZNaU9vZTF3Q0pONkhWeG5sbUlmYjBKb2FMazBlelNqM0JuV296d21sbHNvWmd2Zw?oc=5",
-    "ts": 1798389004000,
-    "src": "Facebook",
-    "img": ""
-   },
-   {
-    "title": "Karting : Toto Wolff écope d'un « carton jaune » de son fils Jack",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVEZTdyOXdZaUdKU0JkNXlZLVdKSEJxbjNFNDRBOE8xcEU0M19ZdDRxcGNVcmV2bWRaa202TTZ1VTZZdFlfY2o2TEVLSkJEU0FlLUNDNG0yYWZjZXpMekpHdzVyWkswZDhSNWtTUFpqakc4X0dDbWFkQ0RJR01EVm5fYWw5Z0NsSG5qbnVRZm1FSS0zR1E?oc=5",
-    "ts": 1798388435000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "Benedetto Vigna garantit l'autonomie du futur team principal avec des ambitions intactes",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNnFzZVpqY21kdl9sWEliYktfZkpxbGY5a1lEcU1xbHIwbGlZSVh1M1FYQmVFczJ5Z0R0OEI2dXp2RHZ2SHZPWU1DYUM2MzdOeEQ5OFotc0wwa1FSYnUyTVhCWnEyYzZqMEpOb2plN1lPYmNIUS01OWxVZTk1R2RnS011SUhNMkpWT0hIOXV6NzhpdXdkNnRfV0ZZLVJSc0NfWjl1V3FjUVhjTGU4azU5OUpiUXNMcjJ5MUlUOTNOelM5bDlrVnZzZg?oc=5",
-    "ts": 1798387762000,
-    "src": "f1i.autojournal.fr",
-    "img": ""
-   },
-   {
-    "title": "\"J'y ai vraiment pensé assez souvent\": Max Verstappen reconnait avoir failli arrêter la Formule 1",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbU5jd2w5ZEE1dDNjNWFWTnhzaTl0V295SGRxRTNwTm84V01feU03QjJ2WEMzMkZibFRKd00xcU5RLTBLQkFuUE9NM2FBQ3AxRFRmWUk5RURWY2JXY2V6dW1LbEJma3B4OUVJMmUyLW5Mb3BjSzQwVGNpWTFBUHJQM0w5VU1xSmN4bzRQNThuNjZnRzVsV0JIWmgzOFMtb1RZTkFRZmdGcXBZVm9JeXBhSFZtU0pTUTlRSlZxb3V0eXA3VllwOUNDWTEtMlZ3aWdHaU9Namx2RURBRDB1U2hiWkFtZ2FIa3Y0SDgw?oc=5",
-    "ts": 1798386762000,
-    "src": "RMC Sport",
-    "img": ""
-   },
-   {
-    "title": "Red Bull : douze kilos en moins, un point de plus que McLaren, le redressement vu par Waché",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczBpWHpTOWhHOVdDMkhvLXRVRVd1WE5uVW1NZ2NsMTJnZ2VWckNRMVhvYmowQ2FlbDVIZmFlZEpzemtEaUh1dzM1QnJNcmlkZ1QtVDEzS2ZTQ1BZdmkwLTk3UnZHTjJuUDJ2UzJQRmZFbllxUTVVMUp1Ul90VFVxX1hNZGJJZUJIbGFSTThaMFhwLTUyQ1R5bWZJYmJUamN2ZXVUUkFabkdkRVk5bHhTWFdB?oc=5",
-    "ts": 1798385040000,
+    "title": "Antonelli-Russell au Qatar : pourquoi Wolff a pris lui-même la radio pour stopper leur duel",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGV0X3l3d2p0ZVJXTXdEMEs0ejVjaUgwekdrdVhpU2FqY1ZMSFh3RHllMWVMSWQ5Nlc3VU9adGlaOFdQYThPa0lwZDFtbDN0Um5wcUJUbFNER2R0WU15M3ViMURTOG9JeFNFNy1YQjFXbjRoYXRlS1lwYkxpbm13RE9qcW1tUFpsSi1ZcG5sZC1RSlpVNHNlclhZMUo5N09mVmxnTnI5NDk2N19RSVpVMg?oc=5",
+    "ts": 1798403160000,
     "src": "www.formule1fr.com",
     "img": ""
    },
    {
-    "title": "Formule 1. Le probable futur patron de Ferrari Christian Horner s’offre un domaine royal à plus de 60 millions d’euros en Angleterre",
-    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQlhuUFNNTFBGRVpGVzZNb3VrWWUzV2VOVENKTUx3emY0MDViOFZtdy1xTzJwUU56aFFScmVqTzFoNXZ5RGd5Q0FxNzdMb3B0eG40UmRrSjRsTTBQSmxXRjU1ODhTTnNyZm82allsd01VU1FQN0FURHpSTGdzdkNyeExNaTYtOHJxRkU4NGExaDZicUtmY2J2T0VESUVHdXkwX2xZaGZFRW1hZGhtNUpNX1hhT3VxTmY3Q1otOEMzbGRKNFFYVTZRMHUyeFBicVVKdy1wYWJjbi1ncHpCQklfT04xNTZPMlRKcnlkLWEyWEI1MkxkY1RNU1lxZ0NZZGRjUVZzM1YtcG44dVdlSy1Oc01HYnlUYl83SDVsZTJocw?oc=5",
-    "ts": 1798382460000,
-    "src": "maville.com",
+    "title": "Hadjar : ce que Verstappen ressent dans la voiture est « à une tout autre échelle »",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnZtMWg4cjVmaEQ3Q2FYYmZsT0EtUlFReVpOQ0JwVktVTzE4U1JYeHNhblh6M25zV0NHMy1SMHZKcU9JanNaNkY0dnRaeUJkQnVWQ3lKX0NNM2VaODVEd0Y2Zjg0YUFlY2lXNDNvVUlYQVYtV1gya1RrSVB0d2pCWlBocmVSNmZic0V4ZzZvOEx0RnVual9Zel8yaGJKYXk0UmQ5SF8tdzZ4M3JCdWc?oc=5",
+    "ts": 1798401300000,
+    "src": "Formule 1 FR",
     "img": ""
    },
    {
-    "title": "Piastri sans illusion : la McLaren 2027 ne réglera pas « comme par magie » ses problèmes",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjFXSFVubU8yZ1I0b0UtR0x6RndDZzBSQU9Fc2ZvRlp6S01nWHYxQi14M0hWMEliT3Y3cThMa2JhZ0VNalk4eFM5WWRVaFdHNVJDMVhvUkJZRnBlVmhNN3FMa0ZEamxtYzdwV1FYT0tIOFdiazBqZW9zTzVZWEZaajg3OWpfRmlhNy1RYmU0SndZY2h5Zjd2ZEp0SDhqUC0yNHBPblJya2g1VEx0a29hQzdB?oc=5",
-    "ts": 1798380060000,
-    "src": "www.formule1fr.com",
-    "img": ""
-   },
-   {
-    "title": "Bottas promet une Cadillac F1 très différente en 2027 : ’un nouveau concept’",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWJZV3l0OG1JYVZreEtxekxtb29QVlNNbUJTQUlmM3I3UF8wTE1GOXVJSXYwMndnVWhCOGFnMWFyTFNFWTk5ME5WZmJOeFlXbmtZS19oTHkxRGR5bUZrU3g4c2JMUzRlbHNDYUR4TGJBemFWX2Q4OUh5enNIMzFNYnZJVUJLQ1VCcmdYRGk3VTVIdkZNSkxsdVJpOGFyR2ljZFc1bjJXZzN6bUxrdE04dnA3b2lLdXQ3cW13cjZXMTdWc3lWRWVSTFg5Q18zUQ?oc=5",
-    "ts": 1798379400000,
-    "src": "Nextgen-Auto.com",
-    "img": ""
-   },
-   {
-    "title": "Verstappen avait prévenu sa famille d'un possible départ de la F1 fin 2026",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmg4ME5HNThjejR6X1dycEpVU1ZmN1llbW5CQjlJejdrTmpFZ2E0TllWclpySE9xNmN3MU1QMmNia3VZdDRBODlBZUlZaWVSTkNoUllCdF9ZSVg3NzJZOEtsVFJDanVuTDhqQjJxdEpWNjh1WTdEV1lsQ01Qd01ITVhZdnlWeV9oQXNrTmZ2bnBEZ2JPRDNTUjJyVHFFOVpoRk9HcEFBUDdQQQ?oc=5",
-    "ts": 1798378202000,
+    "title": "WEC : Aston Martin doute qu'un plafond budgétaire puisse fonctionner",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUGZGeU5reXpzTVFfb3JTNkhZbUxLWEpNRTNiZGxLNkVHWFhiYmhOTTBXZThoZ0ZtOWYxVGlpRDZSeEEyT1pOTmwxVHNLbkIxUzJ2QzRCT0c1YjZrR01JaXE0RkxDdmxFZE1NWUdBdElVSE5Ycy1TcEl1bVRuWWNFRk5rSVdJMXdDa3B2ZzIySGZtcm1YZlp6ZEd2ZzVaYU0?oc=5",
+    "ts": 1798398001000,
     "src": "Formula Live Pulse",
     "img": ""
    },
    {
-    "title": "Bilan F1 2026 : Le cauchemar d'Aston Martin avec Honda",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdU8wS3hBcE0wMlZ6NjlRWFY1Z21KV1M1RDFldzgzNklCd1VkTzNvVU5fcHloUFpnaXBBbFJ0ODJHLVdQbEhKWDhkcW4zeW9US3F2UXpOdlBhRTZPYTZSU19lRElUdm9yY0J6T0dYSDJsNG9zd1JYVk5meUdUNXowVXFKeVMyMGFiay1ONHAxVmVkVGNZUXc?oc=5",
-    "ts": 1798378136000,
+    "title": "La FIA juge la gestion de l'énergie des F1 2026 « bien plus complexe » qu'elle ne le voulait",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaDRzdDZLa2ZnYjRzeTByYVJIa3FCX3pWNDFXTHgyeGhBbWp3eGlQYzhoX3JYS21Zb3dDbXZSZGhjenloMC1sTTduU09icUhveXpqT0szcVNhalBaQlp6ZHlFT0xBLWVVTTlMbmtXSzBwUC1jR094RTJWTXBOQ2podHVVUTh6c0JGSXMyUVdyY3NKQy13R19icGFHNFNXZVRlTXNjOVNKZFM3dmFCM2tOaXFB?oc=5",
+    "ts": 1798396260000,
+    "src": "Formule 1 FR",
+    "img": ""
+   },
+   {
+    "title": "Le Mans 2027 : après la désillusion, Magnussen vise la victoire avec BMW",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUN2UGxCT2xPaVNadGFkako4UlMwdUFKeC1wX0c3VFZyUUcyVDdRZFBOSEVlT1BZaE5jNllSckhyQk42Q1FKcENkREF1ajJ5THNJSUZQZm9NZHYzVm1Dd2h1N3RqdWJPNkhKZXJPOExuUFdMbUpfYUQwMTktOC1yLVh1ZXd1MkpjcDhCdjNlSjRVVGxKWDVXNWE2dngtbW9wWjdr?oc=5",
+    "ts": 1798396201000,
+    "src": "Formula Live Pulse",
+    "img": ""
+   },
+   {
+    "title": "« J’y ai vraiment pensé assez souvent » : Max Verstappen révèle avoir réellement envisagé de quitter la F1",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOVlBRE1PeVhoRDg2aWZlVy1YalNNNmExUmpsb3A3Y3FkcmtkdzFxVWR3OFlWb1ZmdFh5RmZKOHIwRHZDN194WjNWR3gtR2M0S2Rzc3JPZHd5OVVycmUxV1VlemhLNnQ1UDAwLU80QktNdnRPN1ZteVVxMU1FYW9LUm53Zm5sYWRKUFVuMzdPUWZCUlgzWENEa2dlZWhuZE52bXRwbDBjMlNqekh4S19kdWtVcWpEa3dvY010c3ZXTmx6NkZOa0Z1am1hNzQzZXV6bkxQLUZvUnRMdE80cFZzM1lOMkJ0VzdkN09DaEdWQ1F3NDdYZ1hxUXBiZWtjd0dBSlBNX2xVeGc1UEh0a291d0tn?oc=5",
+    "ts": 1798396156000,
+    "src": "Le Parisien",
+    "img": ""
+   },
+   {
+    "title": "Essais F1 2027 à Bahreïn : dates, horaires, diffusion",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcERGWDVnWF9MLWczVjZOZXdHUExwWlVRQmdLcnJfLWZOZ2FseU54clQ4azBtQU9kd3M3MmVWX2U0Yk9oTWtZZzJkME9UemRkamVrdHdqa3hCQXNZc1dkdjU0dThaaGNhZFdNTlgtSUtqY0dwZTl0T19ReGh3TTFabFA2aHlYRFZ2bnc?oc=5",
+    "ts": 1798395962000,
+    "src": "Blog Joinsteer",
+    "img": ""
+   },
+   {
+    "title": "Verstappen avait prévenu ses proches que 2026 pourrait être sa dernière saison en F1",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFFicnhWSEZvVkUxSzFoZHVYWUhzblktRXA5WVZnTk9yMlN6eWlnbkZ3VUdwRHpydk9IRHdNeG5DcnJpWkpGRkZZRkdzTzVSZTNjUGU0Um40NkRyOGRBOFRreXloVG15MlJ2SzBEZTVHajYySEw5eFdzY0dQaktFSlBCbHlfWHlyN2dSQVJ1NExIS0RXZElXTVk5cVhnUWRBSng2T19lVWNjN3ZYQ09DaUZB?oc=5",
+    "ts": 1798392660000,
+    "src": "Formule 1 FR",
+    "img": ""
+   },
+   {
+    "title": "F1 2027 : pour Verstappen, le « problème », c'est son poids",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTdSTXZ5TzZRb1cyRW1TNXNJQjlrYThQSkI0QzdPbHZYZ3pGLVpLLVdHZmVRVFpETlZIa1NoSjNpd0NZcjktUkVLMldFalFMcmlYZXptWEVWV0tMWk0zMWJQLTlLVHlDWWlWSmx2NzRFZFhUd0I4QjM4cFFLU2hob0pPRXdJUnZfQXcw?oc=5",
+    "ts": 1798392601000,
+    "src": "Formula Live Pulse",
+    "img": ""
+   },
+   {
+    "title": "Quand la série Harry Potter de HBO s’inspire de la Formule 1 des années Senna",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5KQmxLWlg3ekZKdTFpaUtQNzFsNWhmS1BZdnZkVFBRWXpLY3BwSFY4c05WTnk5VkVsb1lpTTN4S1E0cmVpVEg2ZHBwQUx5dE9wcTBGV24wY1lrbDk3WG5qenFIOWp2VWFGamF1YWF0dkRCYnpjZnN4dnFldW9OZHBiVGtCSlRBN3BadEUwMTNreGIzbDBmYVNZRFJScDFTcl9LQXZJUndUTHl6a1dlaHppbjlIMzNEaVNlMA?oc=5",
+    "ts": 1798391160000,
+    "src": "AutoHebdo",
+    "img": ""
+   },
+   {
+    "title": "Pérez pointe l'ampleur des lacunes de l'infrastructure Cadillac en F1",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjVaUTBMYy1xZkdpblJ1U2ViUWV2OWNObm80Smt6MktZZEFaQ3k2ZWQtS0dkc003TExtQnNGdkdCOFlEdW5KamxYcEhTM082S1Fobk1UUGpzYndXZkdDUzlEUVo4S29oNHJ3dF9zNXVYV09GRnNXbDBTd0Z0RVBVX0NmMHdDV3RMUXgtYy1ZSHllaUgwOUdlQ2Z5dw?oc=5",
+    "ts": 1798390981000,
     "src": "Motorsport.com France",
-    "img": ""
-   },
-   {
-    "title": "Steiner prévient : en 2030, les V8 de F1 ne rugiront pas comme avant",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnRjbVVqZzQ2ZTREX25xRldGV1FTV0JsdmtGTHdGX2J0YXphaGhiTmk0N2tqQmc5dnFfamdnclpEa0I3MVRSS2wxSU9iVDZUOXJjaXBybXpVNy1MQVFRdTdhcHZGY1dHVTFrZnZRNnpmSnRGeVg1ZlBUU1NWRWJ5Y0pCN1JmQkduTVlqMkg3U29pMjcyVDR6SlNWcTkwZw?oc=5",
-    "ts": 1798375115000,
-    "src": "Formula Live Pulse",
     "img": ""
    }
   ],
   "football": [
+   {
+    "title": "Les Panthers gâchent les débuts de Will Howard; les Pats humiliés par les Jets",
+    "link": "https://www.rds.ca/football/nfl/article/les-panthers-gachent-les-debuts-de-will-howard-les-pats-humilies-par-les-jets/",
+    "ts": 1798424241000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/VKJYOFGV4FHMBJ2WPWWR6RNJ7Y.jpg?auth=2fe4027b2be8f8cb73d3c25c6cae56f074863594844971d3c5b440943edc8bbf&smart=true&width=6514&height=4343"
+   },
+   {
+    "title": "Les Dolphins perdent le « Tank Bowl »",
+    "link": "https://www.rds.ca/football/nfl/article/les-dolphins-pratiquement-assures-du-1er-choix/",
+    "ts": 1798421770000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/7EG22DVU7RB6HNQZAIH7KTJ6UE.jpg?auth=926781b34563b1a28203102e451a186e63fbbd1f0950928ef99314bb27e431eb&smart=true&width=3961&height=2640"
+   },
+   {
+    "title": "Le quart Geno Smith subit une blessure à un genou face aux Patriots",
+    "link": "https://www.rds.ca/football/nfl/article/le-quart-geno-smith-subit-une-blessure-a-un-genou-face-aux-patriots/",
+    "ts": 1798415284000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/JGCVM4PYPUBS7HZ24LN64DCD7U.jpg?auth=1a28702f185b14a7ba5d7fac225bbd5723d6c4c2ddc168bacf5c534952b054ca&smart=true&width=1400&height=933"
+   },
+   {
+    "title": "Les Vikings victimes de défaillances et de huées de partisans",
+    "link": "https://www.rds.ca/football/nfl/article/les-vikings-victimes-de-defaillances-et-de-huees-de-partisans/",
+    "ts": 1798409849000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/PCRF5S7UYWB6A2PJCZC3KHEDXU.jpg?auth=79ace9bcd6621678b7553499e530bd85048ac6920cfda5f5e8d031921c3ab4a3&smart=true&width=1400&height=787"
+   },
    {
     "title": "Drake Maye s’approche d’un retour au jeu",
     "link": "https://www.rds.ca/football/nfl/article/drake-maye-sapproche-dun-retour-au-jeu/",
@@ -196,11 +224,11 @@
     "img": "https://www.rds.ca/resizer/v2/V6YR4SJTL5HEVE2WPXBMDRRDUY.jpg?auth=8c2aa3904efa7709b20b2b1b3315ba621b38df2511cacc2d55ca96817d8af0fa&smart=true&width=1400&height=933"
    },
    {
-    "title": "À travers la NFL : des duels importants, d’autres moins",
+    "title": "À travers la NFL : encore des problèmes à Pittsburgh; Miami s’approche du 1er choix",
     "link": "https://www.rds.ca/football/nfl/article/a-travers-la-nfl-des-duels-importants-dautres-moins/",
     "ts": 1798391357000,
     "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/SQCPMNSC5MD5DC6K2AI4A2FUDI.jpg?auth=0eae879e46592f096eac9b397b88ce2ffa260afeaf5ff7d2101741e309514e34&smart=true&width=1400&height=933"
+    "img": "https://www.rds.ca/resizer/v2/EHMR3IZHDJE3FG64XNMPZ2YTR4.jpg?auth=0168557e91b37227d18df60995520254d90dfe8e90130c51de8f61b1220f21ef&smart=true&width=5929&height=3953"
    },
    {
     "title": "Les Commanders causent la surprise au Minnesota",
@@ -229,34 +257,6 @@
     "ts": 1798320828000,
     "src": "rds.ca",
     "img": "https://www.rds.ca/resizer/v2/DUN7WOJPKVCFHFDBPR2CGPHSJY.jpg?auth=a564fd28cb2c5cf9b108e193bf99a53dcd6168c350b051c6cc617c1dcac81963&smart=true&width=1024&height=719"
-   },
-   {
-    "title": "McVay prend le blâme pour la défaite des Rams",
-    "link": "https://www.rds.ca/football/nfl/article/mcvay-prend-le-blame-pour-la-defaite-des-rams/",
-    "ts": 1798318863000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/WKDV4F4TT4XJ2K6MSW7F7GFYPM.jpg?auth=2ba6f82a35ec9e239c8c447bfc35a461ab77257370390b20c5c6a388ce25f07d&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "Seattle offre du charbon aux Rams à l’approche des éliminatoires",
-    "link": "https://www.rds.ca/football/nfl/article/les-seahawks-offrent-du-charbon-aux-rams-a-lapproche-des-eliminatoires/",
-    "ts": 1798276233000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/IVPVHKEMCFAM5LWVBPPXZKIHHQ.jpg?auth=7ca70e43ceeeadc9e50f50d7a0d569fd85537310a5f8654aa229b7ce30563f04&smart=true&width=5176&height=3451"
-   },
-   {
-    "title": "Swift et les Bears ne font pas de cadeau aux Packers",
-    "link": "https://www.rds.ca/football/nfl/article/swift-et-les-bears-ne-font-pas-de-cadeaux-aux-packers/",
-    "ts": 1798274054000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/H4HSUT4JQRE2BHZION7JFIRCNY.jpg?auth=9e818165d92b3faa2a32ce727e2e81924510463c818c196c4965e199403eae08&smart=true&width=6527&height=4351"
-   },
-   {
-    "title": "Moore et Allen jouent les héros dans un match revanche face aux Broncos",
-    "link": "https://www.rds.ca/football/nfl/article/moore-et-allen-jouent-les-heros-face-aux-broncos/",
-    "ts": 1798274024000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/TFNXVXK6OFBXLOFHTNCRQI26MU.jpg?auth=93edb1852735138e0ad7e6384a4481208c2348b2c0bc053049d8ca82e9dc4de8&smart=true&width=4215&height=2810"
    }
   ]
  },
@@ -596,135 +596,9 @@
   "week": 16,
   "games": [
    {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "TB",
-     "name": "Buccaneers",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-    },
-    "home": {
-     "abbrev": "ATL",
-     "name": "Falcons",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-    },
-    "tv": [
-     "CBS"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "LAC",
-     "name": "Chargers",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-    },
-    "home": {
-     "abbrev": "MIA",
-     "name": "Dolphins",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "ARI",
-     "name": "Cardinals",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
-    },
-    "home": {
-     "abbrev": "NO",
-     "name": "Saints",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "NE",
-     "name": "Patriots",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-    },
-    "home": {
-     "abbrev": "NYJ",
-     "name": "Jets",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-    },
-    "tv": [
-     "CBS"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "CAR",
-     "name": "Panthers",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-    },
-    "home": {
-     "abbrev": "PIT",
-     "name": "Steelers",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "pre",
-    "detail": "12/27 - 1:00 PM EST",
-    "away": {
-     "abbrev": "CLE",
-     "name": "Browns",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-    },
-    "home": {
-     "abbrev": "BAL",
-     "name": "Ravens",
-     "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-    },
-    "tv": [
-     "CBS"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
-   },
-   {
     "start": "2026-12-27T21:05Z",
-    "state": "pre",
-    "detail": "12/27 - 4:05 PM EST",
+    "state": "in",
+    "detail": "Halftime",
     "away": {
      "abbrev": "TEN",
      "name": "Titans",
@@ -734,34 +608,160 @@
     "home": {
      "abbrev": "LV",
      "name": "Raiders",
-     "score": "0",
+     "score": "13",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
     },
     "tv": [
      "Fox"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders"
+    "link": "https://www.espn.com/nfl/game?gameId=401873152"
    },
    {
     "start": "2026-12-27T21:25Z",
-    "state": "pre",
-    "detail": "12/27 - 4:25 PM EST",
+    "state": "in",
+    "detail": "3:44 - 2nd",
     "away": {
      "abbrev": "SF",
      "name": "49ers",
-     "score": "0",
+     "score": "6",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
     },
     "home": {
      "abbrev": "KC",
      "name": "Chiefs",
-     "score": "0",
+     "score": "6",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
     },
     "tv": [
      "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+    "link": "https://www.espn.com/nfl/game?gameId=401873153"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final",
+    "away": {
+     "abbrev": "TB",
+     "name": "Buccaneers",
+     "score": "26",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+    },
+    "home": {
+     "abbrev": "ATL",
+     "name": "Falcons",
+     "score": "9",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+    },
+    "tv": [
+     "CBS"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final",
+    "away": {
+     "abbrev": "LAC",
+     "name": "Chargers",
+     "score": "22",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+    },
+    "home": {
+     "abbrev": "MIA",
+     "name": "Dolphins",
+     "score": "20",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final",
+    "away": {
+     "abbrev": "ARI",
+     "name": "Cardinals",
+     "score": "16",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+    },
+    "home": {
+     "abbrev": "NO",
+     "name": "Saints",
+     "score": "41",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final",
+    "away": {
+     "abbrev": "NE",
+     "name": "Patriots",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+    },
+    "home": {
+     "abbrev": "NYJ",
+     "name": "Jets",
+     "score": "34",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+    },
+    "tv": [
+     "CBS"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final",
+    "away": {
+     "abbrev": "CAR",
+     "name": "Panthers",
+     "score": "16",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+    },
+    "home": {
+     "abbrev": "PIT",
+     "name": "Steelers",
+     "score": "6",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers"
+   },
+   {
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "detail": "Final/OT",
+    "away": {
+     "abbrev": "CLE",
+     "name": "Browns",
+     "score": "20",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+    },
+    "home": {
+     "abbrev": "BAL",
+     "name": "Ravens",
+     "score": "23",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+    },
+    "tv": [
+     "CBS"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
    },
    {
     "start": "2026-12-28T01:20Z",
