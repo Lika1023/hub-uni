@@ -1,12 +1,52 @@
 {
  "items": [
   {
+   "cat": "Grands titres",
+   "title": "L’entreprise Megaspeed inculpée d’infractions financières à Singapour",
+   "link": "https://ici.radio-canada.ca/article/info/2309723/megaspeed-justice-infractions-financieres-singapour",
+   "desc": "L&#x27;affaire éclabousse Jensen Huang, le patron de Nvidia, en raison de sa liaison avec Alice Huang.",
+   "ts": 1798436786000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/megaspeed-singapour-scandale-nvidia.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les Maple Leafs congédient leur entraîneur-chef Jim Hiller",
+   "link": "https://ici.radio-canada.ca/article/sports/2309727/maple-leafs-jim-hiller-entraineur-gerard-gallant",
+   "desc": "Le poste d&#x27;entraîneur-chef par intérim est confié à Gerard Gallant.",
+   "ts": 1798432163000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jim-hiller-maple-leafs.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+   "link": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
+   "desc": "Ce scrutin survient après deux années de manifestations contre la corruption.",
+   "ts": 1798429209000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/radomir-saicic-serbie.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Possible intervention américaine à Cuba : Ottawa appelle au respect du droit international",
+   "link": "https://ici.radio-canada.ca/article/info/2309698/cuba-alliance-caribeenne-mediation-diplomatique-intervention",
+   "desc": "«&nbsp;Le Canada restera un ami indéfectible du peuple cubain&nbsp;», assure Anita Anand.",
+   "ts": 1798419849000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anita-anand-onu-canada.jpg"
+  },
+  {
    "cat": "Québec",
-   "title": "Cyberattaques facilitées par l’IA : à quoi s’attendre pour 2027?",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10844167/cyberattaques-facilitees-par-ia-a-quoi-s-attendre-pour-2027",
-   "desc": "Pirater un gouvernement avec l’intelligence artificielle, ce n’est plus de la science-fiction, et ces enjeux de sécurité n’iront pas en s’améliorant.",
-   "ts": 1798409849000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cybersecurite-cyberattaque-edouard-dubois.jpg"
+   "title": "Une saison touristique à la hauteur des attentes à Québec malgré la température",
+   "link": "https://ici.radio-canada.ca/article/info/2309711/tourisme-quebec-fete-hotels",
+   "desc": "Les données préliminaires recueillies par Québec cité indiquent une stabilité de l’achalandage des fêtes.",
+   "ts": 1798413583000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tourisme-vieux-quebec-cite-hotel.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "« Il faut retrouver la liberté » : des citoyens toujours isolés à Sainte-Brigitte-de-Laval",
+   "link": "https://ici.radio-canada.ca/article/info/2309701/sainte-brigitte-inondation-pont",
+   "desc": "La Ville indique travailler avec la Sécurité civile pour déterminer les travaux qui devront être réalisés.",
+   "ts": 1798412986000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-denis-sainte-brigitte-de-laval-inondation.jpeg"
   },
   {
    "cat": "Grands titres",
@@ -39,22 +79,6 @@
    "desc": "Cette technologie fait craindre pour la sécurité des données personnelles.",
    "ts": 1798406826000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-sick-kids-toronto-enfants-malades.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "« Il faut retrouver la liberté » : des citoyens toujours isolés à Sainte-Brigitte-de-Laval",
-   "link": "https://ici.radio-canada.ca/article/info/2309701/sainte-brigitte-inondation-pont",
-   "desc": "La Ville indique travailler avec la Sécurité civile pour déterminer les travaux qui devront être réalisés.",
-   "ts": 1798405963000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-denis-sainte-brigitte-de-laval-inondation.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-   "link": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
-   "desc": "Ce scrutin survient après deux années de manifestations contre la corruption.",
-   "ts": 1798405801000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/radomir-saicic-serbie.jpg"
   },
   {
    "cat": "Grands titres",
@@ -98,14 +122,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Postes Canada songe à faire gérer ses retraites par une compagnie d’origine américaine",
-   "link": "https://ici.radio-canada.ca/article/info/2309579/retraite-postes-canada-changement",
-   "desc": "Vingt postes pourraient être abolis. Les employés seraient mutés à d’autres postes.",
-   "ts": 1798366992000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/postes-canada-90976.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Quand écouter sauve des vies",
    "link": "https://ici.radio-canada.ca/article/info/2304505/centre-prevention-suicide-intervenantes-rimouski",
    "desc": "Les centres de prévention du suicide restent ouverts en tout temps, même pendant les Fêtes.",
@@ -119,30 +135,6 @@
    "desc": "Pour le bilan de&nbsp;2026, l’équipe a choisi les mots qui résument le mieux les tendances des 12&nbsp;derniers mois.",
    "ts": 1798362000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/decrypteurs-logo-console-video-episodes.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Vols vers les États-Unis : l’effet Trump continue à se faire sentir",
-   "link": "https://ici.radio-canada.ca/article/info/2305526/baisse-vols-etat-unis-donald-trump",
-   "desc": "Air Canada et WestJet continuent d&#x27;annuler des liaisons avec les États-Unis, citant une baisse de la demande.",
-   "ts": 1798362000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-toronto-etats-unis-vols.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Présidentielle en Serbie : le candidat du mouvement étudiant en position de force",
-   "link": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante",
-   "desc": "Radomir Saicic, professeur de chimie adoubé par les étudiants, est donné grand favori.",
-   "ts": 1798347600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/elections-serbie.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "« Neuralese », le langage d’IA qui inquiète les experts",
-   "link": "https://ici.radio-canada.ca/article/info/2309571/intelligence-artificielle-neuralese-langage-securite",
-   "desc": "L&#x27;évolution des modèles d&#x27;IA complique la tâche aux humains.",
-   "ts": 1798336800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neuralese-ia-langage-cybersecurite.jpg"
   },
   {
    "cat": "Québec",
@@ -319,6 +311,14 @@
    "desc": "Dans un texte de La Presse , on peut y lire plusieurs témoignages de parents qui parlent de la dépendance de leurs enfants aux jeux de hasard en ligne. Pour discuter de ce phénomène grimpant, Anne Elizabeth Lapointe, dir",
    "ts": 1798031242000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casino-en-ligne-poker-adolescent-jeune-garcon.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Seuls sur une île, mais unis par l’entraide",
+   "link": "https://ici.radio-canada.ca/article/info/2309025/isles-grues-dernier-bateau-soutien-domicile",
+   "desc": "Les résidents de L’Isle-aux-Grues s’apprêtent à passer un autre hiver sans services de soutien à domicile.",
+   "ts": 1798016400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/isles-aux-grues-dernier-bateau.jpg"
   }
  ]
 }
