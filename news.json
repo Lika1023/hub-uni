@@ -1,28 +1,132 @@
 {
  "items": [
   {
+   "cat": "Grands titres",
+   "title": "La Havane refuse de céder face aux menaces de Trump",
+   "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
+   "desc": "Les États-Unis ont lancé lundi une frappe «&nbsp;de précision&nbsp;» contre une installation militaire à Cuba.",
+   "ts": 1798512945000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-cubain-miguel-diaz-canel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Neige, pluie, verglas ou grésil attendus sur l’Est-du-Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
+   "desc": "Environnement Canada surveille un système météo qui pourrait apporter des précipitations considérables.",
+   "ts": 1798502770000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/verglas-pluie-verglacante-gresil-neige-tempete.jpg"
+  },
+  {
    "cat": "Québec",
    "title": "À Sainte-Brigitte-de-Laval, l’évacuation des derniers citoyens est terminée",
-   "link": "https://ici.radio-canada.ca/article/info/2309806/evacuation-sainte-brigitte-residents-pont",
-   "desc": "Coincés depuis plus de trois jours, des résidents de Sainte-Brigitte-de-Laval ont été évacués lundi avant-midi.",
-   "ts": 1798484698000,
+   "link": "https://ici.radio-canada.ca/videos/1-10844667/a-sainte-brigitte-laval-evacuation-derniers-citoyens-est-terminee",
+   "desc": "Coupés du monde depuis plus de trois jours, une douzaine de citoyens de Sainte-Brigitte-de-Laval ont finalement été évacués lundi matin. Édouard Dubois fait le point.",
+   "ts": 1798502346000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sainte-brigitte-de-laval-evacuation-citoyens.jpg"
   },
   {
    "cat": "Grands titres",
-   "title": "Frappes américaines à Cuba : Trump menace d’aller « jusqu’au bout »",
-   "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
-   "desc": "Le président américain s&#x27;est montré menaçant lors d&#x27;un point de presse à sa résidence de Mar-a-Lago.",
-   "ts": 1798479324000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane.jpg"
+   "title": "Frappes à Cuba : Carney se dit très préoccupé sans condamner directement l’attaque",
+   "link": "https://ici.radio-canada.ca/article/info/2309860/canada-carney-reaction-cuba-attaque-trump",
+   "desc": "M.&nbsp;Carney a réagi à l&#x27;attaque quelques heures après d&#x27;autres chefs d&#x27;État de partout dans le&nbsp;monde.",
+   "ts": 1798502256000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-canada-premier-ministre.jpg"
   },
   {
    "cat": "Grands titres",
-   "title": "Washington frappe des cibles militaires à La Havane et met en garde contre une riposte",
-   "link": "https://ici.radio-canada.ca/article/info/2309729/cuba-etats-unis-attaque-cible-missile-drone-trump",
-   "desc": "Les États-Unis ont frappé des cibles militaires dans le port de La&nbsp;Havane à Cuba en pleine nuit.",
-   "ts": 1798471342000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-70765.jpg"
+   "title": "Délais à prévoir pour les vols vers les Caraïbes et l’Amérique du Sud après les frappes à Cuba",
+   "link": "https://ici.radio-canada.ca/article/info/2309974/retard-vol-conflit-cuba-aeroports",
+   "desc": "L&#x27;attaque américaine contre l&#x27;île de Cuba perturbe le&nbsp;transport aérien.",
+   "ts": 1798500333000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etats-unis-vols-aeroports.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "À leur tour, les Maple Leafs rejouent dans un vieux film",
+   "link": "https://ici.radio-canada.ca/article/sports/2309959/maple-leafs-jim-hiller-chronique-martin-leclerc",
+   "desc": "Les dommages causés par les leaders de l’organisation auront de longues répercussions, selon Martin Leclerc.",
+   "ts": 1798496459000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jim-hiller-maple-leafs-76205.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Réactions partagées face à un futur incertain après les frappes américaines à Cuba",
+   "link": "https://ici.radio-canada.ca/article/info/2309908/cuba-etats-unis-reaction-quebec",
+   "desc": "Qu&#x27;elles proviennent d&#x27;exilés ou de sympathisants, les réactions sur l&#x27;offensive sont partagées.",
+   "ts": 1798495924000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carlos-simon-cuba-quebec.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Parler d’argent aux enfants : comment s’y prendre?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2565552/briser-isolement-aines-atteints-un-trouble-cognitif",
+   "desc": "Pour plusieurs familles québécoises, le temps des Fêtes est souvent synonyme de cadeaux monétaires. Émilie Vincent, formatrice à l’Institut CommeUnique et consultante en parentalité, s’est intéressée à l’aspect de la ges",
+   "ts": 1798495872000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/enfant-argent-tirelire-cochon-finances.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Frappes à Cuba : le regard nuancé d’un Cubain de Québec",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2565495/frappes-americaines-sur-cuba-temoignage-un-cubain",
+   "desc": "Alors que l’attaque sur Cuba de la part de l’armée américaine au cours de la nuit continue à faire réagir la communauté internationale, le résident de Québec d&#x27;origine cubaine Carlos Simon était au micro de Colin Cô",
+   "ts": 1798495871000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/carlos-simon-ceml.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un Canadien retrouvé mort au Mexique et trois Canadiens arrêtés",
+   "link": "https://ici.radio-canada.ca/article/info/2309946/mexique-canadien-mort-trois-canadiens-arretes",
+   "desc": "La date du décès et des arrestations n’a pas été&nbsp;communiquée.",
+   "ts": 1798494810000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mexique-93324.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Un appel à la prudence avec l’arrivée de la première tempête de l’hiver à Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2309940/tempete-route-automobiliste-ski-hiver-quebec",
+   "desc": "Environnement Canada prévoit près de 15&nbsp;centimètres de neige d&#x27;ici mardi.",
+   "ts": 1798494561000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/tempete-de-neige-dans-la-region-de-montreal-neige-snow-storm-photo-prise-a-montreal-quebec-sur-la-photo-gauche-a-droite-le-10-decembre-2025-20251210-photo-radio-canada-ivanoh-demers-neigemtl005.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Frappes américaines à Cuba : pourquoi maintenant?",
+   "link": "https://ici.radio-canada.ca/article/info/2309930/frappes-etats-unis-cuba-pourquoi-trump",
+   "desc": "La dernière fois que l’armée américaine a mené des frappes directes contre l’île de Cuba, c’était en&nbsp;1961.",
+   "ts": 1798493192000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-97631.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Missile russe abattu en Finlande : Poutine reconnaît une « défaillance technique »",
+   "link": "https://ici.radio-canada.ca/article/info/2309923/missile-russe-finlande-poutine-defaillance-technique",
+   "desc": "Le président Poutine a présenté des «&nbsp;excuses&nbsp;» à la Finlande en reconnaissant «&nbsp;la gravité de cet incident&nbsp;».",
+   "ts": 1798493018000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vladimir-poutine-34541.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "À Sainte-Brigitte-de-Laval, l’évacuation des derniers citoyens est terminée",
+   "link": "https://ici.radio-canada.ca/article/info/2309806/evacuation-sainte-brigitte-residents-pont",
+   "desc": "Coincés depuis plus de trois jours, des résidents de Sainte-Brigitte-de-Laval ont été évacués lundi matin.",
+   "ts": 1798485986000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sainte-brigitte-de-laval-evacuation-citoyens.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
+   "link": "https://ici.radio-canada.ca/article/info/2309876/palestine-gaza-hamas-israel-bilan",
+   "desc": "Ces morts sont «&nbsp;toutes directement liées aux opérations militaires menées par Israël&nbsp;», affirme-t-il.",
+   "ts": 1798484823000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gaza-bilan-palestine.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les grands disparus de 2026 dans la région de Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2302705/grand-disparus-defunts-deces-quebec",
+   "desc": "Voici une brève rétrospective de ceux qui nous ont quittés cette année.",
+   "ts": 1798474351000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/entete-grands-disparus-2026.jpg"
   },
   {
    "cat": "Québec",
@@ -39,6 +143,14 @@
    "desc": "L’année 2026 aura été mouvementée pour la génération Z, notamment en raison du mouvement étudiant en France. Pour revenir sur cet enjeu d’un point de vue interne, Farah El Safetey, élève au lycée professionnel Simone-Vei",
    "ts": 1798459631000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestations-lyceens-france-40393.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Crise des drogues au Canada : pourquoi une solution unique ne fonctionne pas",
+   "link": "https://ici.radio-canada.ca/article/info/2309081/crise-drogues-canada-opioides-stimulants-etude-fentanyl-",
+   "desc": "Opioïdes dans l’Ouest et en Ontario, stimulants au Québec&nbsp;: la crise des drogues varie selon la région.",
+   "ts": 1798453800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/surdose-paramedics-vancouver-crise-drogues.jpg"
   },
   {
    "cat": "Grands titres",
@@ -65,46 +177,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/cannabis-au-volant-facultes-reduites.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Les cafés de jeux de société séduisent ceux qui fuient les écrans",
-   "link": "https://ici.radio-canada.ca/article/info/2307329/toronto-jeux-societe-cafe-noel",
-   "desc": "La valeur du marché mondial des jeux de société est de 13,5&nbsp;milliards de dollars américains, selon une firme.",
-   "ts": 1798448400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/see-scape-jeux-societe.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Plus que 19 aînés pour sauver la langue tsuut’ina",
-   "link": "https://ici.radio-canada.ca/article/autochtones/2308439/tsuutina-langue-autochtone-alberta",
-   "desc": "En Alberta, la Nation Tsuut’ina s’appuie sur ses aînés pour faire revivre sa langue ancestrale.",
-   "ts": 1798448400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ellison-starlight-tsuutina-alberta.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’entreprise Megaspeed inculpée d’infractions financières à Singapour",
-   "link": "https://ici.radio-canada.ca/article/info/2309723/megaspeed-justice-infractions-financieres-singapour",
-   "desc": "L&#x27;affaire éclabousse Jensen Huang, le patron de Nvidia, en raison de sa liaison avec Alice&nbsp;Huang.",
-   "ts": 1798436786000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/megaspeed-singapour-scandale-nvidia.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les Maple Leafs congédient leur entraîneur-chef Jim Hiller",
-   "link": "https://ici.radio-canada.ca/article/sports/2309727/maple-leafs-jim-hiller-entraineur-gerard-gallant",
-   "desc": "Le poste d&#x27;entraîneur-chef par intérim est confié à Gerard&nbsp;Gallant.",
-   "ts": 1798432163000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jim-hiller-maple-leafs.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-   "link": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
-   "desc": "Ce scrutin survient après deux années de manifestations contre la corruption.",
-   "ts": 1798429209000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/radomir-saicic-serbie.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Une saison touristique à la hauteur des attentes à Québec malgré la température",
    "link": "https://ici.radio-canada.ca/article/info/2309711/tourisme-quebec-fete-hotels",
@@ -121,22 +193,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-denis-sainte-brigitte-de-laval-inondation.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Liban : le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-   "link": "https://ici.radio-canada.ca/article/info/2309687/liban-hezbollah-menaces-mort-commandant-sharaf",
-   "desc": "Mohammad Ali Sharaf, 55&nbsp;ans, a été tué samedi dans une frappe israélienne à Beyrouth qui a fait trois&nbsp;morts.",
-   "ts": 1798409542000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hezbollah-chef-militaire-mohammad-ali-sharaf.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Plusieurs régions du Québec pourraient recevoir de la neige et du grésil",
-   "link": "https://ici.radio-canada.ca/article/info/2309694/environnement-canada-quebec-neige-gresil",
-   "desc": "«&nbsp;Il existe encore de l&#x27;incertitude quant à la trajectoire du système&nbsp;», selon Environnement Canada.",
-   "ts": 1798409110000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/premiere-neige-dans-la-region-de-montreal-deneigement-neige-passants-arbres-de-noel-snow-removal-tempete-hiver-sur-la-photo-chenillette-deneigeuse-photo-prise-a-montreal-quebec-canada-le-21-dece-47507.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Une douzaine de locataires du Vieux-Québec perdent leur logement dans un incendie",
    "link": "https://ici.radio-canada.ca/article/info/2309653/incendie-evacuation-rue-couillard-quebec",
@@ -145,60 +201,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-vieux-quebec-rue-couillard.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Des hôpitaux adoptent l’IA pour réduire le temps d’attente aux urgences",
-   "link": "https://ici.radio-canada.ca/article/info/2309682/intelligence-artificielle-hopitaux-attente-urgences-vie-privee",
-   "desc": "Cette technologie fait craindre pour la sécurité des données personnelles.",
-   "ts": 1798406826000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-sick-kids-toronto-enfants-malades.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le Canadien Kutryk poursuit les réparations de la Station spatiale internationale",
-   "link": "https://ici.radio-canada.ca/article/info/2309676/kutryk-reprend-reparations-station-spatiale",
-   "desc": "Une troisième sortie dans l&#x27;espace sera nécessaire pour achever l&#x27;installation d&#x27;une nouvelle pompe.",
-   "ts": 1798403460000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joshua-kutryk-reparations-station-spatiale-internationale.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Cameroun : 21 morts dans une bousculade avant un concert du rappeur Tiakola",
-   "link": "https://ici.radio-canada.ca/article/info/2309686/cameroun-morts-blesses-bousculade-concert-rappeur-tiakola",
-   "desc": "Le 20&nbsp;décembre, un concert du rappeur a été interrompu en Côte d&#x27;Ivoire après des débordements dans la foule.",
-   "ts": 1798397948000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/yaounde-bousculade-morts-blesses.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Des environnementalistes dénoncent l’influence démesurée du pétrole sur Ottawa",
-   "link": "https://ici.radio-canada.ca/article/info/2309684/environnementalistes-lobby-petrole-ottawa-carney",
-   "desc": "Le gouvernement Carney a rencontré 1092&nbsp;fois des lobbyistes du pétrole et du gaz dans la dernière année.",
-   "ts": 1798395215000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-petrole-industrie-energie-alberta.png"
-  },
-  {
    "cat": "Québec",
    "title": "Une collision sur l’autoroute Laurentienne fait deux morts",
    "link": "https://ici.radio-canada.ca/article/info/2309657/accident-autoroute-laurentienne-quebec",
    "desc": "La voiture qui a provoqué l&#x27;accident roulait à contresens.",
    "ts": 1798380474000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-mortel-quebec-laurentienne.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Quand écouter sauve des vies",
-   "link": "https://ici.radio-canada.ca/article/info/2304505/centre-prevention-suicide-intervenantes-rimouski",
-   "desc": "Les centres de prévention du suicide restent ouverts en tout temps, même pendant les Fêtes.",
-   "ts": 1798365600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/jacinthe-levesque-intervenante-centre-prevention-du-suicide-rimouski-dsc01006copy.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les mots de l’année 2026 des Décrypteurs",
-   "link": "https://ici.radio-canada.ca/article/info/2308324/mots--2026-decrypteurs-ia-doom-acceleration-reglementation-agentivite",
-   "desc": "Pour le bilan de&nbsp;2026, l’équipe a choisi les mots qui résument le mieux les tendances des 12&nbsp;derniers mois.",
-   "ts": 1798362000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/decrypteurs-logo-console-video-episodes.jpg"
   },
   {
    "cat": "Québec",
@@ -311,14 +319,6 @@
    "desc": "Selon des bénévoles, une file record s’est formée pour les 1600 paniers distribués à La Bouchée Généreuse près de Fleur de Lys à Québec, alors qu’environ 600 personnes attendaient mercredi matin. Pour discuter de la situ",
    "ts": 1798063913000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-alimentaire-bouchee-genereuse-paniers-dinde-file-4642.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "S’imposer dans un marché des jeux de société en ébullition : le pari de Gladius",
-   "link": "https://ici.radio-canada.ca/article/info/2305943/editions-gladius-jeux-societe-levis",
-   "desc": "L’entreprise basée à Lévis entame sa quatrième décennie dans une industrie en pleine ébullition.",
-   "ts": 1798052023000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gladius-marc-fournier-jeux-societe.jpeg"
   }
  ]
 }
