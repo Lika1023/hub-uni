@@ -2,19 +2,99 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "La Havane refuse de céder face aux menaces de Trump",
+   "title": "Cuba sous la menace de nouvelles frappes américaines",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
-   "desc": "Les États-Unis ont lancé lundi une frappe «&nbsp;de précision&nbsp;» contre une installation militaire à Cuba.",
-   "ts": 1798512945000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-cubain-miguel-diaz-canel.jpg"
+   "desc": "Donald Trump a assuré qu&#x27;il pourrait aller «&nbsp;jusqu&#x27;au bout&nbsp;» contre l&#x27;île des Caraïbes.",
+   "ts": 1798546510000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-la-havane-frappe.jpg"
   },
   {
    "cat": "Grands titres",
-   "title": "Neige, pluie, verglas ou grésil attendus sur l’Est-du-Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
-   "desc": "Environnement Canada surveille un système météo qui pourrait apporter des précipitations considérables.",
-   "ts": 1798502770000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/verglas-pluie-verglacante-gresil-neige-tempete.jpg"
+   "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
+   "link": "https://ici.radio-canada.ca/info/en-direct/1014769/tempete-neige-panne-courant-electricite",
+   "desc": "Plus de 100&nbsp;000 foyers sont privés d&#x27;électricité au Québec mardi matin.",
+   "ts": 1798546448000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/neige-tempete-ottawa-avis-meteorologique.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Il rend le hockey financièrement accessible à des centaines de jeunes",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10844736/il-rend-hockey-financierement-accessible-a-centaines-jeunes",
+   "desc": "L’Entraide Québec Chaudière-Appalaches s’occupe de plus de 1000 jeunes chaque année à Saint-Isidore. Visite dans la «caverne d’Ali Baba» de Jean-Guy Parent.",
+   "ts": 1798542325000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/entraide-sportive-qca-saint-isidore-hockey.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "2027, année de volatilité, d’incertitude ou de rebond?",
+   "link": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",
+   "desc": "L&#x27;incertitude demeure sur les effets qu&#x27;aura la politique américaine sur l&#x27;économie.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-72654.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "10 événements sportifs à ne pas manquer en 2027",
+   "link": "https://ici.radio-canada.ca/article/sports/2303853/evenements-sportifs-majeurs-2027",
+   "desc": "De nombreuses compétitions serviront entre autres de qualifications pour les Jeux olympiques de Los Angeles.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/evenements-sports-surveiller-2027.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Ouvert ou fermé pour le Nouvel An?",
+   "link": "https://ici.radio-canada.ca/article/info/2309719/ouvert-ferme-nouvel-an-commerce",
+   "desc": "Aperçu des commerces et des services publics ouverts ou fermés le 31&nbsp;décembre et le 1er&nbsp;janvier.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/commerces-ouvert-fermes-conge-ferie-pancarte.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "IA, marché chinois et inondations : bilan de l'actualité en 2026 en Saskatchewan",
+   "link": "https://ici.radio-canada.ca/article/info/2304829/bilan-2026-actualites-saskatchewan",
+   "desc": "Découvrez les quatre sujets ayant marqué l&#x27;actualité saskatchewanaise en&nbsp;2026.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilan-actualite-saskatchewan-2026.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Où défoncer l’année à Québec?",
+   "link": "https://ici.radio-canada.ca/article/info/2306726/fin-annee-activite-decompte-quebec",
+   "desc": "Voici une petite liste de suggestions tant pour les casaniers que pour ceux qui aiment festoyer en grand.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/nouvel-an-quebec-tobogan-festival-2024-2025-31-decembre-im20250101perrondroletnouvelanquebec10.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quiz des sports 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2307356/quiz-des-sports-2026",
+   "desc": "Testez votre connaissance de l&#x27;actualité sportive de la grande région de Québec en 2026.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-sports-2026-quebec.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Tempête hivernale : des dizaines de milliers de foyers privés d’électricité au Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2310018/tempete-hiver-neige-electrice-panne-courant",
+   "desc": "Environnement Canada prévoit de 10 à 15 centimètres de neige pour Montréal.",
+   "ts": 1798523616000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/voitures-tempete-neige-saskatoon.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La nouvelle série Harry Potter de HBO bat un record d’audience",
+   "link": "https://ici.radio-canada.ca/article/info/2310006/harry-potter-serie-hbo-record",
+   "desc": "Les cotes d’écoute ont dépassé celles de House of the Dragon en&nbsp;2022.",
+   "ts": 1798513515000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dominic-mclaughlin-harry-potter.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Vers un bras de fer sur Cuba entre le Congrès et la Maison-Blanche",
+   "link": "https://ici.radio-canada.ca/article/info/2309982/washington-politique-cuba-congres-maison-blanche",
+   "desc": "Les démocrates promettent de limiter le recours à la force par Donald Trump.",
+   "ts": 1798503454000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg"
   },
   {
    "cat": "Québec",
@@ -97,28 +177,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-97631.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Missile russe abattu en Finlande : Poutine reconnaît une « défaillance technique »",
-   "link": "https://ici.radio-canada.ca/article/info/2309923/missile-russe-finlande-poutine-defaillance-technique",
-   "desc": "Le président Poutine a présenté des «&nbsp;excuses&nbsp;» à la Finlande en reconnaissant «&nbsp;la gravité de cet incident&nbsp;».",
-   "ts": 1798493018000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vladimir-poutine-34541.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "À Sainte-Brigitte-de-Laval, l’évacuation des derniers citoyens est terminée",
    "link": "https://ici.radio-canada.ca/article/info/2309806/evacuation-sainte-brigitte-residents-pont",
    "desc": "Coincés depuis plus de trois jours, des résidents de Sainte-Brigitte-de-Laval ont été évacués lundi matin.",
    "ts": 1798485986000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sainte-brigitte-de-laval-evacuation-citoyens.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
-   "link": "https://ici.radio-canada.ca/article/info/2309876/palestine-gaza-hamas-israel-bilan",
-   "desc": "Ces morts sont «&nbsp;toutes directement liées aux opérations militaires menées par Israël&nbsp;», affirme-t-il.",
-   "ts": 1798484823000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gaza-bilan-palestine.jpg"
   },
   {
    "cat": "Québec",
@@ -255,70 +319,6 @@
    "desc": "La grande première de Robert en Charleboiscope 2 , qui est la suite du spectacle musical et visuel créé en 2019 pour souligner les 75 ans du chanteur, aura lieu ce dimanche à Québec. La chroniqueuse culturelle Émilie Rio",
    "ts": 1798121245000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/charlebois-scope-premiere-heure.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Est-ce que la Chine utilise sa culture pour séduire la Gen Z?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2564017/retour-sur-2026-influence-culturelle-chine-chez-gen-z",
-   "desc": "Alors que la culture chinoise est de plus en plus présente dans le quotidien des Québécois, Benoît Hardy-Chartrand, professeur au département d’affaires internationales à l’Université Temple au Japon, était sur les ondes",
-   "ts": 1798115353000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tik-tok-ecran.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "La touche des accordeurs de piano",
-   "link": "https://ici.radio-canada.ca/article/info/recit/17970/accordeur-piano-musique-conservatoire-quebec-simon-tremblay",
-   "desc": "Les accordeurs travaillent au service de la musique. Lumière sur des artisans de l’ombre qui se font rares.",
-   "ts": 1798107300000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accordeur-piano-simon-tremblay-chapelle-ursulines-quebec.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Ouvert ou fermé durant les Fêtes dans la grande région de Québec?",
-   "link": "https://ici.radio-canada.ca/article/info/2306205/ouvert-ferme-fetes-quebec-horaires",
-   "desc": "Le stationnement sera gratuit à certains endroits, tandis que les services du RTC seront limités.",
-   "ts": 1798102800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/exterieur-hotel-de-ville-de-quebec-hiver-general-decorations-noel-lumieres-de-noel.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un dernier Noël québécois après un rêve d’immigration brisé",
-   "link": "https://ici.radio-canada.ca/article/info/2308815/peq-immigrants-quittent-quebec-france",
-   "desc": "Diplômé au Québec, le dossier de Pierre Mainguy n&#x27;a pas été traité avant la fin de son permis de travail.",
-   "ts": 1798102800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dernier-noel-quebecois.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
-   "link": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage",
-   "desc": "La conseillère Elainie Lepage se dit consciente des difficultés liées à l&#x27;itinérance en Basse-Ville.",
-   "ts": 1798102800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/refuge-nuit-repit-basse-ville-itinerance-quebec.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "« Le chemin de Noël » de retour pour une 10e année",
-   "link": "https://ici.radio-canada.ca/videos/1-10843172/chemin-noel-retour-pour-une-10e-annee",
-   "desc": "Le comédien Rémy Girard et le chef d'orchestre Bernard Labadie seront du concert « Le chemin de Noël » au Palais Montcalm mercredi soir.",
-   "ts": 1798072735000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/remy-girard-chemins-noel-palais-montcalm-quebec.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Violence à l’école : ce que cachent les 178 614 cas",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2563660/comprendre-violence-chez-enfants",
-   "desc": "Alors que le ministère de l’Éducation a dévoilé un portrait détaillé indiquant que 178 614 incidents de violence avaient été recensés en 2025-2026 dans les écoles québécoises, l’enjeu a fait beaucoup réagir dans les dern",
-   "ts": 1798067237000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violences-enfants.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "6h d’attente à Québec pour un panier de Noël",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2563826/aide-alimentaire-six-heures-attente-pour-obtenir-denrees-a-quebec",
-   "desc": "Selon des bénévoles, une file record s’est formée pour les 1600 paniers distribués à La Bouchée Généreuse près de Fleur de Lys à Québec, alors qu’environ 600 personnes attendaient mercredi matin. Pour discuter de la situ",
-   "ts": 1798063913000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-alimentaire-bouchee-genereuse-paniers-dinde-file-4642.jpeg"
   }
  ]
 }
