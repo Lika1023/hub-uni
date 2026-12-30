@@ -2,19 +2,91 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Tempête de neige au Québec : deux accidents mortels",
-   "link": "https://ici.radio-canada.ca/info/en-direct/1014769/tempete-neige-panne-courant-electricite",
-   "desc": "Plus de 85&nbsp;000&nbsp;foyers sont privés d&#x27;électricité dans la province.",
-   "ts": 1798577957000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/premiere-bordee-de-neige-significative-a-montreal-sur-la-photo-tempete-snow-removal-deneigement-hiver-neige-photo-prise-a-montreal-quebec-canada-le-29-decembre-2026-20261229-photo-ivanoh-demersr-44622.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Les États-Unis exhortés à s’abstenir de toute nouvelle attaque à Cuba",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
    "desc": "Le Conseil de sécurité des Nations unies s&#x27;est réuni en urgence mardi.",
-   "ts": 1798575515000,
+   "ts": 1798597248000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Une première tempête bien visible sur les routes de la région de Québec",
+   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
+   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
+   "ts": 1798589440000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
+   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
+   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
+   "ts": 1798589350000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+   "link": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux",
+   "desc": "Le taux d’occupation des civières a atteint 132&nbsp;% dans la province mardi.",
+   "ts": 1798586598000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/urgence-chum-montreal-votre-retour-ohdio.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quatre vins effervescents pour le Nouvel An",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
+   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
+   "ts": 1798585712000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
+   "link": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite",
+   "desc": "Le ministère des Transports du Québec a conseillé aux automobilistes de faire preuve de prudence.",
+   "ts": 1798584872000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Restauration : 4 femmes veulent changer le milieu",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566165/femmes-en-restauration-reclament-leur-place-a-table",
+   "desc": "Dans un nouveau texte paru dans Le Devoir , on peut lire le témoignage de la restauratrice Noémie Ducharme qui, avec Caroline Beaulieu, cheffe sommelière du restaurant Légende, a fondé la Tablée au féminin, un collectif ",
+   "ts": 1798582281000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/noemie-ducharme-ceml.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
+   "link": "https://ici.radio-canada.ca/article/info/2310298/chaudiere-appalaches-boites-lunch-itinerance",
+   "desc": "Une vingtaine de collègues de Santé Québec Chaudière-Appalaches ont préparé le tout bénévolement.",
+   "ts": 1798581907000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Frappes à Cuba : un retour de l’impérialisme des États-Unis en Amérique?",
+   "link": "https://ici.radio-canada.ca/article/info/2310185/cuba-doctrine-monroe-frappe-cuba",
+   "desc": "Selon des experts, Donald Trump vise le contrôle des Amériques, conformément à la doctrine Monroe.",
+   "ts": 1798581463000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-rubio-hegseth-discours-cuba.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Comment la confiance du CH a-t-elle pu disparaître?",
+   "link": "https://ici.radio-canada.ca/article/sports/2310301/comment-confiance-ch-disparaitre",
+   "desc": "Considéré comme une équipe offensive, le Canadien a inscrit 20&nbsp;buts de moins qu’à la même étape l’an dernier.",
+   "ts": 1798581030000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/point-de-presse-de-kent-hughes-directeur-general-du-canadien-de-montreal-bilan-de-mi-saison-sur-la-photo-kent-hughes-en-point-de-presse-photo-prise-au-centre-bell-montreal-quebec-canada-le-29-de-78065.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Société canadienne du sang : « appel urgent » aux dons après une faille de cybersécurité",
+   "link": "https://ici.radio-canada.ca/article/info/2310249/don-sang-cybersecurite-societe-canadienne",
+   "desc": "La faille survenue la semaine dernière rend impossible la prise de rendez-vous en ligne.",
+   "ts": 1798575300000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nick-cotton.jpeg"
   },
   {
    "cat": "Grands titres",
@@ -100,7 +172,7 @@
    "cat": "Grands titres",
    "title": "IA, marché chinois et inondations : bilan de l'actualité en 2026 en Saskatchewan",
    "link": "https://ici.radio-canada.ca/article/info/2304829/bilan-2026-actualites-saskatchewan",
-   "desc": "Découvrez les quatre sujets ayant marqué l&#x27;actualité saskatchewanaise en&nbsp;2026.",
+   "desc": "Découvrez les quatre sujets qui ont marqué l&#x27;actualité saskatchewanaise en&nbsp;2026.",
    "ts": 1798534800000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilan-actualite-saskatchewan-2026.jpg"
   },
@@ -209,14 +281,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/tempete-de-neige-dans-la-region-de-montreal-neige-snow-storm-photo-prise-a-montreal-quebec-sur-la-photo-gauche-a-droite-le-10-decembre-2025-20251210-photo-radio-canada-ivanoh-demers-neigemtl005.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Frappes américaines à Cuba : pourquoi maintenant?",
-   "link": "https://ici.radio-canada.ca/article/info/2309930/frappes-etats-unis-cuba-pourquoi-trump",
-   "desc": "La dernière fois que l’armée américaine a mené des frappes directes contre l’île de Cuba, c’était en&nbsp;1961.",
-   "ts": 1798493192000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-97631.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "À Sainte-Brigitte-de-Laval, l’évacuation des derniers citoyens est terminée",
    "link": "https://ici.radio-canada.ca/article/info/2309806/evacuation-sainte-brigitte-residents-pont",
@@ -255,70 +319,6 @@
    "desc": "Opioïdes dans l’Ouest et en Ontario, stimulants au Québec&nbsp;: la crise des drogues varie selon la région.",
    "ts": 1798453800000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/surdose-paramedics-vancouver-crise-drogues.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "IA, C-39 et 2 °C : les histoires qui ont marqué l’environnement en 2026",
-   "link": "https://ici.radio-canada.ca/article/info/2308028/bilan-environnement-2026-intelligence-artificielle-canicules-europe-c39",
-   "desc": "L&#x27;année qui s&#x27;achève démontre que l&#x27;humanité est entrée dans «&nbsp;une nouvelle ère d&#x27;extrêmes climatiques&nbsp;».",
-   "ts": 1798448400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/france-feux-foret-41809.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Générations LPHF : trois regards et une même passion pour le hockey féminin",
-   "link": "https://ici.radio-canada.ca/article/info/2307233/generations-lphf-hockey-feminin",
-   "desc": "Annabelle, Léanne et Victoria sont toutes les trois hockeyeuses, mais de générations différentes.",
-   "ts": 1798448400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/pwhl-takeover-tour-vancouver-women-hockey-game-lphf-grande-tournee-rogers-arena-fans-lphf34.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le cannabis au volant dans la mire des policiers",
-   "link": "https://ici.radio-canada.ca/article/info/2308307/cannabis-routes-fetes-operation-yeux-rouge",
-   "desc": "L&#x27;alcool au volant est un fléau sur les routes, mais la consommation de cannabis aussi.",
-   "ts": 1798448400000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/cannabis-au-volant-facultes-reduites.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une saison touristique à la hauteur des attentes à Québec malgré la température",
-   "link": "https://ici.radio-canada.ca/article/info/2309711/tourisme-quebec-fete-hotels",
-   "desc": "Les données préliminaires recueillies par Québec cité indiquent une stabilité de l’achalandage des fêtes.",
-   "ts": 1798413583000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tourisme-vieux-quebec-cite-hotel.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "« Il faut retrouver la liberté » : des citoyens toujours isolés à Sainte-Brigitte-de-Laval",
-   "link": "https://ici.radio-canada.ca/article/info/2309701/sainte-brigitte-inondation-pont",
-   "desc": "La Ville indique travailler avec la Sécurité civile pour déterminer les travaux qui devront être réalisés.",
-   "ts": 1798412986000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-denis-sainte-brigitte-de-laval-inondation.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une douzaine de locataires du Vieux-Québec perdent leur logement dans un incendie",
-   "link": "https://ici.radio-canada.ca/article/info/2309653/incendie-evacuation-rue-couillard-quebec",
-   "desc": "Une douzaine de personnes ont été évacuées et prises en charge par la Croix-Rouge.",
-   "ts": 1798407003000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-vieux-quebec-rue-couillard.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une collision sur l’autoroute Laurentienne fait deux morts",
-   "link": "https://ici.radio-canada.ca/article/info/2309657/accident-autoroute-laurentienne-quebec",
-   "desc": "La voiture qui a provoqué l&#x27;accident roulait à contresens.",
-   "ts": 1798380474000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-mortel-quebec-laurentienne.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
-   "link": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel",
-   "desc": "Les évacués avaient regagné leur domicile ou avaient été relogés dans la nuit de jeudi à vendredi.",
-   "ts": 1798226823000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/inondations-sinistres-pluie-evacuations-noel-7840.jpeg"
   }
  ]
 }
