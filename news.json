@@ -2,11 +2,99 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Les États-Unis exhortés à s’abstenir de toute nouvelle attaque à Cuba",
-   "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
-   "desc": "Le Conseil de sécurité des Nations unies s&#x27;est réuni en urgence mardi.",
-   "ts": 1798597248000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mike-waltz-ambadassadeur-etats-unis-onu-conseil-securite-cuba.jpg"
+   "title": "La rage de vaincre d’Hugo Hare, un an après avoir survécu à l’incendie de Crans-Montana",
+   "link": "https://ici.radio-canada.ca/article/info/2309096/hugo-hare-incendie-crans-montana",
+   "desc": "2026 a été l&#x27;année de la reconstruction, pour lui, après un incendie meurtrier.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hugo-hare-readaptation.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’Église a-t-elle tenu ses promesses envers les Autochtones?",
+   "link": "https://ici.radio-canada.ca/article/autochtones/2309125/fonds-reconciliation-autochtones-eglise-catholique-pape",
+   "desc": "Le Fonds de réconciliation avec les Autochtones est en voie d&#x27;atteindre son objectif de récolter 30&nbsp;M$.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pape-francois-cimetiere-maskwacis-recueillement-tum.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dépendance au crack : les médecins devraient-ils pouvoir prescrire de la cocaïne?",
+   "link": "https://ici.radio-canada.ca/article/info/2309995/prescription-cocaine-suisse-traitement-dependance",
+   "desc": "Un projet pilote lancé en Suisse en novembre dernier suscite l&#x27;intérêt d&#x27;experts au Québec.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fumer-crack-drogue-toronto.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les étoiles montantes du sport canadien à surveiller en 2027",
+   "link": "https://ici.radio-canada.ca/article/sports/2305100/athletes-canadiens-a-suivre-2027",
+   "desc": "Radio-Canada vous propose huit jeunes athlètes canadiens sous le radar du grand public qui marqueront 2027.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/olivia-smith-erin-brooks-victor-lai.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "L’année 2026 en photos à Québec",
+   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
+   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
+   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
+   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les six entrevues coups de cœur de Bruno Savard",
+   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
+   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Avez-vous suivi l’actualité en 2026? Testez notre quiz!",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10845084/avez-vous-suivi-actualite-en-2026-testez-notre-quiz",
+   "desc": "Avez-vous suivi l’actualité cette année? Répondez à 26&nbsp;questions, pour les 26&nbsp;lettres de l’alphabet, afin de tester votre mémoire sur les événements marquants de&nbsp;2026!",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-info-actualite-recap-retrospective-2026.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
+   "link": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite",
+   "desc": "Le ministère des Transports du Québec a conseillé aux automobilistes de faire preuve de prudence.",
+   "ts": 1798608198000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue",
+   "link": "https://ici.radio-canada.ca/article/info/2310395/secrets-ia-google-copies-pirate-ampleur-inconnue",
+   "desc": "L&#x27;intrus a obtenu des instructions informatiques écrites pour deux modèles.",
+   "ts": 1798605773000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gemini-bard-google-ia-48277.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Kiev attaquée quelques heures avant la trêve du Nouvel An",
+   "link": "https://ici.radio-canada.ca/article/info/2310360/attaques-kiev-ukraine-veille-treve-nouvel-an",
+   "desc": "Des explosions ont retenti à Kiev mercredi matin, à quelques heures de la trêve du Nouvel An.",
+   "ts": 1798603552000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/volodymyr-zelensky-ukraine-44110.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La pression monte pour qu’Ottawa agisse après l’attaque américaine à Cuba",
+   "link": "https://ici.radio-canada.ca/article/info/2310384/pression-ottawa-agir-apres-attaque-americaine-cuba",
+   "desc": "Carney ne s’est pas rallié aux pays qui ont décrit les frappes comme une violation du droit international.",
+   "ts": 1798600835000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-canada-premier-ministre.jpg"
   },
   {
    "cat": "Québec",
@@ -39,14 +127,6 @@
    "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
    "ts": 1798585712000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
-   "link": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite",
-   "desc": "Le ministère des Transports du Québec a conseillé aux automobilistes de faire preuve de prudence.",
-   "ts": 1798584872000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre.jpg"
   },
   {
    "cat": "Québec",
@@ -87,14 +167,6 @@
    "desc": "La faille survenue la semaine dernière rend impossible la prise de rendez-vous en ligne.",
    "ts": 1798575300000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nick-cotton.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Panne sur la SSI : les deux astronautes ont réussi la réparation à leur 3e sortie",
-   "link": "https://ici.radio-canada.ca/article/info/2310101/nasa-joshua-kutryk-station-spatiale-internationale",
-   "desc": "Le Canadien Joshua Kutryk et l&#x27;Américain Anil Menon ont réparé un système de refroidissement défectueux.",
-   "ts": 1798564235000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joshua-kutryk-reparations-station-spatiale-internationale-2.png"
   },
   {
    "cat": "Québec",
@@ -146,6 +218,14 @@
   },
   {
    "cat": "Grands titres",
+   "title": "Ouvert ou fermé pour le Nouvel An?",
+   "link": "https://ici.radio-canada.ca/article/info/2309719/ouvert-ferme-nouvel-an-commerce",
+   "desc": "Aperçu des commerces et des services publics ouverts ou fermés le 31&nbsp;décembre et le 1er&nbsp;janvier.",
+   "ts": 1798534800000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/commerces-ouvert-fermes-conge-ferie-pancarte.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "2027, année de volatilité, d’incertitude ou de rebond?",
    "link": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",
    "desc": "L&#x27;incertitude demeure sur les effets qu&#x27;aura la politique américaine sur l&#x27;économie.",
@@ -159,22 +239,6 @@
    "desc": "De nombreuses compétitions serviront entre autres de qualifications pour les Jeux olympiques de Los&nbsp;Angeles.",
    "ts": 1798534800000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/evenements-sports-surveiller-2027.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Ouvert ou fermé pour le Nouvel An?",
-   "link": "https://ici.radio-canada.ca/article/info/2309719/ouvert-ferme-nouvel-an-commerce",
-   "desc": "Aperçu des commerces et des services publics ouverts ou fermés le 31&nbsp;décembre et le 1er&nbsp;janvier.",
-   "ts": 1798534800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/commerces-ouvert-fermes-conge-ferie-pancarte.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "IA, marché chinois et inondations : bilan de l'actualité en 2026 en Saskatchewan",
-   "link": "https://ici.radio-canada.ca/article/info/2304829/bilan-2026-actualites-saskatchewan",
-   "desc": "Découvrez les quatre sujets qui ont marqué l&#x27;actualité saskatchewanaise en&nbsp;2026.",
-   "ts": 1798534800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilan-actualite-saskatchewan-2026.jpg"
   },
   {
    "cat": "Québec",
@@ -193,44 +257,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-sports-2026-quebec.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "La nouvelle série Harry Potter de HBO bat un record d’audience",
-   "link": "https://ici.radio-canada.ca/article/info/2310006/harry-potter-serie-hbo-record",
-   "desc": "Les cotes d’écoute ont dépassé celles de House of the Dragon diffusé en&nbsp;2022.",
-   "ts": 1798513515000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dominic-mclaughlin-harry-potter.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "À Sainte-Brigitte-de-Laval, l’évacuation des derniers citoyens est terminée",
    "link": "https://ici.radio-canada.ca/videos/1-10844667/a-sainte-brigitte-laval-evacuation-derniers-citoyens-est-terminee",
    "desc": "Coupés du monde depuis plus de trois jours, une douzaine de citoyens de Sainte-Brigitte-de-Laval ont finalement été évacués lundi matin. Édouard Dubois fait le point.",
    "ts": 1798502346000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sainte-brigitte-de-laval-evacuation-citoyens.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Frappes à Cuba : Carney se dit très préoccupé sans condamner directement l’attaque",
-   "link": "https://ici.radio-canada.ca/article/info/2309860/canada-carney-reaction-cuba-attaque-trump",
-   "desc": "M.&nbsp;Carney a réagi à l&#x27;attaque quelques heures après d&#x27;autres chefs d&#x27;État de partout dans le&nbsp;monde.",
-   "ts": 1798502256000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-canada-premier-ministre.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Délais à prévoir pour les vols vers les Caraïbes et l’Amérique du Sud après les frappes à Cuba",
-   "link": "https://ici.radio-canada.ca/article/info/2309974/retard-vol-conflit-cuba-aeroports",
-   "desc": "L&#x27;attaque américaine contre l&#x27;île de Cuba perturbe le&nbsp;transport aérien.",
-   "ts": 1798500333000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etats-unis-vols-aeroports.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "À leur tour, les Maple Leafs rejouent dans un vieux film",
-   "link": "https://ici.radio-canada.ca/article/sports/2309959/maple-leafs-jim-hiller-chronique-martin-leclerc",
-   "desc": "Les dommages causés par les leaders de l’organisation auront de longues répercussions, selon Martin Leclerc.",
-   "ts": 1798496459000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jim-hiller-maple-leafs-76205.jpg"
   },
   {
    "cat": "Québec",
@@ -265,14 +297,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/enfant-argent-tirelire-cochon-finances.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Un Canadien retrouvé mort au Mexique et trois Canadiens arrêtés",
-   "link": "https://ici.radio-canada.ca/article/info/2309946/mexique-canadien-mort-trois-canadiens-arretes",
-   "desc": "La date du décès et des arrestations n’a pas été&nbsp;communiquée.",
-   "ts": 1798494810000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mexique-93324.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Un appel à la prudence avec l’arrivée de la première tempête de l’hiver à Québec",
    "link": "https://ici.radio-canada.ca/article/info/2309940/tempete-route-automobiliste-ski-hiver-quebec",
@@ -295,30 +319,6 @@
    "desc": "Voici une brève rétrospective de ceux qui nous ont quittés cette année.",
    "ts": 1798474351000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/entete-grands-disparus-2026.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Mamdani : un an plus tard, a-t-il tenu ses promesses?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2565062/zohran-mamdani-maire-new-york-depuis-un-an-quel-bilan",
-   "desc": "Richard Hétu, correspondant de La Presse à New York, était sur les ondes de Première heure pour faire le bilan des promesses électorales de Zohran Mamdani, qui est en poste en tant que maire de la mégapole de la côte Est",
-   "ts": 1798463258000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/zohran-mamdani-52491.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Révolte des lycées en France : pourquoi la colère gronde",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2565056/retour-sur-soulevement-generation-z-en-france-en-2026",
-   "desc": "L’année 2026 aura été mouvementée pour la génération Z, notamment en raison du mouvement étudiant en France. Pour revenir sur cet enjeu d’un point de vue interne, Farah El Safetey, élève au lycée professionnel Simone-Vei",
-   "ts": 1798459631000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestations-lyceens-france-40393.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Crise des drogues au Canada : pourquoi une solution unique ne fonctionne pas",
-   "link": "https://ici.radio-canada.ca/article/info/2309081/crise-drogues-canada-opioides-stimulants-etude-fentanyl-",
-   "desc": "Opioïdes dans l’Ouest et en Ontario, stimulants au Québec&nbsp;: la crise des drogues varie selon la région.",
-   "ts": 1798453800000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/surdose-paramedics-vancouver-crise-drogues.jpg"
   }
  ]
 }

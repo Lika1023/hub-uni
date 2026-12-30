@@ -1,13 +1,20 @@
 {
- "at": 1798598732011,
+ "at": 1798631868806,
  "news": {
   "hockey": [
    {
-    "title": "Lane Hutson ravive les espoirs",
-    "link": "https://www.rds.ca/hockey/canadiens/article/direct-a-19-h-un-match-a-saveur-de-revanche-pour-les-canadiens/",
-    "ts": 1798612637000,
+    "title": "« Tout le monde peut élever son niveau de jeu un peu »",
+    "link": "https://www.rds.ca/hockey/canadiens/article/tout-le-monde-peut-elever-son-niveau-de-jeu-un-peu/",
+    "ts": 1798616157000,
     "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/PQYT4GAAKVR7SZAULNQSCD7BBU.jpg?auth=185a7826ab6b1c15b676bb542e2f74d0cb94a41428eb1af16d821086576345e1&smart=true&width=1400&height=959"
+    "img": "https://www.rds.ca/resizer/v2/WWZHTAAM45CO5ER4PBXOCJJISY.jpg?auth=8b21c3e0edd15793df19655c4b7235d47d0258609c4dd66a3af8a65c1b4815fe&smart=true&width=1024&height=683"
+   },
+   {
+    "title": "Le CH « a perdu le match en première période » contre les Jackets",
+    "link": "https://www.rds.ca/hockey/canadiens/article/direct-a-19-h-un-match-a-saveur-de-revanche-pour-les-canadiens/",
+    "ts": 1798613164000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/BX4WM3KGLZBFVDFUXVTQNDQJ6A.jpg?auth=0287c0bdd3a906a65bd7bb99e8d78c8a92b8358ecfaa0315d276235ca6e90a3c&smart=true&width=7140&height=4760"
    },
    {
     "title": "Dobeš partant, Reinbacher laissé de côté",
@@ -78,108 +85,164 @@
     "ts": 1798476040000,
     "src": "rds.ca",
     "img": "https://www.rds.ca/resizer/v2/X2SDXMHHNFASRPF5DABRHTCES4.png?auth=a7306bbd778ef5081066900e3ee3c7cf48b36a5476ea5b08f50f49f248333c5c&smart=true&width=1920&height=1080"
-   },
-   {
-    "title": "Bolduc heureux de faire la différence : « J’ai des opportunités et je les saisis »",
-    "link": "https://www.rds.ca/hockey/canadiens/article/bolduc-heureux-de-faire-la-difference-et-davoir-plus-de-responsabilites/",
-    "ts": 1798443795000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/GMAV2BVLQBEOVANBU4GCERMR6A.jpg?auth=f344049924f4194e38450bd53aae45bac90c08cc61f76e238ba78ce6c8087245&smart=true&width=6000&height=4000"
    }
   ],
   "f1": [
    {
-    "title": "Max Verstappen reçoit une nouvelle distinction pour la sixième année consécutive en F1, devant Kimi Antonelli et Lando Norris",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU2YxcjE5cjVEbDlRZGkyRUZGcGl4bGJBWC14MWxKSFpxQkxiLW9sZEVVYWlKT0hRbG1xNUJ0c2I4VFBGUUdlZ3IzcGFrdlNWMm1FYklidWV4Q3E3UTNTNS1NSllhOWkzUjFhNFNUNFc0WlVTWU10cnUzNlNOUmREZThLLVcxalVwZHJheHVVWUVWWUtQZTZGS1VDemxsdnF5M0RQeEJtT3dCLUpESWhUbC1MVG1yOGtqanhzZnBYa2pSZ0swbnc?oc=5",
-    "ts": 1798587830000,
-    "src": "Circus Daily",
-    "img": ""
-   },
-   {
-    "title": "Edward Kennedy, l'espoir de Coteau-du-Lac qui vise la F1",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekpQUDduQ0gzZ1R4T3ljM290NHJrcGFjblVyRkFVY1ZtU3BoQ3prVU4ybTdkMHY5dEtoQjFFd1c3RGhGZEZIWGhDcDY5b0k2dEZ4VmZETEFXNU1lSXlkUzFOSnZkaEYwLUxqaFYzXzZrUTdLTTFVSE0tcFMzLU5MRDF4R2tUVFdRUENzSnJhZjdkQXZPT08xUXk4MTB2LWRfSDhYTWMwZFUxV1pMRFdaOFJZRGRiNzhRT3hGVlZQRG9VcUhRQVdEYURYdk5RNEw0NXc?oc=5",
-    "ts": 1798585200000,
-    "src": "Néomédia",
-    "img": ""
-   },
-   {
-    "title": "Emerson Fittipaldi, le champion qui a osé repartir de zéro",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByRXB3bzlLSGJIejZ4MGlYNl9HYTZoTkgyUnc0ZEtCRDU2QmlBbk0wMDBWcjNZdUxnNDI2SlJJalNHQjZMbldTN202ZU5YUnRsWllMNmJ4ZFlOZ1VTcXZ6RUxmRDkxZGk0TWxhbHlab2l0Y1k0VExIYg?oc=5",
-    "ts": 1798582334000,
-    "src": "F1 news",
-    "img": ""
-   },
-   {
-    "title": "Max Verstappen élu pilote de Formule 1 de l'année 2026",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGo3U2pNZjgyU3pYeXI3Sl9tN1kzejBaWEk1dlR2d200amJTVTFNWmRDbGlQbklMeDNIdUtraUtRUGtub2V3Vl9lM1JHdmtCRm1zT3NDN0hrVE02QnJqQ3Itd0JaLWMtVDFrQVViZmRwMDE4S1phTFRoOHZQMjJYbHZVRG16MEtxYTBBLXdHTzEzdWNIcE5OT2Nn?oc=5",
-    "ts": 1798580820000,
-    "src": "Head Topics",
-    "img": ""
-   },
-   {
-    "title": "Formule 1 : voici le pilote de l’année 2026 pour les directeurs d’écuries",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW02UFhxdVVDQzM4dm1JUHhXblF3bEpsR1VKSDc2NElBLW1LSlNRT0t1OVB1cmJUYnphcDFYN1QzUG9GdnlidHRYNGZDaUlYZkkwR1RZb3FxRHRLN0xSUWE0Qm9id1dzQ2xDWU1XMnZxdTdDSGFDaG5RN0YxdWRCdExQeGh5SDZ0NHFDdXhnYVJmYjlmSXRHWFRGZURQVllEYmR5MEhubDBhcl80QnFnZ0IxVmlxQQ?oc=5",
-    "ts": 1798580643000,
-    "src": "CNews",
-    "img": ""
-   },
-   {
-    "title": "Troisième voiture en F1 : Zak Brown dit non et croit à 12 pilotes capables de gagner",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkhBc2xjZUZJVExGS05mWnFmX3NSb1E2amlUXzBmWVVVbzhkbXpUcFQwN1pwQmtIeDdEbDhNcE1LaWZ4ZlNzaTZQLXdzNEJXS0l4cFVrUmd3bmo3eDJrelB5NWZtZGRhTTRMLXd4MnNVZGp2d3NjTzlNeFNvVWw3cWxLT1NHYXpJRGVRenRfV3U1SnhRTlFaZk5CcGxRNEh0Tm9BN0lVejZCY1Blbk81Vk9B?oc=5",
-    "ts": 1798574460000,
-    "src": "Formule 1 FR",
-    "img": ""
-   },
-   {
-    "title": "F1 : Verstappen désigné \"meilleur pilote de la saison\" par les directeurs d’écurie",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzNuZ3hOZzU3eTh5bC1ud2ZiT1VQUWRLenpnLVlySlNwVmtsX1RJaEdTVVlSTnFjN1JVMnZrVGt1S3RIUnByM2I5aTVvVk1xdlZWaGJ0bzdjQzFRVExPSE4zT3lzOGc4SmwxVW43NFk3bXpmMm9Tc19uYXp1M2ZzT1Y0ck1YdE5PdEJPMjhVRGZoSVlidS1lSkt5OFFwUVVQQXdkVVE0Q0FDXzFyYzlZd0VxTTdFQQ?oc=5",
-    "ts": 1798574265000,
-    "src": "RTBF",
-    "img": ""
-   },
-   {
-    "title": "IndyCar : après son départ de la F1, la déclaration sans équivoque de Mick Schumacher concernant son choix",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLURYc3FmNTFEZENIVWljeVN0bERiWmw3WFM3ZzBfN0Z6Tk1wT1J1N1Bma3B6QWZtM0ptTGlpZ2FRM24taTR4NUt3eGpOWExwY29VY2NiVW91ZC1LaWdUeEhuN1QyZnRkZHJVQndTZjBmeC04V2hoNXVtSmxhNVFod0gxOEJMRnAzY1ktdGpiUldyWEhBeVNYYU0wdWJFMWh1eG5QcGFFLXMyYjBYSnNBbWZOU29hLU4yUnBCZWdmY00tMlh6amtCa3ZjQlhRRGtLd3RKSjBDRWwxaldxbXNXSA?oc=5",
-    "ts": 1798570800000,
-    "src": "Sports Auto Moto",
-    "img": ""
-   },
-   {
-    "title": "F1 2026 : Antonelli champion, Verstappen toujours au sommet",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HSzUzM1NzTEFPTEtRX1llaXdEMXJwSVZiaDFJYnk2VUsxVDhRWldWY0FReGIwRnZ1cHhFQWpuWWNFSFFpa3o3Rnh0dzc2ZVZ5OFJ2Y2MycnA1WEpPMEw0cHlTZkxqdHl6LWJXQnAzamJmTDlWT0lTcg?oc=5",
-    "ts": 1798569766000,
-    "src": "rdcsport.cd",
-    "img": ""
-   },
-   {
-    "title": "GP de Las Vegas 2023 : les fans privés d'essais touchent leur part des 3 M$",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZGtSNXhodzlhcVBRN2Ntdl9GZXVFYlljMWxTRmZNeFh6M2F1Yl9oMGlSYmZMWUlMMnBRU0l1ajZiMnVxS1gxMllhSUhDV2tHNV82M1YwTHZCTU1qekMyb19wV0RxVXhlOFFJdVQ1ME5UdDJpVm83WVNseVo4eXBqVjItTXNDVmlnbU9GbmhhSTIyWnBOQ0tHcllQUXdxS2dGdzNqRUdkMA?oc=5",
-    "ts": 1798569001000,
+    "title": "Ferrari : le successeur de Vasseur ne devrait pas être nommé sous huitaine",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkhZTkpZMENPWnJnUWVYTlMxbDUwSW9jSFBVOHAtWGNlU054OTFJbk1wM2JINWczSmFYajBBa2o0V3FOclE5Rm4xa2E1TmlSQVRPQkhGQjZJbURVLVhzbGRVLWVZMVFoNEhjOTZycmtrOUE0bDNPLUVvZlRqYTZ6UTFTbWNLRmRyT3NvR3E1RFhjUkplZmh0dDJqSGNZR0paMUdXa1ZBWQ?oc=5",
+    "ts": 1798631024000,
     "src": "Formula Live Pulse",
     "img": ""
    },
    {
-    "title": "Film F1 : Domenicali confirme qu'une suite est en préparation et la voit prête en 2029",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmg2bkRmcUZtUXo0OFFUWEYtUGtNaUYxSGxhUUVndjNyemhWTEZ1WVd1T3RqX2NXUlpIZ0Jaek9rNnpRbXFfRFloeWhfR3lXRHRJUG80cnNJR1pwZG9oTkN3dkEySEU1UnQ5a2tPYVlkXzBsbFZjdmZjLXYzSE9NM1FQTy1Ic3hTN3VmQjJvLWlpZE9hejdBRElyMFBJUElGekcwc01PMkZZVjlIc0JSWQ?oc=5",
-    "ts": 1798568700000,
-    "src": "Formule 1 FR",
+    "title": "Verstappen aux 24 Heures du Mans ? « On verra », glisse son manager",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1JrX0dGazd3SGVqVldqODR6ekcxcERENkdxZmNHRTNOLWFpSjAtZHdPS0RKeW41LVE5LTZKX0gtTktIYjhrU2NHZVpZZHJaZEE0ZHNHRWNFRElyWU5ycDNvRTJOaUVXQ2k2VGxEdHdQYlJvMnFRSGM3dkZCazUzSXpaQjQtVW9mZ0J2ZGl2Wm4xMkxpQnRZ?oc=5",
+    "ts": 1798630202000,
+    "src": "Formula Live Pulse",
     "img": ""
    },
    {
-    "title": "F1: Cora Schumacher, l’ex-femme de Ralf, décide de déshériter son fils unique après le mariage de l'ancien pilote avec un homme",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWFsSkF1US1YUVZvOWU2LWZmVnI0cFBPOWFxNVpOMHgyVEg1TmdRX3o1b3R5R2QzQkk2eDNWUVZTU0lWM2puZkpzQVRwbHE5SGlXRnZvald2dEtqeXE4ajlCb0JEVERoUWt1aXZmXzYzZ293cWdmV0VsdFlESVIxT0c3YlJYdENqbmNmN2kwNXBzUmpxenhvYmNiT1FuNXo3WldMU3pIajJ6dmUycmU2SW9tcVRjWDBGcWNSendnS2VjT1hrTkxsNFpJNk1Mb3doQUFoaU9fM0QweWs4bVcwaHE1OXhfVjl2NXpIWmxWZkFSd25uTVlPS0NIZ1V0RnlQbmhMd3ZpZTZIdi1r?oc=5",
-    "ts": 1798567609000,
-    "src": "RMC Sport",
+    "title": "Bilan de la saison F1 2026 - Sergio Pérez : une année d'apprentissage et une frustration à Monaco",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcjVPVkRPaUVIbEwtSzUzUWlzT3ZwcUN0bHUxbUw2RmlhYWRIMTJUTXhQbEtCR0pOdXpUeXVuSnJwWDNmanZtQi1zQkpWQnNQbWJ4Nm1JY2hWVWw0RTBzcmhidGEzZ0VPVkVlSVcwODNjRzFkUC1TWUl2NE1lbUlUWGFjQlhDOVdkMXdZZ3hyNUh1enlIdzJMV1R4YU9DeUxOaTltX181c2ZlVlcxMkRqZmdPX2QwSE53bDVxbmI4RmJXa1RURi1NRW1QanVnQQ?oc=5",
+    "ts": 1798630200000,
+    "src": "Nextgen-Auto.com",
+    "img": ""
+   },
+   {
+    "title": "Retour de la Formule 1 en Türkiye : le président de la FIA affirme avoir tenu sa promesse à Erdogan",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT0VNUWZ1ZUxmbnJCekJPRkx6akVzODEzMGF1V2FNWWNHQUpvemZhTVVqMkFSZFkwdWlPWXE2SG11Zk9ZNHlTRkZQN2Z3bEoyVW1aOTdTb0RxQ0NIcnVpQ0lKY3Fwc243SXhQNkxMS2M4UVJNZUJSYUdnby1Kd0V6V0UwRnJaNU1jVlRBVDhSV0V1VDBsMEtWZ2NqTWQzR2JRSHo4cVVfNHZjM2l4RVZrd3VYYnpLazUtaTNuWDk2ZGRBVHhnbFZ1bXRSdDBaX1BZbUlnYUJTVHlQVGlIY3c0?oc=5",
+    "ts": 1798629587000,
+    "src": "Anadolu Ajansı",
+    "img": ""
+   },
+   {
+    "title": "Domenicali : Antonelli « ne peut pas ne pas être un objectif » de Ferrari à terme",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmJUOHVDbWFUamxxYmVvRlY1RnlDajdHbHhZZFVrRUhBakdZaDFSdmNySjFzTmNWT0N5Tzc4ZEZrUDdIRUlySXdpVjZ1UzQxNllYcUs4ZHE5MmtwLWY1bWFvTnRLb2NYQ2h2Y0N2T25FM2tvdFRGS05SQWl6eHdSalBMUkpwV1hVNjZtazMtMTJyQ1VIeEhrWTd1TkJxeTFWRlpzOUM2R1RKTzg?oc=5",
+    "ts": 1798628760000,
+    "src": "www.formule1fr.com",
+    "img": ""
+   },
+   {
+    "title": "Calendrier F1 2027 : 24 dates avec 10 sprints, dont \"un à Monaco qu'on ne pensait jamais voir\"",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWUZpSnNFUXVHTE50aFFPQm5ja2lRNXlXRjd4ZHR3QWlONnl3ai1KQU9hS1lTSVNfUXh0cUd1bUNWcF9hcXJ4RzFFaFNTcU1KeGxXNW9POUxpaDQyQ2ZHLXlvUXZ1MVFTTUtmXzRvTkNtTjlUanUzd0d1TXlOV2hzMFI0WDFVUzgzZl9Ed3JvUEQ5MkVacDhtbEFYS2xWVjVqd2VvNGJ4bVcwQ0IwR2RCYWVXVXR6dlF0Q0JhUFpCVkszQlpIVk91YUN4UVNyUUZUV200RVJJX0hkVFpjUUZFeERGekhBYmRjVUlMNURrMEpoX0Jrcmd4ME1zeFNCYjQ2djA4?oc=5",
+    "ts": 1798628625000,
+    "src": "Eurosport",
+    "img": ""
+   },
+   {
+    "title": "Maylander : le coup de fil qui l'a mis au volant du Safety Car en F1",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWXZ5OWZ0d2drRDVmVXRnSVVpX3dkekptU0N4ZDE0aW9MUlBPMUMzUDFRRGMyaU5Ua2JiMThISGZlcDJpWko5SHhmYm9wTHJjVjlyajcyRGtjQjYyWGkyTVRtSnpZYVV3R1o0alJGTS1ZR3VCYW53TGY2RjdYTFY5bURXMlFKN182RFljYWx1ZVVpUk1IczBGdHppS1ZVeVU?oc=5",
+    "ts": 1798628401000,
+    "src": "Formula Live Pulse",
+    "img": ""
+   },
+   {
+    "title": "À Dubaï, les déclarations les plus polémiques de Ben Sulayem",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFo5Z3R6NVFtNTMyOVlLQ0RIUUNSSnQ3ZkZoVDN5Q2kydHU4YmtudDY2R3h0TmhSU29Cd1NocGN1X1JqTlpMX3IxTWxzRnpZZXJMc3JmUEItRi1pVjByN2FvSUpWUjFUbnEzVGE1SkYtWjFHSjJYRUx6Q0Z4OC0xZjgzM2lXb0RCWGs4SlJIU1lFNDRlR1E?oc=5",
+    "ts": 1798626602000,
+    "src": "Formula Live Pulse",
+    "img": ""
+   },
+   {
+    "title": "Moins de Grands Prix, plus d’équipes : Ben Sulayem dévoile sa vision de la F1",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMnhrODFpSkRscEFkZjBpWTFpWVdHQXUzY2NObWlXVVFudEhEeFF6MV9seWVCS1RTdkwtLXR2R1daYzZsdDdHQWhDc1hRbnZuRTlhTzBiZDlkbmJhVWtINW5LNlRnQk5DMGN1Y3h1YXdMWG9Dd3FVN2N2bk5VNW1WZW5IdzdXS3VDMVNUcDhtWUZZbDlObjlnRkN2RFBabGVvb2xXaWJHLUdKZWE0THRDSkhKZnctaUdPeUtfRlYxZkVYNFYtWkR1dnloeklCdldN?oc=5",
+    "ts": 1798626120000,
+    "src": "Nextgen-Auto.com",
+    "img": ""
+   },
+   {
+    "title": "Las Vegas 2023 : les remboursements partiels des spectateurs ont commencé",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSkZkNnF2M0t3V3AyV29KVURGTkt6UjBLZ2VQcktSYjZYUmwwTm0taGk1UnFsR2pwbW5zUFdvbjJLZFRtR3JIOExuTk1PRWtDTDhJNzR3Y0FOZzlOZjdkNmlVNGpPeDA3bldsZmRnTkpmOG1pT19kTENDVFlNdw?oc=5",
+    "ts": 1798625563000,
+    "src": "F1 news",
+    "img": ""
+   },
+   {
+    "title": "Red Bull explique le mystérieux problème de Verstappen en 2026",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeldUWms2ZTZUYWhPczZCTGlEaTlybWJOWDVlSkFScEoyLUNiVWFHWTVlUkg5eGd4RUhTYVhENjlzUE51WnFQOUNlSzR6T0dabDVFREcwdWcxUUE2bkVTQVIzdUlEU2VSRFdrOGxfRXBKN3ItTnk1ckNBckF5Zk9FZXYzRnhidVBVTHh4OW1uemtGQTRUQVpkUQ?oc=5",
+    "ts": 1798624804000,
+    "src": "Motorsport.com France",
+    "img": ""
+   },
+   {
+    "title": "Claire Williams prend la défense du caractère de Dan Ticktum",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVRsc29WT0ZtdzFfSTJxTHJaWVB0SGpqNW40WjRDYVdnM29GWXdsVUFzQTdReV83Mm13Mzc1dktmVVRYbkZXbkRXOUE3ZWJoZUtEejZ3cGtGR1FBSGsyUko0ZFF2STBaX2RMSjV0MVR2bUFsRjZ6YzRObFBfVWVPcEZDY2pOTWx5UWRRdnlJSnFLM2hGNkd3?oc=5",
+    "ts": 1798624801000,
+    "src": "Formula Live Pulse",
     "img": ""
    }
   ],
   "football": [
+   {
+    "title": "Lions : qui protégera Jared Goff dans le choc contre Chicago ?",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDdzMjM1bHRURWRmdUR0cTJyaG9NWjNULUpQQnFLekFQRGdoXzNiV2FqS3JDYlRtTFRWaXdRRjd2X0N3R0NOQWVqLWxHWXB1RHZEanprYlM0aGV1bkFZeUZYdmdUYWxJY3dFcFp3Um94Z1Q4a3lhVFFfZWhvSGZFWXR4emh2UW5sdUZXbFlKOWlKLWp6bkpaQTFTekhNNmUxcVcwNGxDaUdQeWtqS0pUaHBBUVdLanM?oc=5",
+    "ts": 1798622204000,
+    "src": "DAZN",
+    "img": ""
+   },
+   {
+    "title": "Mort de Jonathan Massaquoi, ancien joueur NFL des Falcons",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGFmZTZUazhTLUVoMGpVVWhRSTJ3bnEtZ294M0lXRVJ4VlY4OW9zeV9ONVVBZUp6cGxjc3lQSUhiRUZRdW01OFBsbjFwY0xnaFhBYjB6Uk1xMXdqU0FaM2hfNUJJYzQ3YlVtVWlnblYzTVpZT2IwVEVXcldObGJ5SW1LcXFPTk04MHMwN3U4Y3dVc2pOVXZ0YXVDbXJsUS1wU0RfR1ZDZFU1d1FySzFuak5YQ2h6REF6MXE4WW5yZ0I4NXM?oc=5",
+    "ts": 1798617609000,
+    "src": "KarloBag.eu",
+    "img": ""
+   },
+   {
+    "title": "Jupiler Pro League 2026/27 : Matchs en Direct, Classement & Calendrier",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WeVh4dG1EUWJIRllmYmZMOTZHcVh3N0I4T3huMG5fSjFTOXVRODY4TkhmNEs4enFneWNXbUo3ZURFbTREVEdkMkoybHVNc2liU3JpZzM1WEc?oc=5",
+    "ts": 1798614840000,
+    "src": "懂球帝",
+    "img": ""
+   },
    {
     "title": "Goodell salue les Dolphins et les Chargers malgré les enjeux pour le 1er choix",
     "link": "https://www.rds.ca/football/nfl/article/goodell-salue-le-jeu-des-dolphins-et-les-chargers-malgre-les-enjeux-pour-le-1er-choix/",
     "ts": 1798605771000,
     "src": "rds.ca",
     "img": "https://www.rds.ca/resizer/v2/FTMDMLZ6VBFIDDRHWZS6RTS6QI.jpg?auth=da6c9417db9a46cc5c505d235be96343525ad1224d275254bb5350de5bec1f7a&smart=true&width=1024&height=683"
+   },
+   {
+    "title": "Caleb Williams de retour, les Bears affichent 9 victoires en 10 matchs avant le choc face aux Lions",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jdVM3RnNGQzZndk90UzZyN1ZFemxTV2xuMXdEM1JEeFRMVXA1Q2JCQ01lZ3BlcnltMzUtRUV5U2c4UkxsT0txT3d1RFU2bk0?oc=5",
+    "ts": 1798605180000,
+    "src": "懂球帝",
+    "img": ""
+   },
+   {
+    "title": "Lions - Bears : deux équipes à 12-3 pour le titre de la NFC North, après un 39-35 à Thanksgiving",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HdjN6MmxpTG0ySENjY2VCZ1lDSnhKTUpLdWdmWGJZMlMzMXJjSnpFVHRSdERNNEdILXNfLVhfeUs1MTN0dHlsWld3U1ZRNkU?oc=5",
+    "ts": 1798600680000,
+    "src": "懂球帝",
+    "img": ""
+   },
+   {
+    "title": "Les Jets écrasent les Patriots 34-0 et grimpent jusqu'à la 14e place des classements nationaux",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xaWdodDhBdU9Nc1FDZmw1OEpIRDRvU3psWS1UX3ozTTNleHVKRGk1bzBXU3pnVXA1d0JzM2JtSzJHMEpHOEd3QnVVaE1XNlU?oc=5",
+    "ts": 1798599780000,
+    "src": "懂球帝",
+    "img": ""
+   },
+   {
+    "title": "Hall of Fame 2027 : Gronkowski troisième de l'indice, Peterson huitième",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tTDMzeklfYTZHT2Mzeml3SXhIREJHTDg1XzFrSy1yS1FsZkxNVGdiNFRqYWpfS1Y4cjlrSjlGNUpuWWRSZnJHanV1N25JdDQ?oc=5",
+    "ts": 1798594380000,
+    "src": "懂球帝",
+    "img": ""
+   },
+   {
+    "title": "Steve Smith Sr. hors des 13 finalistes du Hall of Fame, avec 14731 yards en carrière",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oMVRLS1RrMGFxd3UzUEtUQl83U0FFeGJEdk5IblIyaVJGOXp5NmJ4NERubk5seEdjYTZ5aVZEOF84NTBNSVZ1Tm9ESVZOMTg?oc=5",
+    "ts": 1798592580000,
+    "src": "懂球帝",
+    "img": ""
+   },
+   {
+    "title": "Giants : Gary Myers évoque Aaron Rodgers après la blessure de JJ McCarthy",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xaTJHVk9zY1FsREpqTFI5bUcyek1hN2FPMC1RWHlaVFZsLWZINm5lWEpuYndoMGNFcWNkdV82OHdvMF81ZjVXaWlncTg0WTg?oc=5",
+    "ts": 1798592580000,
+    "src": "懂球帝",
+    "img": ""
    },
    {
     "title": "McCarthy blessé, Winston partant des Giants",
@@ -189,74 +252,11 @@
     "img": "https://www.rds.ca/resizer/v2/76SREOK2R5CNFCFEIJ5GLWK2RQ.jpg?auth=073bfe405074b73b82985360f409aa2cd18d0991c8199e276ad48077951a68ce&smart=true&width=2125&height=1195"
    },
    {
-    "title": "Après quatre années désastreuses, les Cards congédient leur DG",
-    "link": "https://www.rds.ca/football/nfl/article/les-cardinals-montrent-la-porte-a-leur-dg/",
-    "ts": 1798584798000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/2INRJKLKHCJGVDSEOBZM2AP3YM.jpg?auth=84a23772ff2646face89a06c329318daeb9787f4a285b5c47912643f414e225e&smart=true&width=1288&height=723"
-   },
-   {
-    "title": "Des revers à Noël qui font place aux prières de miracles",
-    "link": "https://www.rds.ca/football/nfl/article/des-revers-a-noel-qui-font-place-aux-prieres-de-miracles/",
-    "ts": 1798560711000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/QHU4GEV7FJDZVBNNMOMYDXZKGM.png?auth=f2836e0a6d96dd253ba66f25f1ee46164d759b3290e7ae53830fb24a3686db7b&smart=true&width=1920&height=1080"
-   },
-   {
-    "title": "Gibbs continue de marquer des touchés et les Lions ont raison des Giants",
-    "link": "https://www.rds.ca/football/nfl/article/gibbs-continue-de-marquer-des-touches-les-lions-ont-raison-des-giants/",
-    "ts": 1798533632000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/XA7GV4G2YTIEOQ2TFZLCV4JHEQ.jpg?auth=3e4e0db7f240bce0f44d0a4ada6a3ba3342e84abea7af25413eaa71c447d5891&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "Les Patriots tournent la page après une correction",
-    "link": "https://www.rds.ca/football/nfl/article/les-patriots-tournent-la-page-apres-une-correction/",
-    "ts": 1798519567000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/LS4BUOWWVJFEDDA2MAPEACXVJU.jpg?auth=eb687db6dc17600251dd54b40a882939f09c37634c76b3763db06be97cad6b5f&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "Les Rams seront probablement privés d’Adams contre les Bucs",
-    "link": "https://www.rds.ca/football/nfl/article/les-rams-seront-probablement-prives-de-davante-adams-contre-les-buccaneers/",
-    "ts": 1798503887000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/EG2JGTZ4VLX5ITGK73PP4JKAE4.jpg?auth=f896f6283bbae5c0daa49c982e5f22bd09228842c4e01217ec3b4401f2272d70&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "Jerry Jones laisse entrevoir des changements; Mike Tomlin candidat?",
-    "link": "https://www.rds.ca/football/nfl/article/jerry-jones-assure-quil-y-aura-des-changements-chez-les-cowboys-en-2027/",
-    "ts": 1798492417000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/MR4NJ4E3MTUXLPQ7D2NS6BALVU.jpg?auth=5c0677af8d8608f921a39d9b4054f806066ee4c87e359740c6ea8463953da523&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "RDS2 à 20 h 15 : un duel à grands enjeux",
-    "link": "https://www.rds.ca/football/nfl/article/rds2-des-20-h-15-un-duel-a-grand-enjeu/",
-    "ts": 1798482145000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/ZLTKDM3GI5FUVL7VAKLACDRLBE.png?auth=1d0dc70c4aea0f4cea81fd466dc7e3cfff8b3431219f0375af28edd6a90402ac&smart=true&width=1920&height=1080"
-   },
-   {
-    "title": "Réactions exagérées : Aaron Glenn a sauvé son emploi",
-    "link": "https://www.rds.ca/football/nfl/article/reactions-exagerees-aaron-glenn-a-sauve-son-emploi/",
-    "ts": 1798479596000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/CEW3NJXH3RAP3DEG6IIFBTEZ5A.png?auth=554cb7df7163242b41b74e596a793ce2839bde6fcf4f52eb78044f9982b23dfe&smart=true&width=1920&height=1080"
-   },
-   {
-    "title": "Trevor Lawrence fait le nécessaire à son retour",
-    "link": "https://www.rds.ca/football/nfl/article/trevor-lawrence-fait-le-necessaire-a-son-retour/",
-    "ts": 1798449573000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/SHJSVFVLTK7JNMNZ4Z7FSQKSNM.jpg?auth=bbb6caa7850f7c06289e345cb86fa8e1909b152f01016b3c127139c7be96caf6&smart=true&width=1400&height=933"
-   },
-   {
-    "title": "Drake Maye ne s’entraînera pas cette semaine",
-    "link": "https://www.rds.ca/football/nfl/article/drake-maye-sapproche-dun-retour-au-jeu/",
-    "ts": 1798403248000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/OQM2RB744D42ZJ6WPDJNGU2AHY.jpg?auth=a6b83d8aabed47fb0599b3ad0d81a1a7a1b58a35399318144e47209992bd96f1&smart=true&width=1400&height=933"
+    "title": "NFL : Josh Allen (12 touchdowns, 123,5 de note) propulse les Bills en tête du classement",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56MVBfaEpGdHdrUHc2bTQzZk5neG51bGY5NUJoemJ3MjBJR2U4SnVmMW55VS1xQ3VXSnNISXpiN3M5dU5ZQndneHFEWFdZM1E?oc=5",
+    "ts": 1798591620000,
+    "src": "懂球帝",
+    "img": ""
    }
   ]
  },
@@ -409,7 +409,7 @@
    {
     "id": 2026020626,
     "start": "2026-12-30T00:00:00Z",
-    "state": "FINAL",
+    "state": "OFF",
     "away": {
      "abbrev": "CBJ",
      "name": "Blue Jackets",
@@ -428,7 +428,7 @@
     ],
     "period": "REG",
     "link": "https://www.nhl.com/fr/gamecenter/2026020626",
-    "recap": ""
+    "recap": "https://www.nhl.com/video/cbj-at-mtl-recap-6410300580112"
    },
    {
     "id": 2026020615,
@@ -529,7 +529,7 @@
   ],
   "record": {
    "w": 20,
-   "l": 12,
+   "l": 13,
    "otl": 8,
    "pts": 48,
    "div": "Atlantic",
@@ -592,344 +592,343 @@
   ]
  },
  "nfl": {
-  "week": 16,
+  "week": 17,
   "games": [
    {
-    "start": "2026-12-25T01:15Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-01T01:15Z",
+    "state": "pre",
+    "detail": "12/31 - 8:15 PM EST",
     "away": {
-     "abbrev": "HOU",
-     "name": "Texans",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+     "abbrev": "BAL",
+     "name": "Ravens",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
     },
     "home": {
-     "abbrev": "PHI",
-     "name": "Eagles",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+     "abbrev": "CIN",
+     "name": "Bengals",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
     },
     "tv": [
      "Prime Video"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals"
    },
    {
-    "start": "2026-12-25T18:00Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "GB",
-     "name": "Packers",
-     "score": "19",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-    },
-    "home": {
-     "abbrev": "CHI",
-     "name": "Bears",
-     "score": "21",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-    },
-    "tv": [
-     "Netflix"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears"
-   },
-   {
-    "start": "2026-12-25T21:30Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "BUF",
-     "name": "Bills",
-     "score": "24",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-    },
-    "home": {
-     "abbrev": "DEN",
-     "name": "Broncos",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-    },
-    "tv": [
-     "Netflix"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos"
-   },
-   {
-    "start": "2026-12-26T01:15Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "LAR",
-     "name": "Rams",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
-    },
-    "home": {
-     "abbrev": "SEA",
-     "name": "Seahawks",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks"
-   },
-   {
-    "start": "2026-12-26T21:30Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "CIN",
-     "name": "Bengals",
-     "score": "41",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-    },
-    "home": {
-     "abbrev": "IND",
-     "name": "Colts",
-     "score": "23",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
-    },
-    "tv": [
-     "NFL Net"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts"
-   },
-   {
-    "start": "2026-12-27T01:00Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-02T21:30Z",
+    "state": "pre",
+    "detail": "1/2 - 4:30 PM EST",
     "away": {
      "abbrev": "WSH",
      "name": "Commanders",
-     "score": "17",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
     },
     "home": {
-     "abbrev": "MIN",
-     "name": "Vikings",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+     "abbrev": "JAX",
+     "name": "Jaguars",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
     },
     "tv": [
-     "NFL Net"
+     "NBC"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars"
    },
    {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T01:00Z",
+    "state": "pre",
+    "detail": "1/2 - 8:00 PM EST",
     "away": {
-     "abbrev": "TB",
-     "name": "Buccaneers",
-     "score": "26",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+     "abbrev": "KC",
+     "name": "Chiefs",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+    },
+    "home": {
+     "abbrev": "LAC",
+     "name": "Chargers",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+    },
+    "tv": [
+     "Peacock"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers"
+   },
+   {
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "away": {
+     "abbrev": "NO",
+     "name": "Saints",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
     },
     "home": {
      "abbrev": "ATL",
      "name": "Falcons",
-     "score": "9",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons"
+   },
+   {
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "away": {
+     "abbrev": "IND",
+     "name": "Colts",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+    },
+    "home": {
+     "abbrev": "CLE",
+     "name": "Browns",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns"
+   },
+   {
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "away": {
+     "abbrev": "NYG",
+     "name": "Giants",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+    },
+    "home": {
+     "abbrev": "DAL",
+     "name": "Cowboys",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys"
+   },
+   {
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "away": {
+     "abbrev": "PIT",
+     "name": "Steelers",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+    },
+    "home": {
+     "abbrev": "TEN",
+     "name": "Titans",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
     },
     "tv": [
      "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans"
    },
    {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
     "away": {
-     "abbrev": "LAC",
-     "name": "Chargers",
-     "score": "22",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+     "abbrev": "BUF",
+     "name": "Bills",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
     },
     "home": {
      "abbrev": "MIA",
      "name": "Dolphins",
-     "score": "20",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
     },
     "tv": [
-     "Fox"
+     "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins"
    },
    {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
     "away": {
-     "abbrev": "ARI",
-     "name": "Cardinals",
-     "score": "16",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
-    },
-    "home": {
-     "abbrev": "NO",
-     "name": "Saints",
-     "score": "41",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "NE",
-     "name": "Patriots",
+     "abbrev": "MIN",
+     "name": "Vikings",
      "score": "0",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
     },
     "home": {
      "abbrev": "NYJ",
      "name": "Jets",
-     "score": "34",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
     },
     "tv": [
      "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets"
    },
    {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
     "away": {
+     "abbrev": "LAR",
+     "name": "Rams",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+    },
+    "home": {
+     "abbrev": "TB",
+     "name": "Buccaneers",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers"
+   },
+   {
+    "start": "2027-01-03T18:00Z",
+    "state": "pre",
+    "detail": "1/3 - 1:00 PM EST",
+    "away": {
+     "abbrev": "SEA",
+     "name": "Seahawks",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+    },
+    "home": {
      "abbrev": "CAR",
      "name": "Panthers",
-     "score": "16",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
     },
-    "home": {
-     "abbrev": "PIT",
-     "name": "Steelers",
-     "score": "6",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
-    },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers"
-   },
-   {
-    "start": "2026-12-27T18:00Z",
-    "state": "post",
-    "detail": "Final/OT",
-    "away": {
-     "abbrev": "CLE",
-     "name": "Browns",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-    },
-    "home": {
-     "abbrev": "BAL",
-     "name": "Ravens",
-     "score": "23",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-    },
     "tv": [
      "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873167/seahawks-panthers"
    },
    {
-    "start": "2026-12-27T21:05Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T21:05Z",
+    "state": "pre",
+    "detail": "1/3 - 4:05 PM EST",
     "away": {
-     "abbrev": "TEN",
-     "name": "Titans",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-    },
-    "home": {
      "abbrev": "LV",
      "name": "Raiders",
-     "score": "16",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
     },
-    "tv": [
-     "Fox"
-    ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders"
-   },
-   {
-    "start": "2026-12-27T21:25Z",
-    "state": "post",
-    "detail": "Final",
-    "away": {
-     "abbrev": "SF",
-     "name": "49ers",
-     "score": "9",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-    },
     "home": {
-     "abbrev": "KC",
-     "name": "Chiefs",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+     "abbrev": "ARI",
+     "name": "Cardinals",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
     },
     "tv": [
      "CBS"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873168/raiders-cardinals"
    },
    {
-    "start": "2026-12-28T01:20Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-03T21:25Z",
+    "state": "pre",
+    "detail": "1/3 - 4:25 PM EST",
     "away": {
-     "abbrev": "JAX",
-     "name": "Jaguars",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+     "abbrev": "DET",
+     "name": "Lions",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
     },
     "home": {
-     "abbrev": "DAL",
-     "name": "Cowboys",
-     "score": "24",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+     "abbrev": "CHI",
+     "name": "Bears",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873169/lions-bears"
+   },
+   {
+    "start": "2027-01-03T21:25Z",
+    "state": "pre",
+    "detail": "1/3 - 4:25 PM EST",
+    "away": {
+     "abbrev": "PHI",
+     "name": "Eagles",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+    },
+    "home": {
+     "abbrev": "SF",
+     "name": "49ers",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+    },
+    "tv": [
+     "Fox"
+    ],
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers"
+   },
+   {
+    "start": "2027-01-04T01:20Z",
+    "state": "pre",
+    "detail": "1/3 - 8:20 PM EST",
+    "away": {
+     "abbrev": "DEN",
+     "name": "Broncos",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+    },
+    "home": {
+     "abbrev": "NE",
+     "name": "Patriots",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
     },
     "tv": [
      "NBC"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots"
    },
    {
-    "start": "2026-12-29T01:15Z",
-    "state": "post",
-    "detail": "Final",
+    "start": "2027-01-05T01:15Z",
+    "state": "pre",
+    "detail": "1/4 - 8:15 PM EST",
     "away": {
-     "abbrev": "NYG",
-     "name": "Giants",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+     "abbrev": "HOU",
+     "name": "Texans",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
     },
     "home": {
-     "abbrev": "DET",
-     "name": "Lions",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+     "abbrev": "GB",
+     "name": "Packers",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
     },
     "tv": [
-     "ESPN",
-     "ABC"
+     "ESPN"
     ],
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873171/texans-packers"
    }
   ]
  },
