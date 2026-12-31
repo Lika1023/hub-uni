@@ -2,19 +2,75 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
-   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
-   "desc": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
-   "ts": 1798739253000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-auto-canada-etats-unis-796.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Le monde célèbre l’arrivée de 2027",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
    "desc": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
-   "ts": 1798739196000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-japon-celebrations-nouvelle-annee.jpg"
+   "ts": 1798760085000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paris-nouvel-an-61571.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Accident mortel : le cri du cœur d’un témoin impuissant",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2567472/temoin-une-collision-frontale-il-lance-un-message-sensibilisation",
+   "desc": "L’accident qui a coûté la vie à deux personnes sur l’autoroute Laurentienne à Québec samedi dernier continue de faire réagir. Un témoin de l’événement, Steeve Morin, a raconté comment il a vécu cet événement tragique sur",
+   "ts": 1798758457000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/steeve-morin-accident-ceml.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Pas de pause des Fêtes pour les valoristes de Québec",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2567704/valoristes-ces-gens-qui-vivent-grace-a-consignaction",
+   "desc": "L’organisme Valoristes Québec, situé dans le quartier Saint-Roch à Québec, conjugue développement durable et inclusion sociale. Pour parler de cet OBNL et du travail des valoristes, Catherine Perron, la présidente du con",
+   "ts": 1798757618000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/catherine-perron-jacynthe-morin.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
+   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+   "desc": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
+   "ts": 1798756976000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-maison-blanche-96385.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Drame sur l’autoroute Laurentienne : un témoin milite pour des trousses d’urgence",
+   "link": "https://ici.radio-canada.ca/article/info/2310599/trousse-durgence-voiture-collision-laurentienne",
+   "desc": "Le 26&nbsp;décembre, Steeve Morin assistait, impuissant, à la mort d&#x27;un père de famille à la suite d&#x27;une collision.",
+   "ts": 1798753875000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steeve-morin-temoin.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
+   "link": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
+   "desc": "La trêve était entrée en vigueur mercredi pour l&#x27;arrivée de la nouvelle année.",
+   "ts": 1798750689000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Cyberattaques en santé : quand les données volées se retournent contre les patients",
+   "link": "https://ici.radio-canada.ca/article/info/2310685/donnees-medicales-piratees-arnaques-patients",
+   "desc": "Vos données de santé dérobées pourraient permettre à des escrocs de se faire passer pour votre médecin.",
+   "ts": 1798749896000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donnees-sante-informatique-vol-cybersecurite.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un skieur de 17 ans perd la vie au mont Adstock",
+   "link": "https://ici.radio-canada.ca/article/info/2310678/mont-adstock-accident-ski-fermeture",
+   "desc": "Pour permettre aux policiers d’enquêter, une partie des installations de la station de ski a été fermée.",
+   "ts": 1798748192000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mont-adstock-ski.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les grands disparus de 2026 à l'international",
+   "link": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
+   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittés en 2026.",
+   "ts": 1798744461000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg"
   },
   {
    "cat": "Grands titres",
@@ -135,14 +191,6 @@
    "desc": "Les États-Unis ont des «&nbsp;discussions extrêmement bonnes&nbsp;» avec Cuba, selon&nbsp;Trump.",
    "ts": 1798679908000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-miguel-diaz-canel-35516.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les grands disparus de 2026 à l'international",
-   "link": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
-   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittés en 2026.",
-   "ts": 1798677762000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg"
   },
   {
    "cat": "Québec",
@@ -271,54 +319,6 @@
    "desc": "Le drame est survenu lundi à Saint-Joachim-de-Shefford, en&nbsp;Estrie.",
    "ts": 1798657981000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicide-estrie-raphael-desrochers-maxime-tremblay.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Librairie Garneau : la plus vieille librairie au pays fondée en 1844",
-   "link": "https://ici.radio-canada.ca/videos/1-10845442/librairie-garneau-plus-vieille-librairie-au-pays-fondee-en-1844",
-   "desc": "Le 3 janvier 1997, la Librairie Garneau, considérée comme la plus vieille librairie au pays, fermait ses portes après plus de 150 ans d'histoire. Fondée en 1844 par les frères Joseph et Octave Crémazie, elle était bien p",
-   "ts": 1798648544000,
-   "img": "https://rcavstaticstreaming.akamaized.net/img/bbd9f20f-5272-495c-8ef0-f2457bfb0c85/HR/2026-12-30_10_38_54_ARCHIVESWEB_0000_01.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Cocaïne prescrite en Suisse : une option pour le Canada?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566511/entrevue",
-   "desc": "En Suisse, un projet pilote a été lancé pour explorer l’idée de prescrire de la cocaïne médicale aux consommateurs de crack. Pour explorer l’efficacité de cette potentielle mesure et son applicabilité au Canada, la Dre J",
-   "ts": 1798636087000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pipe-crack-cocaine-cristaux-fentanyl.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Est-ce que l’ONU a réellement un impact dans les conflits?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566502/est-ce-que-onu-joue-encore-un-role-important-en-2026",
-   "desc": "Alors que de nombreux conflits armés font toujours rage sur la planète en cette fin d’année 2026, le poids et le rôle de l’Organisation des Nations unies (ONU) est remis en question par plusieurs de ses pays membres. Pou",
-   "ts": 1798632471000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’année 2026 en photos à Québec",
-   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
-   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
-   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
-   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les six entrevues coups de cœur de Bruno Savard",
-   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
-   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
   }
  ]
 }
