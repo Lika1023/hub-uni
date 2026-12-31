@@ -2,9 +2,89 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+   "link": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
+   "desc": "Impôts, retraite, coût de l’épicerie et frais de garde&nbsp;: découvrez comment 2027 influera sur vos finances.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/changement-portefeuille-2027-finances-personnelles.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Télé, radio, web : célébrer le Nouvel An avec Radio-Canada",
+   "link": "https://ici.radio-canada.ca/article/info/2310143/programmation-reveillon-31-decembre-radio-canada",
+   "desc": "Du Bye bye à Infoman en passant par En direct du jour de l&#x27;An , voici les incontournables du 31&nbsp;décembre.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/soiree-du-31-bye-bye-infoman-en-direct-du-jour-de-l-an.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’année 2026 en mèmes, place au confort et à l’identité",
+   "link": "https://ici.radio-canada.ca/article/info/2310282/annee-2026-memes-kraft-dinner-patrice-roy",
+   "desc": "Du Kraft Dinner à la réaction de Patrice Roy à Tout l’or des hommes &nbsp;: voici les mèmes qui ont fait 2026.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patrice-roy-memes-2026-tout-lor-des-hommes-caq.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Sports : Ce qui n’aurait pas dû se produire en 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2307491/produire-2026-cocasse-annee",
+   "desc": "Jean-François Poirier passe en revue les bons et moins bons coups de la dernière année.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nazgul-chien-jeux-olympiques-milan-cortina.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le métier méconnu de thanadoula au Québec",
+   "link": "https://ici.radio-canada.ca/article/info/2310442/thanadoula-doula-fin-vie-mort-accompagnement",
+   "desc": "Le travail de doula de fin de vie (ou thanadoula) est en émergence au Québec, mais est peu connu.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-mourir-palliatifs.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Célébrer le Nouvel An au rythme des reels traditionnels et des pulsations électroniques",
+   "link": "https://ici.radio-canada.ca/article/info/2310519/nouvel-an-quebec-eletro-trad",
+   "desc": "Le festival Kaléidoscopes mise sur l’électro-trad pour souligner l’arrivée de&nbsp;2027 à Québec.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/festival-kaleidoscopes.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quelle est votre chanson la plus écoutée cette année?",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10845688/quelle-est-votre-chanson-plus-ecoutee-cette-annee",
+   "desc": "Quelle est votre chanson la plus écoutée cette année? Tanya Beaumont est allée à la rencontre des résidents et touristes du Vieux-Québec pour connaître leur coup de cœur musical.",
+   "ts": 1798707600000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/adisq-2026-angine-poitrine-rayonnement-international.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Trump envisage une nouvelle attaque contre l’Iran, selon des médias américains",
+   "link": "https://ici.radio-canada.ca/article/info/2310557/trump-envisage-nouvelle-attaque-iran-new-york-times-axios",
+   "desc": "Téhéran bloque toujours le détroit d’Ormuz, alors que les exerce un blocus contre les ports iraniens.",
+   "ts": 1798688781000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-rubio-hegseth-discours-cuba.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La Californie est frappée par une tempête hivernale et des inondations",
+   "link": "https://ici.radio-canada.ca/article/info/2310555/californie-est-tempete-hivernale-inondations",
+   "desc": "La Californie se prépare à de fortes pluies dans la nuit de jeudi à vendredi, jusqu’au soir du jour de l’An.",
+   "ts": 1798684256000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/californie-conditions-meteorologiques-86202.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Cuba ne va pas « s’agenouiller devant l’empire », martèle son président",
+   "link": "https://ici.radio-canada.ca/article/info/2310403/pourparlers-cuba-frappes",
+   "desc": "Les États-Unis ont des «&nbsp;discussions extrêmement bonnes&nbsp;» avec Cuba, selon&nbsp;Trump.",
+   "ts": 1798679908000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-miguel-diaz-canel-35516.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Les grands disparus de 2026 à l'international",
    "link": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
-   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittées en 2026.",
+   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittés en 2026.",
    "ts": 1798677762000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg"
   },
@@ -145,14 +225,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicide-estrie-raphael-desrochers-maxime-tremblay.png"
   },
   {
-   "cat": "Grands titres",
-   "title": "Cuba ne va pas « s’agenouiller devant l’empire », martèle son président",
-   "link": "https://ici.radio-canada.ca/article/info/2310403/pourparlers-cuba-frappes",
-   "desc": "Les États-Unis ont des «&nbsp;discussions extrêmement bonnes&nbsp;» avec Cuba, selon&nbsp;Trump.",
-   "ts": 1798649308000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-miguel-diaz-canel-35516.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Librairie Garneau : la plus vieille librairie au pays fondée en 1844",
    "link": "https://ici.radio-canada.ca/videos/1-10845442/librairie-garneau-plus-vieille-librairie-au-pays-fondee-en-1844",
@@ -202,6 +274,14 @@
   },
   {
    "cat": "Grands titres",
+   "title": "Ouvert ou fermé pour le jour de l’An?",
+   "link": "https://ici.radio-canada.ca/article/info/2309616/ouvert-ferme-jour-an-ottawa-gatineau-2026",
+   "desc": "La plupart des centres commerciaux et des commerces sont fermés le 1 er &nbsp;janvier.",
+   "ts": 1798627625000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ouvert-ferme-2.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "La rage de vaincre d’Hugo Hare, un an après avoir survécu à l’incendie de Crans-Montana",
    "link": "https://ici.radio-canada.ca/article/info/2309096/hugo-hare-incendie-crans-montana",
    "desc": "2026 a été l&#x27;année de la reconstruction, pour lui, après un incendie meurtrier.",
@@ -239,86 +319,6 @@
    "desc": "Radio-Canada vous propose huit jeunes athlètes canadiens sous le radar du grand public qui marqueront 2027.",
    "ts": 1798621200000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/olivia-smith-erin-brooks-victor-lai.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’année 2026 en photos à Québec",
-   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
-   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
-   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
-   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les six entrevues coups de cœur de Bruno Savard",
-   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
-   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une première tempête bien visible sur les routes de la région de Québec",
-   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
-   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
-   "ts": 1798589440000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
-   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
-   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
-   "ts": 1798589350000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
-   "link": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux",
-   "desc": "Le taux d’occupation des civières a atteint 132&nbsp;% dans la province mardi.",
-   "ts": 1798586598000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/urgence-chum-montreal-votre-retour-ohdio.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Quatre vins effervescents pour le Nouvel An",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
-   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
-   "ts": 1798585712000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Restauration : 4 femmes veulent changer le milieu",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566165/femmes-en-restauration-reclament-leur-place-a-table",
-   "desc": "Dans un nouveau texte paru dans Le Devoir , on peut lire le témoignage de la restauratrice Noémie Ducharme qui, avec Caroline Beaulieu, cheffe sommelière du restaurant Légende, a fondé la Tablée au féminin, un collectif ",
-   "ts": 1798582281000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/noemie-ducharme-ceml.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
-   "link": "https://ici.radio-canada.ca/article/info/2310298/chaudiere-appalaches-boites-lunch-itinerance",
-   "desc": "Une vingtaine de collègues de Santé Québec Chaudière-Appalaches ont préparé le tout bénévolement.",
-   "ts": 1798581907000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Frappes à Cuba : un retour de l’impérialisme des États-Unis en Amérique?",
-   "link": "https://ici.radio-canada.ca/article/info/2310185/cuba-doctrine-monroe-frappe-cuba",
-   "desc": "Selon des experts, Donald Trump vise le contrôle des Amériques, conformément à la doctrine Monroe.",
-   "ts": 1798581463000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-rubio-hegseth-discours-cuba.jpg"
   }
  ]
 }
