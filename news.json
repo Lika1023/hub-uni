@@ -2,6 +2,54 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Les grands disparus de 2026 à l'international",
+   "link": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
+   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittées en 2026.",
+   "ts": 1798677762000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Le coup d'envoi de la saison de ski de fond est donné au Parc du Mont-Saint-Anne",
+   "link": "https://ici.radio-canada.ca/videos/1-10845776/coup-envoi-saison-ski-fond-est-donne-au-parc-mont-saint-anne",
+   "desc": "Les amateurs de glisse ont pu profiter d'une partie des sentiers pour la première fois mercredi. L'ouverture du site marque aussi le début d'un nouveau chapitre avec l'arrivée de la SÉPAQ. Le reportage de William Gagnon.",
+   "ts": 1798675352000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ski-mont-sainte-anne-neige.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Harry Potter ensorcelle encore des millions de passionnés",
+   "link": "https://ici.radio-canada.ca/videos/1-10845774/harry-potter-ensorcelle-encore-millions-passionnes",
+   "desc": "La magie de Harry Potter est de retour à l’écran, cette fois sous forme de série. Et le lancement est spectaculaire : les premiers épisodes ont fracassé des records de visionnement. Corinne Krusa a rencontré l’une des pl",
+   "ts": 1798675144000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/harry-potter-quebec.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Début de la trêve entre l’Ukraine et la Russie après des frappes meurtrières",
+   "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
+   "desc": "Plus tôt dans la journée, la Russie et l’Ukraine ont chacune échangé 350&nbsp;prisonniers.",
+   "ts": 1798673727000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-98187.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Avez-vous suivi l’actualité en 2026? Faites notre quiz!",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10845084/avez-vous-suivi-actualite-en-2026-faites-notre-quiz",
+   "desc": "Avez-vous suivi l’actualité cette année? Répondez à 26&nbsp;questions pour les 26&nbsp;lettres de l’alphabet afin de tester votre mémoire des événements marquants de&nbsp;2026!",
+   "ts": 1798673557000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-info-actualite-recap-retrospective-2026.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un homme accusé du meurtre de l’infirmière du Royal Ottawa",
+   "link": "https://ici.radio-canada.ca/article/info/2310478/accusation-meurtre-hopital-royal-ottawa-infirmiere",
+   "desc": "L&#x27;accusé avait un rendez-vous dans cet établissement.",
+   "ts": 1798672952000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/royal-hopital-ottawa-police.jpeg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "L’ancien animateur de La semaine verte Yvon Leblanc est décédé",
    "link": "https://ici.radio-canada.ca/article/info/2310463/semaine-verte-yvon-leblanc-decede",
    "desc": "Il a tenu les rênes de l’émission de Radio-Canada pendant 24&nbsp;ans, de 1978 à 2002.",
@@ -28,7 +76,7 @@
    "cat": "Québec",
    "title": "Première opération de déneigement de l’hiver à Québec",
    "link": "https://ici.radio-canada.ca/article/info/2310527/operation-deneigement-ville-quebec",
-   "desc": "L’opération prévue est également la dernière de 2026.",
+   "desc": "L’opération prévue sera également la dernière de&nbsp;2026.",
    "ts": 1798669572000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/operation-deneigement-neige-hiver-ville-quebec.jpg"
   },
@@ -39,14 +87,6 @@
    "desc": "À quelques heures d’ En direct du jour de l’An , l’animatrice et productrice de l’émission, France Beaudoin, était sur les ondes de C’est encore mieux l’après-midi pour discuter de ses sensations et des défis de la prépa",
    "ts": 1798668732000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/rentree-tele-2025-france-beaudoin.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "La Russie et l’Ukraine échangent 350 prisonniers de guerre de chaque camp",
-   "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers",
-   "desc": "Il s&#x27;agit de la troisième et avant-dernière étape de l&#x27;échange de grande ampleur annoncé le mois dernier.",
-   "ts": 1798667201000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-russie-echange-prisonniers.jpg"
   },
   {
    "cat": "Grands titres",
@@ -226,14 +266,6 @@
   },
   {
    "cat": "Québec",
-   "title": "Avez-vous suivi l’actualité en 2026? Testez notre quiz!",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10845084/avez-vous-suivi-actualite-en-2026-testez-notre-quiz",
-   "desc": "Avez-vous suivi l’actualité cette année? Répondez à 26&nbsp;questions, pour les 26&nbsp;lettres de l’alphabet, afin de tester votre mémoire sur les événements marquants de&nbsp;2026!",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-info-actualite-recap-retrospective-2026.jpg"
-  },
-  {
-   "cat": "Québec",
    "title": "Une première tempête bien visible sur les routes de la région de Québec",
    "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
    "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
@@ -287,38 +319,6 @@
    "desc": "Selon des experts, Donald Trump vise le contrôle des Amériques, conformément à la doctrine Monroe.",
    "ts": 1798581463000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-rubio-hegseth-discours-cuba.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un mort et un blessé grave après une sortie de route à Saint-Apollinaire",
-   "link": "https://ici.radio-canada.ca/article/info/2310080/accident-route-saint-apollinaire",
-   "desc": "L&#x27;accident est survenu vers 4&nbsp;h&nbsp;30.",
-   "ts": 1798563718000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-bois-de-lail-sortie-de-route-saint-apollinaire-68111.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Skier à 86 ans : « Bouger, c’est vivre »",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2565735/a-86-ans-pierre-lortie-est-pret-pour-un-54e-marathon-en-ski-fond",
-   "desc": "Pierre Lortie, un Québécois de 86 ans qui fait du ski de fond depuis 55 ans, participera une fois de plus au Marathon canadien de ski, épreuve qu’il fait depuis 1973. Il était au micro de Guillaume Piedboeuf pour expliqu",
-   "ts": 1798553229000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/pierre-lortie-fondeur-ph.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Frappes à Cuba : une menace fabriquée « de toutes pièces »",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2565726/a-quoi-ressemble-vraiment-programme-drones-cubain",
-   "desc": "Le président américain Donald Trump a assuré que Cuba possédait de puissants drones et missiles pour justifier son attaque à La Havane. Afin de décortiquer l’ampleur de cette puissance, Rémi Landry, lieutenant-colonel à ",
-   "ts": 1798549735000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-60923.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Il rend le hockey financièrement accessible à des centaines de jeunes",
-   "link": "https://ici.radio-canada.ca/en-bref/1-10844736/il-rend-hockey-financierement-accessible-a-centaines-jeunes",
-   "desc": "L’Entraide Québec Chaudière-Appalaches s’occupe de plus de 1000 jeunes chaque année à Saint-Isidore. Visite dans la «caverne d’Ali Baba» de Jean-Guy Parent.",
-   "ts": 1798542325000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/entraide-sportive-qca-saint-isidore-hockey.jpg"
   }
  ]
 }
