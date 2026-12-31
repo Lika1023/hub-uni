@@ -2,19 +2,83 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
+   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+   "desc": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
+   "ts": 1798739253000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-auto-canada-etats-unis-796.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le monde célèbre l’arrivée de 2027",
+   "link": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
+   "desc": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
+   "ts": 1798739196000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-japon-celebrations-nouvelle-annee.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
+   "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
+   "desc": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
+   "ts": 1798733966000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La trêve du Nouvel An en vigueur entre l’Ukraine et la Russie",
+   "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
+   "desc": "Des frappes de drones russes ont tout de même tué un enfant à Kharjiv, selon les autorités locales.",
+   "ts": 1798729625000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-ukraine-noel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La hockeyeuse québécoise Marie-Philip Poulin accède à l’Ordre du Canada",
+   "link": "https://ici.radio-canada.ca/article/sports/2310597/marie-philip-poulin-accede-ordre-du-canada",
+   "desc": "Marie-Philip Poulin sera décorée de l&#x27;Ordre du Canada, la plus importante distinction honorifique du Canada.",
+   "ts": 1798727425000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quadriplégique en 2025, marathonienne en 2026",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2567189/a-18-ans-clara-breton-court-marathon-apres-avoir-ete-quadriplegique",
+   "desc": "Clara Breton, une jeune Beauceronne de 18 ans, a couru son premier marathon en octobre, un an après avoir guéri du syndrome de Guillain-Barré qui l’avait rendue quadriplégique. La jeune femme était au micro de Guillaume ",
+   "ts": 1798726098000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/clara-breton-etudiante-ph.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quand le Jour de l’an était plus populaire que Noël",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2567182/fetes-jour-an-ont-t-elles-change-au-fil-notre-histoire",
+   "desc": "Émissions de fin d’année, célébrations familiales et décompte jusqu’à minuit, les traditions du nouvel An semblent être très ancrées, mais selon Laurent Turcot, historien et professeur à l’Université du Québec à Trois-Ri",
+   "ts": 1798722482000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-celebrations-2027.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Au moins 28 personnes auraient péri dans une avalanche au Cachemire indien",
+   "link": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
+   "desc": "Certaines régions ont été ensevelies sous près de 4&nbsp;mètres de neige.",
+   "ts": 1798720843000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cachemire-indien-tempete-avalanche-catastrophe.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "L’Iran se dit « prêt » à toute éventuelle reprise de la guerre par les États-Unis",
+   "link": "https://ici.radio-canada.ca/article/info/2310557/trump-nouvelle-attaque-iran",
+   "desc": "Donald Trump envisage de lancer de nouveaux bombardements contre l&#x27;Iran, selon le New York Times et Axios.",
+   "ts": 1798720828000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-missiles-teheran.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
    "link": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
    "desc": "Impôts, retraite, coût de l’épicerie et frais de garde&nbsp;: découvrez comment 2027 influera sur vos finances.",
    "ts": 1798707600000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/changement-portefeuille-2027-finances-personnelles.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Télé, radio, web : célébrer le Nouvel An avec Radio-Canada",
-   "link": "https://ici.radio-canada.ca/article/info/2310143/programmation-reveillon-31-decembre-radio-canada",
-   "desc": "Du Bye bye à Infoman en passant par En direct du jour de l&#x27;An , voici les incontournables du 31&nbsp;décembre.",
-   "ts": 1798707600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/soiree-du-31-bye-bye-infoman-en-direct-du-jour-de-l-an.jpg"
   },
   {
    "cat": "Grands titres",
@@ -58,14 +122,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Trump envisage une nouvelle attaque contre l’Iran, selon des médias américains",
-   "link": "https://ici.radio-canada.ca/article/info/2310557/trump-envisage-nouvelle-attaque-iran-new-york-times-axios",
-   "desc": "Téhéran bloque toujours le détroit d’Ormuz, alors que les exerce un blocus contre les ports iraniens.",
-   "ts": 1798688781000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-rubio-hegseth-discours-cuba.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "La Californie est frappée par une tempête hivernale et des inondations",
    "link": "https://ici.radio-canada.ca/article/info/2310555/californie-est-tempete-hivernale-inondations",
    "desc": "La Californie se prépare à de fortes pluies dans la nuit de jeudi à vendredi, jusqu’au soir du jour de l’An.",
@@ -103,14 +159,6 @@
    "desc": "La magie de Harry Potter est de retour à l’écran, cette fois sous forme de série. Et le lancement est spectaculaire : les premiers épisodes ont fracassé des records de visionnement. Corinne Krusa a rencontré l’une des pl",
    "ts": 1798675144000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/harry-potter-quebec.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Début de la trêve entre l’Ukraine et la Russie après des frappes meurtrières",
-   "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
-   "desc": "Plus tôt dans la journée, la Russie et l’Ukraine ont chacune échangé 350&nbsp;prisonniers.",
-   "ts": 1798673727000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-98187.jpg"
   },
   {
    "cat": "Québec",
@@ -233,30 +281,6 @@
    "img": "https://rcavstaticstreaming.akamaized.net/img/bbd9f20f-5272-495c-8ef0-f2457bfb0c85/HR/2026-12-30_10_38_54_ARCHIVESWEB_0000_01.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Stellantis cède sa participation dans une usine américaine de batteries",
-   "link": "https://ici.radio-canada.ca/article/info/2310438/stellantis-samsung-sdi-usine-batteries-indiana",
-   "desc": "Samsung SDI doit acquérir les 49&nbsp;% de parts de StarPlus Energy qu&#x27;il ne détient pas encore.",
-   "ts": 1798645807000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/stellantis-windsor-usine-automobile-13111.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "La Turquie renonce aux systèmes russes de défense aérienne S-400",
-   "link": "https://ici.radio-canada.ca/article/info/2310415/turquie-renonce-systemes-russes-defense-aerienne",
-   "desc": "La Turquie a confirmé mercredi avoir renoncé au système de défense antimissile&nbsp;S-400 de fabrication russe.",
-   "ts": 1798642329000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/s-400-defense-antiaerienne-russe.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Le gardien de Santos, Diogenes, décédé après un accident de bateau",
-   "link": "https://ici.radio-canada.ca/article/sports/2310426/gardien-santos-diogenes-decede-apres-accident-bateau",
-   "desc": "Diogenes, gardien de but de Santos, est décédé à la suite d&#x27;un accident de bateau qui a fait quatre&nbsp;morts.",
-   "ts": 1798642172000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/diogenes-santos-deces.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Cocaïne prescrite en Suisse : une option pour le Canada?",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566511/entrevue",
@@ -273,52 +297,28 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Ouvert ou fermé pour le jour de l’An?",
-   "link": "https://ici.radio-canada.ca/article/info/2309616/ouvert-ferme-jour-an-ottawa-gatineau-2026",
-   "desc": "La plupart des centres commerciaux et des commerces sont fermés le 1 er &nbsp;janvier.",
-   "ts": 1798627625000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ouvert-ferme-2.jpg"
+   "cat": "Québec",
+   "title": "L’année 2026 en photos à Québec",
+   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
+   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "La rage de vaincre d’Hugo Hare, un an après avoir survécu à l’incendie de Crans-Montana",
-   "link": "https://ici.radio-canada.ca/article/info/2309096/hugo-hare-incendie-crans-montana",
-   "desc": "2026 a été l&#x27;année de la reconstruction, pour lui, après un incendie meurtrier.",
+   "cat": "Québec",
+   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
+   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
+   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
    "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hugo-hare-readaptation.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Dépendance au crack : les médecins devraient-ils pouvoir prescrire de la cocaïne?",
-   "link": "https://ici.radio-canada.ca/article/info/2309995/prescription-cocaine-suisse-traitement-dependance",
-   "desc": "Un projet pilote lancé en Suisse en novembre dernier suscite l&#x27;intérêt d&#x27;experts au Québec.",
+   "cat": "Québec",
+   "title": "Les six entrevues coups de cœur de Bruno Savard",
+   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
+   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
    "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fumer-crack-drogue-toronto.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "La fin d’une époque pour les bars de danseuses nues à Toronto?",
-   "link": "https://ici.radio-canada.ca/article/info/2308996/bars-danseuses-exotiques-fermetures-brass-rail",
-   "desc": "Alors que le Brass Rail ferme, des règles municipales empêchent les danseuses de prendre leur avenir en main.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/brass-rail-tavern-bar-danseuses-nues-toronto-27786.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’Église a-t-elle tenu ses promesses envers les Autochtones?",
-   "link": "https://ici.radio-canada.ca/article/autochtones/2309125/fonds-reconciliation-autochtones-eglise-catholique-pape",
-   "desc": "Le Fonds de réconciliation avec les Autochtones est en voie d&#x27;atteindre son objectif de récolter 30&nbsp;M$.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pape-francois-cimetiere-maskwacis-recueillement-tum.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les étoiles montantes du sport canadien à surveiller en 2027",
-   "link": "https://ici.radio-canada.ca/article/sports/2305100/athletes-canadiens-a-suivre-2027",
-   "desc": "Radio-Canada vous propose huit jeunes athlètes canadiens sous le radar du grand public qui marqueront 2027.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/olivia-smith-erin-brooks-victor-lai.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
   }
  ]
 }
