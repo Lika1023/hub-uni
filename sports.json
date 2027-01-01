@@ -1,7 +1,14 @@
 {
- "at": 1798760513160,
+ "at": 1798787271632,
  "news": {
   "hockey": [
+   {
+    "title": "Kent Hughes ciblé par plusieurs équipes pour un jeune défenseur du Canadien",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LWWhTRXlSTUsyTVhxUGUxX0tDUUZaZS0zaWdMOFgwemVGdkdKZFU4WEpCemMtbnhFMWg5NXFVYjh2ZVpwamdxaWhBclpOWFh5SnhmNnh1T3lEMkJuaGc?oc=5",
+    "ts": 1798772710000,
+    "src": "Marqueur.com",
+    "img": ""
+   },
    {
     "title": "Le CH conclut l’année en beauté",
     "link": "https://www.rds.ca/hockey/canadiens/article/le-ch-conclut-lannee-en-beaute/",
@@ -10,10 +17,59 @@
     "img": "https://www.rds.ca/resizer/v2/XAHJ225RYJDFLE7GCYRTXE64V4.jpg?auth=a47f58483c515a9f7f5fe1a24f21b1f394c5cb30d23f2db32798d7bc2c937f2f&smart=true&width=4200&height=2800"
    },
    {
-    "title": "Le Canadien finit 2026 en beauté en l’emportant face au Lightning",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JvUGRDU3lHNVNnLTJ1cnE5akUwOWtxOEZvT3NCY0lJeTFDb2RiVmdIZHhPdlRLVzJvNkZGcVRhZjBaY3dzT2ZSM2dGeTVwVm1MZ1BZbVVjb0loNjVJd2I4bmVYUDkxT3Voc1FhWElrUXNUWUFxWHJTUmJhVEltbWxUTW83cFBkeWVvdlRQOHJfMllzb0E?oc=5",
-    "ts": 1798758240000,
-    "src": "Le Devoir",
+    "title": "Les grands Canadiens disparus de 2026",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUV0RFNEeUtyWTV4U08ycHc2bTNXb2NUNzdETnUzaks5Q3FYRVowbUZwY3JtTzB3dldmWE9wSklqZUZNRUlJTWI3elR1eEFfSUxSNzEtcnBHanRzNDlSeWNPUGJYWGljSDNYQmY3Tzhpd0xGemZnb2IyQTMzV2ZzV0p4MWtJd3NyT202SVNfTEVVekFuRFdZbUtGVzlWUjB3YmtsSnlGdUFxZGM?oc=5",
+    "ts": 1798767864000,
+    "src": "Radio-Canada",
+    "img": ""
+   },
+   {
+    "title": "«On n'était pas sur les talons» -Martin St-Louis",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjZ6YnlSbzJUTFp2aldwcjM3RDVRZklDMkMwY1VZUmJZTnBpV2tud3BpWUZELXh3MDBnYndfaGJzT0loRUVleHRlMFI3Y3h6Ujh0dURKVWNQbGdhOGpTZ00wYVZZZGJnNkNLRndyMl9DNk5IZHBRd2Z3eUZwM1cwQmF5bkE4QQ?oc=5",
+    "ts": 1798767540000,
+    "src": "98.5 Montréal",
+    "img": ""
+   },
+   {
+    "title": "Martin St-Louis lance un message fort après la victoire du Canadien à Tampa",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jYW5XekZlbjlHNlBNNGpfUzJHdVk0N2dIbkxuak04eGhBSGJvdkhfckJpaGxFX1dFWTRmZmQwUndUOXpManQ4Q2dEQ2JzYWtrTDI5a3htZWtyR19LMUE?oc=5",
+    "ts": 1798767135000,
+    "src": "Marqueur.com",
+    "img": ""
+   },
+   {
+    "title": "Victoire de 4 à 1 | Une victoire «qui fait du bien» pour le Tricolore",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlJIWHRtbEx2NXp0dG9DYmRZazhaME5rNjdvM1NkaV9LRUZoVDN1YktLNWZfNEJ3Ym1tcUh4dGtRTy1VRkJPLXpFMENTbEttNGRSWk1iSkg0VEdua2kzdEVTRTZRNDNneUFQY2lZVWJkVkVUSkxIeWVPdmlPTlVrYTFGQTZDUGhr?oc=5",
+    "ts": 1798765620000,
+    "src": "98.5 Montréal",
+    "img": ""
+   },
+   {
+    "title": "Le Canadien a montré à Nikita Kucherov qu’il peut se débrouiller sans lui",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkJuU0s1MHpzS2dncV9PUzN0VUhXWmtHTVphQldEUGxkQmh4b1EzUXpYNlNkMXJvZEZCZXVQN2hRZFViRVdtY3FUbmstMzd2ck5iOFdHS004SHZ2T05hOUd6T0g5dnBER3hxbjdoOVFKQW5jYnN0cHF1a2cza2dQVUhhMGMzQ1BwSXZFOTFxV1lYa0RXeTdlTFp0ZFBmZjgwVVZXQUs4VUhOdw?oc=5",
+    "ts": 1798765239000,
+    "src": "DansLesCoulisses.com",
+    "img": ""
+   },
+   {
+    "title": "Le commentaire de Jérémie Rainville | Bilan de mi-saison : les forces et les défis du Tricolore",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc0k0U3hEN09iVG16VFpKdW1wa2N2SGpuamNmQUxQLVVJdFRvS2JSRTA4SEc3aWkzWTNkbkxJQTlOTVZudld5V3dxSWhSYkNTRFZybE4ybzBGSng0eEl1OGlnaUtzUTFXUGVxOEhrSHVEU1pDbzBxRFpHVjhpX3kxUE95VUNQWGg1WTBfQkc4QzAwWFE?oc=5",
+    "ts": 1798761600000,
+    "src": "98.5 Montréal",
+    "img": ""
+   },
+   {
+    "title": "Le hockey des Canadiens | Les honneurs individuels de la mi-saison dans la LNH",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0RwNUcyMDF1RG43NHVaSWdORkd6bEIyOVd2ZjNJbEdmVkJtdVU5UkloVkw4SWloRTlOb3o0YTNqNUVQMHFUdFhMb0FmSjhrS0dTM090bFlfamstUWJ4MlpRUGxabkptSVRadi1QV3BVTEFGeFRYQlU5WEUxUzByam9KN004Sm5rSW1rTGlqRQ?oc=5",
+    "ts": 1798761120000,
+    "src": "98.5 Montréal",
+    "img": ""
+   },
+   {
+    "title": "Canadiens 4 – Lightning 1",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0VyZDk1Vkk2amRvbHR3RjlrTDRMeUJxQjI0VVhBZFJ4OUloZHVOQmtoYUFBU0RqaDZ1OTJDSE5XeTNteVhPNjVkV1hYTHB1VDR0cTNjQmpKTE5QYlhsVGxySUJwQWFEdmtVcGpwaEdDVmdqR3RtRGFFNnRSanNFaW1vRmw?oc=5",
+    "ts": 1798760469000,
+    "src": "RDS",
     "img": ""
    },
    {
@@ -29,65 +85,58 @@
     "ts": 1798758102000,
     "src": "DansLesCoulisses.com",
     "img": ""
-   },
-   {
-    "title": "«On n'était pas sur les talons» -Martin St-Louis",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjZ6YnlSbzJUTFp2aldwcjM3RDVRZklDMkMwY1VZUmJZTnBpV2tud3BpWUZELXh3MDBnYndfaGJzT0loRUVleHRlMFI3Y3h6Ujh0dURKVWNQbGdhOGpTZ00wYVZZZGJnNkNLRndyMl9DNk5IZHBRd2Z3eUZwM1cwQmF5bkE4QQ?oc=5",
-    "ts": 1798757289000,
-    "src": "98.5 Montréal",
-    "img": ""
-   },
-   {
-    "title": "Victoire de 4 à 1 | Une victoire «qui fait du bien» pour le Tricolore",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlJIWHRtbEx2NXp0dG9DYmRZazhaME5rNjdvM1NkaV9LRUZoVDN1YktLNWZfNEJ3Ym1tcUh4dGtRTy1VRkJPLXpFMENTbEttNGRSWk1iSkg0VEdua2kzdEVTRTZRNDNneUFQY2lZVWJkVkVUSkxIeWVPdmlPTlVrYTFGQTZDUGhr?oc=5",
-    "ts": 1798756074000,
-    "src": "98.5 Montréal",
-    "img": ""
-   },
-   {
-    "title": "Le Canadien défait le Lightning et conclut l’année en beauté",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU9zXzZNTHpnTDNqRFRvbHJjQkNWUlU5YzY2YV9Sei1WMWY3TUdBN0NDOTJtZlpMYUJ4RmU0N2tobExEVlM1RndRVXR0RW5FMGNxOXNhQXQ5SWxOcUVYczZQUEFRXzlicTNDVFZ6dnZuZ1gySTR5V1oxU25ISDgzVUJYNHMtWGV4MkR5b201MjRWaW1ta1JqS2VR?oc=5",
-    "ts": 1798754410000,
-    "src": "Radio-Canada",
-    "img": ""
-   },
-   {
-    "title": "Canadiens / Lightning – 31 décembre 2026 | Le match en chiffres",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVRYXzNFUnpNNGxsVmZIWW13VWxQNjZwTEhoQS13b1c3UDRqOUJmX3Jiblpmc21UcGQxZWVjRURvVjRzcmdIVjl2dEFaYjJSRmgzT2NlU2FFQ2RibGdUQUtSZjdhQWM0WDlzQTdxOU1sM0xzOExfS1dMTE43QVFvd3VIYmx6MEFxRTZTLW13aUFHUjY2dnJoZmNPb0ZWeFVhblpWSkVWVUFjZ1R5YVJna0Vn?oc=5",
-    "ts": 1798754002000,
-    "src": "TSLH",
-    "img": ""
-   },
-   {
-    "title": "Énorme victoire de quatre points pour le CH à Tampa Bay",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHVWOEYtajhnWG5Yb1ljeG8yRmRlSW54RDZIYzg1RXpaSldJRGhMbklJdGxYTTlIZGY0azVFZHpwYjY2YlRGQ0NLQ0h2Nkd2czFualZ6ZEk1U09EX19WQUpnM0t6ZldWVWw2bG5uemFjWlZrYXFDZHk4eDNNYlctXzV2dS11QVpid05QQlNoTHdxZXc?oc=5",
-    "ts": 1798753408000,
-    "src": "DansLesCoulisses.com",
-    "img": ""
-   },
-   {
-    "title": "Dubé s’entend avec le Rocket pour le reste de la saison",
-    "link": "https://www.rds.ca/hockey/canadiens/article/dube-sentend-avec-le-rocket-pour-le-reste-de-la-saison/",
-    "ts": 1798752993000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/PJU74IRXGPYMSUY6CP3HQUQYPU.jpg?auth=0305954d5014fd2a1babaed3056f735f8dcbf0b08c16c9384741fb83d41e36f1&smart=true&width=1288&height=723"
-   },
-   {
-    "title": "Le hockey des Canadiens | Les honneurs individuels de la mi-saison dans la LNH",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0RwNUcyMDF1RG43NHVaSWdORkd6bEIyOVd2ZjNJbEdmVkJtdVU5UkloVkw4SWloRTlOb3o0YTNqNUVQMHFUdFhMb0FmSjhrS0dTM090bFlfamstUWJ4MlpRUGxabkptSVRadi1QV3BVTEFGeFRYQlU5WEUxUzByam9KN004Sm5rSW1rTGlqRQ?oc=5",
-    "ts": 1798752332000,
-    "src": "98.5 Montréal",
-    "img": ""
-   },
-   {
-    "title": "Le commentaire de Jérémie Rainville | Bilan de mi-saison : les forces et les défis du Tricolore",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc0k0U3hEN09iVG16VFpKdW1wa2N2SGpuamNmQUxQLVVJdFRvS2JSRTA4SEc3aWkzWTNkbkxJQTlOTVZudld5V3dxSWhSYkNTRFZybE4ybzBGSng0eEl1OGlnaUtzUTFXUGVxOEhrSHVEU1pDbzBxRFpHVjhpX3kxUE95VUNQWGg1WTBfQkc4QzAwWFE?oc=5",
-    "ts": 1798752332000,
-    "src": "98.5 Montréal",
-    "img": ""
    }
   ],
   "f1": [
+   {
+    "title": "La saison 2027 de Formule 1 comportera 24 courses et 10 sprints.",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xd2RQNjBOREk1UXl1VFFrSmR2NWlnYURYdnFNdXgzR0NLQzJBM0ZlOC1WMzk0Nzg0WlNtVzNGM2xLeUVRenNXaUk4VURWbHpMVnpWaEx3YmNnbGVpZDZ5SERJa2Z0NnFMZlFtZzIxVVF1Q1ZvekRV?oc=5",
+    "ts": 1798786023000,
+    "src": "Vietnam.vn",
+    "img": ""
+   },
+   {
+    "title": "Les 10 événements marquants de 2027 : et si Red Bull redevenait la meilleure écurie de Formule 1 ?",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSTdXTWdFWXY4U1REZDVZYW45VDNKWGp1eUwwWHR3WTlYTFVCU2RscGNEcXAyOVAyb2RiSTJxejFMWmxTcFNmdFg1OWNUX3FpWW56Tjc5VXBuSEQ2Z1FlMHlrcWhCS01BMXltckZCQjVCa0tYNjRTZnZ1X0dIMlhXaG0zY0hxZ2FpdGdLUkpBbDlxTjhXT1FrTkdBaDlySHdJaFlKLUN3TjFOQ0NwVmNVWElLTFFrcjJGa3NTNUdhNEdmalNhREtaMGdBMm9PNUFYMU9MM19vb1VrZXc5a1Z3?oc=5",
+    "ts": 1798785300000,
+    "src": "L'Équipe",
+    "img": ""
+   },
+   {
+    "title": "Lance Stroll égale un triste record de l'histoire de la Formule 1 après une saison cauchemardesque",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3l2MFFyS0lhTUZ5YTZ2ZnpFejBRNW5ZWEhTa29ReGk3aVM0ZmE1bVJRVmZDWnpmczNnUWVOTWRkUi1yX0FyUEU1V2N4ZndlV244Z1NWYVZ6WThPbmxvSkhYdHJ4bU5jR0dmX1dlZXlFVjUyUGQ5dGF0QWFIWk1ody1NYldoZF9GNkZwdERvTXJFVXNBTGRCNVRUSzRkdjRqTy0zb1ZnZXV1bE9zX0NYbEYyVXN0R01jbHdaZGItMi1lVi1tZ1lmN1puaw?oc=5",
+    "ts": 1798784880000,
+    "src": "f1i.autojournal.fr",
+    "img": ""
+   },
+   {
+    "title": "Pour Brundle, Hamilton a été un « one-man show » chez Ferrari, faute d'équipe à lui",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkRQQ084ZTNQUnNnWDQ1SlRINE1zdjZXbExyWm1lek5MWjc0SGtncmR0elBqWGlFcFZyNExLRWppM1A5VlV2bEVCX0RpdXBLeng2cnZSd0xfUTdKclFlSFNteFdfbjJoRkUwc2xNbURGRkRKS2J1QWdydnk0b2RXUk5nak0wbi1kRG9laWxCMU1SbC1ISkItYXo5QmE0eHViYmI3b2d2YmdYZXU4eFE?oc=5",
+    "ts": 1798784700000,
+    "src": "Formule 1 FR",
+    "img": ""
+   },
+   {
+    "title": "Comment le Nürburgring a sauvé la carrière de Verstappen en F1",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUEJKNG5nQXlibkc4Z3prNWlsLTZST05tY1ZDcThsNW9uSDZ6dVhFNnlFZC1aRGNrUDIwNXNJMW9tNHZWY0g0SVdRU0tTeEF1SW12T0FObXl4dzkzdXNQZzNFQ2dOaUtSeWpMcGd6dDdZQm1sX2pERmpWTHZHSmRGbWdxQXhLcFpZUDdoTGt5a0Fmd2pUanNyWVhJdjI2NGl0Q3RiOTVsbWlacndIRkE5OUpzRUFCYTBFSTJYVTJjZGU?oc=5",
+    "ts": 1798783800000,
+    "src": "Nextgen-Auto.com",
+    "img": ""
+   },
+   {
+    "title": "F1 – Quand les bolides font tourner la machine à milliards !",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaV9fa2xRS29kUjBYNmUxczhGaEtHQjJ4NjMwbTgzclNydklVVmszc0pMekNpMFdRRUNQSzJQc0lCaXVJdWZ6bC1nOFpPVDFqdXFtcEVmYzVRUGhqMnlFSDVRdUc5QXBCSF9jODE5Tzh4cTJUb3hxZk5TYlBzSjNTUDVva3o5RnlOMURfTw?oc=5",
+    "ts": 1798765200000,
+    "src": "Paddock GP",
+    "img": ""
+   },
+   {
+    "title": "Essais libres 3",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGI0X3lxTnVBdTktdlBNUmZmLTNIcjVSQzNNeTlKSkFHVk9jM2tnSXVURS1OYTJSUVJGUXIxck1aVkZlY2J6NmhNUU5QdXYtdEoxUE1Ga3dSYk9GWlhLV0ZSeG8ybk5YWmQ0Rm5yUlplZDBmWmRUR2IwWVZPcDg4UXJhT24?oc=5",
+    "ts": 1798751827000,
+    "src": "CANAL+",
+    "img": ""
+   },
    {
     "title": "Bilan 2026 d'Aston Martin : avec Honda, le grand bond en avant a viré au cauchemar",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUVRUmhiMEJON3VQeDlpYnN2bEhEMDNzSS1vY1NndkQ4aGt3YVA1OWsyUDFHTlBjUzlPVUYzMXdhYXd5SVc4VDdBSUxLMXJ4YWsyeFlSOVdna1dPdVVzNEJ1NEFSQU9CM2tCakJwN1lvM2ZXMXM0WTNUbmxKLWxRTEx1cTEya3ZlQ2dKZUFXMnZqWVVsd0xUMm11aHBPcms0bk1nN19MQXNNMl9GTzF0Rg?oc=5",
@@ -106,7 +155,7 @@
     "title": "Salaires des pilotes de F1 : Ben Sulayem suggère une limite et s'attend à être « détesté »",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1J2ekZZTWdDRkdNM0tQci1PZFlJV2Q1bVNmcEE3U2dOOGRGTTB5RGhvNjgyX2ZEOXJkYWc5MmNtR2Z2b0N3TDFDQXBEYkZ3aExDUFQ2NzhtbXlpMFFBT0lBVDlaOFBhT3ZUYklRd1czMTFOdk0tTjRZWHhvaDhSd0xVdFhUaU0tNjhnWXJ1Q1lSN3ZoRHZEOGFtMWlWNm9CaWpOWGRldDlMSHBoQmRnb1Jn?oc=5",
     "ts": 1798745700000,
-    "src": "www.formule1fr.com",
+    "src": "Formule 1 FR",
     "img": ""
    },
    {
@@ -117,63 +166,28 @@
     "img": ""
    },
    {
-    "title": "F1 Academy : la championne Palmowski choisit ses temps forts de 2026",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcU84c2t1RWdNQVJVakpfY1JEVUpRQUVZQ0xBV2w2Q1ZYWmdfZ3pVS1dMWEdId3c5RWhVWC1jaGVQTERjdXExdjhKaHBSTkVNcjF4REhFY0tRTjc1QmVwT3FhcUZDemZvSmtpZldHSml4amlmZWlvUWM5VDJQQ255SGM4LVlOTHhYdE5odHZRa2x4dHdYaWtscVNQWGtLT3c?oc=5",
-    "ts": 1798740001000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "Verstappen refuse à Red Bull le rôle de favori pour 2027 : la RB22 était « née malade »",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2VudFd6U1YwbUtDdkVMLXExWXdtdzQ0aTF6OHNqeUhLUFU1UVFIamZwUG82MHU2cnhvU0FaODNRVkw3REJESEx6TkVfYi1Bb1A4enVoWFlXNS1vaF9iSW96bGJJenRIWEpEaGZjN1ZNNnZHSVhQRWJzSkVXRWlsamRjSnJsbUxxcFplSmQwUlJMUzQzQ1BRZGtRZldMbW9HQzlzV1pmR2tYQi1DQzVsRFNB?oc=5",
-    "ts": 1798739700000,
-    "src": "Formule 1 FR",
-    "img": ""
-   },
-   {
-    "title": "Mohammed Ben Sulayem : « chez certains pilotes, on parle de plus de 110 millions de dollars »",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fb2JXMzB1c3Z5bHNiTUR0RmRYc1F3cFMyWDVBOVNHa2pmM1RRNjhLRWZUMjROQzNPVnlpVlBVWjBUeWE0RFp2QWxrUDhONnM?oc=5",
-    "ts": 1798738380000,
-    "src": "懂球帝",
-    "img": ""
-   },
-   {
-    "title": "Moteur : Ferrari aurait débauché le spécialiste Musu chez Mercedes",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3U3MXZCYktPZERkVzFET2QwZ2ZTR3F5SEZXY2QtS3ptSVQ0NldQRTRyMmhJNEZqbG4xWjVwOWIxRVRFR1IwZThMVmcwd2pHVmpjYjhibTRxakpiWkxtWC1GbGNjOHprZkg0VFRfaDFvc0NEOVE4RkljaDhUSy1HMTUxM0JabE8wRUs2bGUwNUFnNmNnYUpSQng5c18?oc=5",
-    "ts": 1798738201000,
-    "src": "Formula Live Pulse",
-    "img": ""
-   },
-   {
-    "title": "Bilan de la saison F1 2026 - Kimi Antonelli : l’Italie tient son messie",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSW5XRmd0WGVjSUtLUnlCWUE5RHNwc1pZNzZJZDRVc2taVUE3MGd3a0FFX3ktMG5Ua1gxOV81azBWbVlGZkVKV1BmeExEUkUxbk05UGpvUXFxNTlxdkEtdVBtUE9wcHZuUlhyR3FVaFJQY1JCTDVucW5uVDdCR19taEtZcFRtZnNxN3FoMy10V05MTHFJSjZXV2c2QWh4R3lUbnVPN0dGUENhaGlmbjB4elZMLXpZQTBFSmdOa1NXWVZRQXVhQ3ow?oc=5",
-    "ts": 1798737300000,
-    "src": "Nextgen-Auto.com",
-    "img": ""
-   },
-   {
-    "title": "Alonso et Bartra : deux trajectoires familiales entre Monaco et l'Espagne",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGVjg4Y29OQzJZVl9GRnNxUnlmR2FuY0lKcVkzVjA1MU5MaUMzTEFOMUQwRlU1cHdSZU15UTdPMFlteVRVMThPWjh0b0JnblFmcTFSMnJwZnJGeVRmZUpCTDgwRkJRSy1aYmJkQ2ZB?oc=5",
-    "ts": 1798736800000,
+    "title": "LEGO annonce un nouveau set F1 : Soufflerie Audi et voiture de course",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ORlVsSW00Ry1MQ0xhNFVZTXZsZ2hNRWM4OTcwYXVaaF9XOGJ2N1k4QmE2Y2xLYXhVRXU1V2tIV0ZzMmx5OGxsTHAyQUI4WFlKTmx4N0pkMWF2cGxPYVpjVU5lMHdDXzhSWHdXcA?oc=5",
+    "ts": 1798740159000,
     "src": "rdcsport.cd",
-    "img": ""
-   },
-   {
-    "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 1er : Kimi Antonelli",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTJxOG5VQ2FhQ1dreXVBeHJLZlNObkY2QWpqTDJCT19HMVZoU0tCOUI5ek9oOUhZQUNCallxbHlwVDFIcmRJcFI1V0p2OVFRQVc1VWo4d0tvVEdPSjFoa0RWcEU5WWZmY2NTcWUtNnE4MTFELTQxcXZROWkzZ2VOLTBmNWpNZFNMY1kwWnhLa25mRmV0X3ItS3phRk1SaV9HS3ZDVzNMQ0E1TG5hQzNfLWxDSVZoRVRnLTBxdFNVRFk?oc=5",
-    "ts": 1798736460000,
-    "src": "AutoHebdo",
-    "img": ""
-   },
-   {
-    "title": "Le porte-bonheur d'Isack Hadjar, une chaîne en or qu'il a depuis ses 5 ans",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamRvSnZRSm45SWVCcU54Sl94bUtvZW01dF9ZNURiREpQQmtRY3M3dGh5eEMxWmNicVFwTW5wYUJUdnh4dkd1ZmdCMnI0aWV0UGdEeG1kcUFOcTR3WHYzVlYtNVQzWWZRWXFzaFhyZmVXR2FZaVlLQVI3T2NWLTVBSEg5c29HaElsMXRrUTN3aVp5SDdmTEQwc2w0dDJUZTFpQTA4UXE0S0g?oc=5",
-    "ts": 1798736401000,
-    "src": "Formula Live Pulse",
     "img": ""
    }
   ],
   "football": [
+   {
+    "title": "Les Bengals sont les rois du Nord et retrouvent les éliminatoires",
+    "link": "https://www.rds.ca/football/nfl/article/les-bengals-evitent-le-pire-face-et-participeront-aux-eliminatoires/",
+    "ts": 1798793204000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/5ZVHMX3FKBGUBJZI5OJXSK2QWM.jpg?auth=ebd393759b034386b0315f9699482da23eb11c90a375447e5ef9d97c58a55af1&smart=true&width=7483&height=4988"
+   },
+   {
+    "title": "Christian McCaffrey serait absent face aux Eagles",
+    "link": "https://www.rds.ca/football/nfl/article/christian-mccaffrey-serait-absent-face-aux-eagles/",
+    "ts": 1798776727000,
+    "src": "rds.ca",
+    "img": "https://www.rds.ca/resizer/v2/34PJJUBCPLUKHD6ECQE4D2YRSQ.jpg?auth=d74dc9871e13ffb742e16b23cd7abeca918fdf6f404f275301cc57a4fee3e1ef&smart=true&width=1400&height=933"
+   },
    {
     "title": "La saga James Pearce prend fin à Atlanta",
     "link": "https://www.rds.ca/football/nfl/article/la-saga-james-pearce-prend-fin-a-atlanta/",
@@ -210,7 +224,7 @@
     "img": "https://www.rds.ca/resizer/v2/LTDZF6EGFFFMZEDYBGPSMLFGN4.jpg?auth=9bc7a540ba1fa7c8f3915b3702a9c23288fac41fee7fdf3a3b9174adf74450eb&smart=true&width=1255&height=706"
    },
    {
-    "title": "RDS2 à 20 h : Un titre de division à la portée des Bengals",
+    "title": "Un titre de division à la portée des Bengals",
     "link": "https://www.rds.ca/football/nfl/article/un-titre-de-section-en-jeu-pour-les-bengals-a-la-veille-du-jour-de-lan/",
     "ts": 1798678140000,
     "src": "rds.ca",
@@ -243,20 +257,6 @@
     "ts": 1798651833000,
     "src": "rds.ca",
     "img": "https://www.rds.ca/resizer/v2/LMMYER43KVHNVDKMHC534VOOHA.png?auth=25a2ed5521fe042d2a6a6b2a22c579917b19874b577a74d041b1a5ae1d640e8b&smart=true&width=1920&height=1080"
-   },
-   {
-    "title": "Goodell salue les Dolphins et les Chargers malgré les enjeux pour le 1er choix",
-    "link": "https://www.rds.ca/football/nfl/article/goodell-salue-le-jeu-des-dolphins-et-les-chargers-malgre-les-enjeux-pour-le-1er-choix/",
-    "ts": 1798605771000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/FTMDMLZ6VBFIDDRHWZS6RTS6QI.jpg?auth=da6c9417db9a46cc5c505d235be96343525ad1224d275254bb5350de5bec1f7a&smart=true&width=1024&height=683"
-   },
-   {
-    "title": "Jerry Jones laisse entrevoir des changements; Mike Tomlin candidat?",
-    "link": "https://www.rds.ca/football/nfl/article/jerry-jones-assure-quil-y-aura-des-changements-chez-les-cowboys-en-2027/",
-    "ts": 1798492417000,
-    "src": "rds.ca",
-    "img": "https://www.rds.ca/resizer/v2/MR4NJ4E3MTUXLPQ7D2NS6BALVU.jpg?auth=5c0677af8d8608f921a39d9b4054f806066ee4c87e359740c6ea8463953da523&smart=true&width=1400&height=933"
    }
   ]
  },
@@ -536,78 +536,24 @@
    "rank": 3
   }
  },
- "f1": {
-  "last": {
-   "name": "Abu Dhabi Grand Prix",
-   "date": "2026-12-06",
-   "podium": [
-    {
-     "pos": "1",
-     "driver": "Max Verstappen",
-     "team": "Red Bull"
-    },
-    {
-     "pos": "2",
-     "driver": "Oscar Piastri",
-     "team": "McLaren"
-    },
-    {
-     "pos": "3",
-     "driver": "Andrea Kimi Antonelli",
-     "team": "Mercedes"
-    }
-   ]
-  },
-  "standings": [
-   {
-    "pos": "1",
-    "driver": "Andrea Kimi Antonelli",
-    "pts": "442",
-    "team": "Mercedes"
-   },
-   {
-    "pos": "2",
-    "driver": "Max Verstappen",
-    "pts": "341",
-    "team": "Red Bull"
-   },
-   {
-    "pos": "3",
-    "driver": "George Russell",
-    "pts": "294",
-    "team": "Mercedes"
-   },
-   {
-    "pos": "4",
-    "driver": "Lando Norris",
-    "pts": "284",
-    "team": "McLaren"
-   },
-   {
-    "pos": "5",
-    "driver": "Lewis Hamilton",
-    "pts": "283",
-    "team": "Ferrari"
-   }
-  ]
- },
+ "f1": {},
  "nfl": {
   "week": 17,
   "games": [
    {
     "start": "2027-01-01T01:15Z",
-    "state": "pre",
-    "detail": "12/31 - 8:15 PM EST",
+    "state": "post",
+    "detail": "Final/OT",
     "away": {
      "abbrev": "BAL",
      "name": "Ravens",
-     "score": "0",
+     "score": "30",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
     },
     "home": {
      "abbrev": "CIN",
      "name": "Bengals",
-     "score": "0",
+     "score": "37",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
     },
     "tv": [
@@ -932,5 +878,7 @@
    }
   ]
  },
- "log": []
+ "log": [
+  "https://api.jolpi.ca/ergast/f1/current/last/results.json : HTTP Error 404: Not Found"
+ ]
 }

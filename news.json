@@ -2,11 +2,51 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Le monde célèbre l’arrivée de 2027",
-   "link": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
-   "desc": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
-   "ts": 1798760085000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paris-nouvel-an-61571.jpg"
+   "title": "Le monde accueille 2027 dans une ambiance de fête et d’espoir",
+   "link": "https://ici.radio-canada.ca/article/info/2310769/monde-accueille-nouvelle-annee-2027",
+   "desc": "Les foules ont accueilli l’année 2027 avec une ambiance de fête et l’espoir d’une année plus paisible.",
+   "ts": 1798784122000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/new-york-nouvel-an-26522.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
+   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+   "desc": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
+   "ts": 1798778953000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-tariffs.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »",
+   "link": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent",
+   "desc": "Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée.",
+   "ts": 1798773234000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-donald-melania-iran-nouvel-an.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Trump exhume une loi anticommuniste de la Guerre froide après sa frappe à Cuba",
+   "link": "https://ici.radio-canada.ca/article/info/2310736/trump-exhume-loi-anticommuniste-guerre-froide-frappe-cuba",
+   "desc": "Le président américain a demandé à son secrétaire à la Justice d&#x27;appliquer cette&nbsp;loi.",
+   "ts": 1798771633000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-20592.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les grands disparus canadiens de 2026",
+   "link": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
+   "desc": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
+   "ts": 1798770847000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
+   "link": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
+   "desc": "La trêve était entrée en vigueur mercredi pour l&#x27;arrivée de la nouvelle année.",
+   "ts": 1798763741000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg"
   },
   {
    "cat": "Québec",
@@ -17,6 +57,14 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/steeve-morin-accident-ceml.jpg"
   },
   {
+   "cat": "Grands titres",
+   "title": "Les prix du pétrole ont bondi de plus de 40 % en 2026",
+   "link": "https://ici.radio-canada.ca/article/info/2310718/prix-petrole-plus-40-pour-cent-2026",
+   "desc": "La mise à contribution des stocks stratégiques de pétrole, entre autres, a permis au marché mondial de tenir.",
+   "ts": 1798757954000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/augmentation-prix-petrole-guerre-etats-unis-iran-detroit-ormuz--72957.jpg"
+  },
+  {
    "cat": "Québec",
    "title": "Pas de pause des Fêtes pour les valoristes de Québec",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2567704/valoristes-ces-gens-qui-vivent-grace-a-consignaction",
@@ -25,28 +73,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/catherine-perron-jacynthe-morin.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
-   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
-   "desc": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
-   "ts": 1798756976000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-maison-blanche-96385.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Drame sur l’autoroute Laurentienne : un témoin milite pour des trousses d’urgence",
    "link": "https://ici.radio-canada.ca/article/info/2310599/trousse-durgence-voiture-collision-laurentienne",
    "desc": "Le 26&nbsp;décembre, Steeve Morin assistait, impuissant, à la mort d&#x27;un père de famille à la suite d&#x27;une collision.",
    "ts": 1798753875000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steeve-morin-temoin.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
-   "link": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
-   "desc": "La trêve était entrée en vigueur mercredi pour l&#x27;arrivée de la nouvelle année.",
-   "ts": 1798750689000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg"
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-de-soins.png"
   },
   {
    "cat": "Grands titres",
@@ -66,14 +98,6 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Les grands disparus de 2026 à l'international",
-   "link": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
-   "desc": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittés en 2026.",
-   "ts": 1798744461000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
    "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
    "desc": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
@@ -81,15 +105,7 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "La trêve du Nouvel An en vigueur entre l’Ukraine et la Russie",
-   "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
-   "desc": "Des frappes de drones russes ont tout de même tué un enfant à Kharjiv, selon les autorités locales.",
-   "ts": 1798729625000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-ukraine-noel.jpg"
-  },
-  {
-   "cat": "Grands titres",
+   "cat": "Québec",
    "title": "La hockeyeuse québécoise Marie-Philip Poulin accède à l’Ordre du Canada",
    "link": "https://ici.radio-canada.ca/article/sports/2310597/marie-philip-poulin-accede-ordre-du-canada",
    "desc": "Marie-Philip Poulin sera décorée de l&#x27;Ordre du Canada, la plus importante distinction honorifique du Canada.",
@@ -137,22 +153,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/changement-portefeuille-2027-finances-personnelles.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "L’année 2026 en mèmes, place au confort et à l’identité",
-   "link": "https://ici.radio-canada.ca/article/info/2310282/annee-2026-memes-kraft-dinner-patrice-roy",
-   "desc": "Du Kraft Dinner à la réaction de Patrice Roy à Tout l’or des hommes &nbsp;: voici les mèmes qui ont fait 2026.",
-   "ts": 1798707600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patrice-roy-memes-2026-tout-lor-des-hommes-caq.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Sports : Ce qui n’aurait pas dû se produire en 2026",
-   "link": "https://ici.radio-canada.ca/article/info/2307491/produire-2026-cocasse-annee",
-   "desc": "Jean-François Poirier passe en revue les bons et moins bons coups de la dernière année.",
-   "ts": 1798707600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nazgul-chien-jeux-olympiques-milan-cortina.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Le métier méconnu de thanadoula au Québec",
    "link": "https://ici.radio-canada.ca/article/info/2310442/thanadoula-doula-fin-vie-mort-accompagnement",
@@ -175,22 +175,6 @@
    "desc": "Quelle est votre chanson la plus écoutée cette année? Tanya Beaumont est allée à la rencontre des résidents et touristes du Vieux-Québec pour connaître leur coup de cœur musical.",
    "ts": 1798707600000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/adisq-2026-angine-poitrine-rayonnement-international.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "La Californie est frappée par une tempête hivernale et des inondations",
-   "link": "https://ici.radio-canada.ca/article/info/2310555/californie-est-tempete-hivernale-inondations",
-   "desc": "La Californie se prépare à de fortes pluies dans la nuit de jeudi à vendredi, jusqu’au soir du jour de l’An.",
-   "ts": 1798684256000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/californie-conditions-meteorologiques-86202.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Cuba ne va pas « s’agenouiller devant l’empire », martèle son président",
-   "link": "https://ici.radio-canada.ca/article/info/2310403/pourparlers-cuba-frappes",
-   "desc": "Les États-Unis ont des «&nbsp;discussions extrêmement bonnes&nbsp;» avec Cuba, selon&nbsp;Trump.",
-   "ts": 1798679908000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-miguel-diaz-canel-35516.jpg"
   },
   {
    "cat": "Québec",
@@ -217,30 +201,6 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-info-actualite-recap-retrospective-2026.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Un homme accusé du meurtre de l’infirmière du Royal Ottawa",
-   "link": "https://ici.radio-canada.ca/article/info/2310478/accusation-meurtre-hopital-royal-ottawa-infirmiere",
-   "desc": "L&#x27;accusé avait un rendez-vous dans cet établissement.",
-   "ts": 1798672952000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/royal-hopital-ottawa-police.jpeg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’ancien animateur de La semaine verte Yvon Leblanc est décédé",
-   "link": "https://ici.radio-canada.ca/article/info/2310463/semaine-verte-yvon-leblanc-decede",
-   "desc": "Il a tenu les rênes de l’émission de Radio-Canada pendant 24&nbsp;ans, de 1978 à 2002.",
-   "ts": 1798672474000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/la-semaine-verte-entrevue-yvon-leblanc.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Au lendemain d’une tempête, la grande majorité des adresses rebranchées au Québec",
-   "link": "https://ici.radio-canada.ca/article/info/2310451/pannes-hydro-retablissement-courant-tempete",
-   "desc": "Au plus fort des pannes, mardi, plus de 120&nbsp;000&nbsp;adresses avaient été plongées dans le&nbsp;noir.",
-   "ts": 1798672384000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre-20939.jpg"
-  },
-  {
    "cat": "Québec",
    "title": "Infoman : « Ne manquez pas les 10 premières minutes »",
    "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566875/mc-gilles-nous-parle-apero-public-et-revue-fin-annee-infoman",
@@ -265,60 +225,100 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/rentree-tele-2025-france-beaudoin.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Protection des ados : après Meta, Snapchat conclut un accord avec des États américains",
-   "link": "https://ici.radio-canada.ca/article/info/2310513/protection-ados-snapchat-accord-etats-americains",
-   "desc": "Ce réseau social a accepté de payer environ 350&nbsp;millions&nbsp;$&nbsp;US.",
-   "ts": 1798666862000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/snapchat-50913.jpg"
+   "cat": "Québec",
+   "title": "Librairie Garneau : la plus vieille librairie au pays fondée en 1844",
+   "link": "https://ici.radio-canada.ca/videos/1-10845442/librairie-garneau-plus-vieille-librairie-au-pays-fondee-en-1844",
+   "desc": "Le 3 janvier 1997, la Librairie Garneau, considérée comme la plus vieille librairie au pays, fermait ses portes après plus de 150 ans d'histoire. Fondée en 1844 par les frères Joseph et Octave Crémazie, elle était bien p",
+   "ts": 1798648544000,
+   "img": "https://rcavstaticstreaming.akamaized.net/img/bbd9f20f-5272-495c-8ef0-f2457bfb0c85/HR/2026-12-30_10_38_54_ARCHIVESWEB_0000_01.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Kucherov suspendu par le Lightning et sur le marché des échanges",
-   "link": "https://ici.radio-canada.ca/article/sports/2310521/nikita-kucherov-suspension-lightning-tampa-bay",
-   "desc": "Le DG du Lightning de Tampa Bay, Julien BriseBois, a indiqué qu&#x27;un échange était maintenant inévitable.",
-   "ts": 1798666174000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/nikita-kucherov-demande-echange-lnh.jpg"
+   "cat": "Québec",
+   "title": "Cocaïne prescrite en Suisse : une option pour le Canada?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566511/entrevue",
+   "desc": "En Suisse, un projet pilote a été lancé pour explorer l’idée de prescrire de la cocaïne médicale aux consommateurs de crack. Pour explorer l’efficacité de cette potentielle mesure et son applicabilité au Canada, la Dre J",
+   "ts": 1798636087000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pipe-crack-cocaine-cristaux-fentanyl.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
-   "link": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web",
-   "desc": "La société d&#x27;État évoque un «&nbsp;incident de cybersécurité&nbsp;» qui a commencé le 27&nbsp;décembre.",
-   "ts": 1798665323000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sqdc-cannabis-rimouski.jpg"
+   "cat": "Québec",
+   "title": "Est-ce que l’ONU a réellement un impact dans les conflits?",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566502/est-ce-que-onu-joue-encore-un-role-important-en-2026",
+   "desc": "Alors que de nombreux conflits armés font toujours rage sur la planète en cette fin d’année 2026, le poids et le rôle de l’Organisation des Nations unies (ONU) est remis en question par plusieurs de ses pays membres. Pou",
+   "ts": 1798632471000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Les clients ultrariches de Gucci sont des « vaches à lait », lance un dirigeant",
-   "link": "https://ici.radio-canada.ca/article/info/2310469/kering-gucci-vaches-lait",
-   "desc": "Le PDG du groupe de luxe Kering a présenté ses excuses après avoir traité ses clients de «&nbsp;fous&nbsp;».",
-   "ts": 1798661321000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gucci.png"
+   "cat": "Québec",
+   "title": "L’année 2026 en photos à Québec",
+   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
+   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Bagarre de 200 jeunes dans un centre d’achats : « Où sont les parents? » lance Doug Ford",
-   "link": "https://ici.radio-canada.ca/article/info/2310456/ontario-vol-domicile-doug-ford-ottawa",
-   "desc": "L&#x27;Ontario presse Ottawa de réformer le Code criminel face aux violations de domicile et à la légitime défense.",
-   "ts": 1798660563000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doug-ford-ontario-7964.jpg"
+   "cat": "Québec",
+   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
+   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
+   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Vingt ans après l’exécution de Saddam Hussein, que reste-t-il de son legs en Irak?",
-   "link": "https://ici.radio-canada.ca/article/info/2310420/hussein-irak-guerre-bush-anniversaire",
-   "desc": "Le 30&nbsp;décembre&nbsp;2006, le président irakien était mis à mort à Bagdad.",
-   "ts": 1798660260000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/saddam-hussein.jpg"
+   "cat": "Québec",
+   "title": "Les six entrevues coups de cœur de Bruno Savard",
+   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
+   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
   },
   {
-   "cat": "Grands titres",
-   "title": "Possible féminicide en Estrie : le suspect avait des antécédents de violence conjugale",
-   "link": "https://ici.radio-canada.ca/article/info/2310459/meurtre-waterloo-feminicide-identite",
-   "desc": "Le drame est survenu lundi à Saint-Joachim-de-Shefford, en&nbsp;Estrie.",
-   "ts": 1798657981000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicide-estrie-raphael-desrochers-maxime-tremblay.png"
+   "cat": "Québec",
+   "title": "Une première tempête bien visible sur les routes de la région de Québec",
+   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
+   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
+   "ts": 1798589440000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
+   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
+   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
+   "ts": 1798589350000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quatre vins effervescents pour le Nouvel An",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
+   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
+   "ts": 1798585712000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Restauration : 4 femmes veulent changer le milieu",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566165/femmes-en-restauration-reclament-leur-place-a-table",
+   "desc": "Dans un nouveau texte paru dans Le Devoir , on peut lire le témoignage de la restauratrice Noémie Ducharme qui, avec Caroline Beaulieu, cheffe sommelière du restaurant Légende, a fondé la Tablée au féminin, un collectif ",
+   "ts": 1798582281000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/noemie-ducharme-ceml.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
+   "link": "https://ici.radio-canada.ca/article/info/2310298/chaudiere-appalaches-boites-lunch-itinerance",
+   "desc": "Une vingtaine de collègues de Santé Québec Chaudière-Appalaches ont préparé le tout bénévolement.",
+   "ts": 1798581907000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Un mort et un blessé grave après une sortie de route à Saint-Apollinaire",
+   "link": "https://ici.radio-canada.ca/article/info/2310080/accident-route-saint-apollinaire",
+   "desc": "L&#x27;accident est survenu vers 4&nbsp;h&nbsp;30.",
+   "ts": 1798563718000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-bois-de-lail-sortie-de-route-saint-apollinaire-68111.jpeg"
   }
  ]
 }
