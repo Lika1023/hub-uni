@@ -2,19 +2,75 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Le monde accueille 2027 dans une ambiance de fête et d’espoir",
-   "link": "https://ici.radio-canada.ca/article/info/2310769/monde-accueille-nouvelle-annee-2027",
-   "desc": "Les foules ont accueilli l’année 2027 avec une ambiance de fête et l’espoir d’une année plus paisible.",
-   "ts": 1798784122000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/new-york-nouvel-an-26522.jpg"
+   "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », affirme le président suisse",
+   "link": "https://ici.radio-canada.ca/article/info/2310779/incendie-crans-montana-suisse-memorial",
+   "desc": "Un vibrant hommage a été rendu aux victimes de l&#x27;incendie meurtrier du bar Le Constellation de Crans-Montana.",
+   "ts": 1798815965000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ignazio-cassis-president-suisse-incendie-crans-montana-memorial.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Cuba : le président et Raul Castro appellent à l’unité dans leur message du Nouvel An",
+   "link": "https://ici.radio-canada.ca/article/info/2310784/cuba-president-nouvel-an",
+   "desc": "«&nbsp;La patrie ou la mort! Nous vaincrons toujours&nbsp;», a déclaré le président cubain sur les réseaux sociaux.",
+   "ts": 1798814340000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-cubain-miguel-diaz-canel.jpg"
   },
   {
    "cat": "Grands titres",
    "title": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
    "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
-   "desc": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
-   "ts": 1798778953000,
+   "desc": "Donald Trump avait menacé de doubler les droits de douane visant les secteurs de l&#x27;automobile et de l’acier.",
+   "ts": 1798808427000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-tariffs.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "De Céline à Soraya, un Bye bye 2026 au rythme effréné",
+   "link": "https://ici.radio-canada.ca/article/info/2310773/bye-bye-2026-meilleurs-moments-tele",
+   "desc": "Le Bye bye 2026 a enchaîné les sketchs à un rythme soutenu, abordant un nombre suprenant de sujets.",
+   "ts": 1798799730000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/bye-bye-2026-marc-labreche.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Trois Québécois sur quatre ont une mine d’or oubliée dans leurs tiroirs",
+   "link": "https://ici.radio-canada.ca/article/info/2310636/objets-electroniques-recyclage-consommation",
+   "desc": "Plus de 75&nbsp;% des internautes québécois conservent au moins un appareil électronique inutilisé à domicile.",
+   "ts": 1798794000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gj1a9-uneprem-dechets-electroniques.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Fragilisée, l’ONU tourne la page Guterres",
+   "link": "https://ici.radio-canada.ca/article/info/2310693/antonio-guterres-onu-depart-bilan",
+   "desc": "L&#x27;ancien secrétaire général des Nations unies, Antonio Guterres, laisse derrière lui un bilan mitigé.",
+   "ts": 1798794000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-guterres-secretaire-general-onu-portrait-diplomatie.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un million de dollars récoltés pour un organisme caritatif à coups de timbres à 5 cents",
+   "link": "https://ici.radio-canada.ca/article/info/2310475/timbres-campagne-financement-developpement-et-paix",
+   "desc": "Un projet lancé par deux philatélistes a permis d&#x27;amasser 1&nbsp;million&nbsp;$ pour l&#x27;organisme Développement et&nbsp;Paix",
+   "ts": 1798794000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/timbres-philatelie-developpement-paix-41042.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Nos suggestions pour profiter de janvier gratuitement",
+   "link": "https://ici.radio-canada.ca/article/info/2310497/activites-gratuites-quebec-janvier-2027",
+   "desc": "Musique, arts et danse&nbsp;: découvrez nos idées de sorties gratuites pour janvier dans la région de Québec!",
+   "ts": 1798794000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/luan-larobina.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le monde accueille 2027 dans une ambiance de fête et d’espoir",
+   "link": "https://ici.radio-canada.ca/article/info/2310769/monde-accueille-nouvelle-annee-2027",
+   "desc": "Les foules ont accueilli l’année 2027 avec une ambiance de fête et l’espoir d’une année plus paisible.",
+   "ts": 1798784122000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/new-york-nouvel-an-26522.jpg"
   },
   {
    "cat": "Grands titres",
@@ -26,7 +82,7 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Trump exhume une loi anticommuniste de la Guerre froide après sa frappe à Cuba",
+   "title": "Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba",
    "link": "https://ici.radio-canada.ca/article/info/2310736/trump-exhume-loi-anticommuniste-guerre-froide-frappe-cuba",
    "desc": "Le président américain a demandé à son secrétaire à la Justice d&#x27;appliquer cette&nbsp;loi.",
    "ts": 1798771633000,
@@ -263,62 +319,6 @@
    "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
    "ts": 1798621200000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les six entrevues coups de cœur de Bruno Savard",
-   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
-   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une première tempête bien visible sur les routes de la région de Québec",
-   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
-   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
-   "ts": 1798589440000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
-   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
-   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
-   "ts": 1798589350000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Quatre vins effervescents pour le Nouvel An",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
-   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
-   "ts": 1798585712000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Restauration : 4 femmes veulent changer le milieu",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566165/femmes-en-restauration-reclament-leur-place-a-table",
-   "desc": "Dans un nouveau texte paru dans Le Devoir , on peut lire le témoignage de la restauratrice Noémie Ducharme qui, avec Caroline Beaulieu, cheffe sommelière du restaurant Légende, a fondé la Tablée au féminin, un collectif ",
-   "ts": 1798582281000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/noemie-ducharme-ceml.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
-   "link": "https://ici.radio-canada.ca/article/info/2310298/chaudiere-appalaches-boites-lunch-itinerance",
-   "desc": "Une vingtaine de collègues de Santé Québec Chaudière-Appalaches ont préparé le tout bénévolement.",
-   "ts": 1798581907000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Un mort et un blessé grave après une sortie de route à Saint-Apollinaire",
-   "link": "https://ici.radio-canada.ca/article/info/2310080/accident-route-saint-apollinaire",
-   "desc": "L&#x27;accident est survenu vers 4&nbsp;h&nbsp;30.",
-   "ts": 1798563718000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-bois-de-lail-sortie-de-route-saint-apollinaire-68111.jpeg"
   }
  ]
 }
