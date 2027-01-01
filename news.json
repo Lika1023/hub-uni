@@ -2,6 +2,70 @@
  "items": [
   {
    "cat": "Grands titres",
+   "title": "Les États-Unis et Israël lancent des frappes sur l’Iran",
+   "link": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
+   "desc": "Des explosions ont été entendues tôt samedi matin à Téhéran et dans plusieurs autres villes du pays.",
+   "ts": 1798847029000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-mojtaba-khameinei.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Un zèbre en cavale retrouvé sain et sauf près de Hamilton, en Ontario",
+   "link": "https://ici.radio-canada.ca/article/info/2310822/zebre-cavale-dans-egion-hamilton",
+   "desc": "L&#x27;animal a été retrouvé et ramené sain et sauf au centre d’accueil.",
+   "ts": 1798844827000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/zebre-nature.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Haïti : 47 000 personnes déplacées depuis le début des affrontements avec les gangs",
+   "link": "https://ici.radio-canada.ca/article/info/2310831/haiti-47000-personnes-deplacees-gangs",
+   "desc": "2500&nbsp;soldats salvadoriens participent aux offensives contre les groupes criminels.",
+   "ts": 1798841702000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/haiti-deplaces-carrefour.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les grands disparus canadiens de 2026",
+   "link": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
+   "desc": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
+   "ts": 1798838590000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Ottawa sent « l’urgence » de parvenir à une entente commerciale avec les États-Unis",
+   "link": "https://ici.radio-canada.ca/article/info/2310810/tarifs-douaniers-canada-etats-unis-negocations-accord",
+   "desc": "Donald Trump prévoit hausser les tarifs sur les véhicules et les pièces automobiles du Canada de 25&nbsp;% à 35&nbsp;%.",
+   "ts": 1798829317000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dominic-leblanc-36073.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Cuba reconnaît la fabrication de drones « défensifs » dans les installations bombardées",
+   "link": "https://ici.radio-canada.ca/article/info/2310784/cuba-president-nouvel-an",
+   "desc": "Donald Trump avait affirmé que Cuba fabriquait des drones pour justifier les&nbsp;frappes américaines.",
+   "ts": 1798827748000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-cubain-miguel-diaz-canel.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "La tempête Éric s’abat sur la France et perturbe les déplacements",
+   "link": "https://ici.radio-canada.ca/article/info/2310804/tempete-france-eric-innondation",
+   "desc": "Quelque 400&nbsp;000 foyers étaient privés d&#x27;électricité vendredi et les déplacements, fortement perturbés.",
+   "ts": 1798823835000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-france-eric.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Pas de répit pour les Gazaouis depuis l’entrée en poste de Gadi Eisenkot",
+   "link": "https://ici.radio-canada.ca/article/info/2310786/frappes-israel-gaza-palestine-18-morts",
+   "desc": "Des frappes menées par l&#x27;armée israélienne ont fait au moins 18&nbsp;morts à Gaza au Nouvel&nbsp;An, dont 2&nbsp;enfants.",
+   "ts": 1798823751000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gaza-palestine-armee-israelienne-decombres-38715.jpg"
+  },
+  {
+   "cat": "Grands titres",
    "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », affirme le président suisse",
    "link": "https://ici.radio-canada.ca/article/info/2310779/incendie-crans-montana-suisse-memorial",
    "desc": "Un vibrant hommage a été rendu aux victimes de l&#x27;incendie meurtrier du bar Le Constellation de Crans-Montana.",
@@ -10,27 +74,19 @@
   },
   {
    "cat": "Grands titres",
-   "title": "Cuba : le président et Raul Castro appellent à l’unité dans leur message du Nouvel An",
-   "link": "https://ici.radio-canada.ca/article/info/2310784/cuba-president-nouvel-an",
-   "desc": "«&nbsp;La patrie ou la mort! Nous vaincrons toujours&nbsp;», a déclaré le président cubain sur les réseaux sociaux.",
-   "ts": 1798814340000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-president-cubain-miguel-diaz-canel.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
-   "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
-   "desc": "Donald Trump avait menacé de doubler les droits de douane visant les secteurs de l&#x27;automobile et de l’acier.",
-   "ts": 1798808427000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-tariffs.jpg"
-  },
-  {
-   "cat": "Grands titres",
    "title": "De Céline à Soraya, un Bye bye 2026 au rythme effréné",
    "link": "https://ici.radio-canada.ca/article/info/2310773/bye-bye-2026-meilleurs-moments-tele",
-   "desc": "Le Bye bye 2026 a enchaîné les sketchs à un rythme soutenu, abordant un nombre suprenant de sujets.",
+   "desc": "Le Bye bye 2026 a enchaîné les sketchs à un rythme soutenu, abordant un nombre surprenant de sujets.",
    "ts": 1798799730000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/bye-bye-2026-marc-labreche.png"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Fragilisée, l’ONU tourne la page Guterres",
+   "link": "https://ici.radio-canada.ca/article/info/2310693/antonio-guterres-onu-depart-bilan",
+   "desc": "L&#x27;ex-secrétaire général des Nations unies Antonio Guterres laisse derrière lui un&nbsp;bilan mitigé.",
+   "ts": 1798794000000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-guterres-secretaire-general-onu-portrait-diplomatie.jpg"
   },
   {
    "cat": "Grands titres",
@@ -39,14 +95,6 @@
    "desc": "Plus de 75&nbsp;% des internautes québécois conservent au moins un appareil électronique inutilisé à domicile.",
    "ts": 1798794000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gj1a9-uneprem-dechets-electroniques.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Fragilisée, l’ONU tourne la page Guterres",
-   "link": "https://ici.radio-canada.ca/article/info/2310693/antonio-guterres-onu-depart-bilan",
-   "desc": "L&#x27;ancien secrétaire général des Nations unies, Antonio Guterres, laisse derrière lui un bilan mitigé.",
-   "ts": 1798794000000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-guterres-secretaire-general-onu-portrait-diplomatie.jpg"
   },
   {
    "cat": "Grands titres",
@@ -60,7 +108,7 @@
    "cat": "Québec",
    "title": "Nos suggestions pour profiter de janvier gratuitement",
    "link": "https://ici.radio-canada.ca/article/info/2310497/activites-gratuites-quebec-janvier-2027",
-   "desc": "Musique, arts et danse&nbsp;: découvrez nos idées de sorties gratuites pour janvier dans la région de Québec!",
+   "desc": "Musique, arts et danse&nbsp;: découvrez nos idées de sorties gratuites pour janvier dans la région de&nbsp;Québec!",
    "ts": 1798794000000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/luan-larobina.jpg"
   },
@@ -68,41 +116,9 @@
    "cat": "Grands titres",
    "title": "Le monde accueille 2027 dans une ambiance de fête et d’espoir",
    "link": "https://ici.radio-canada.ca/article/info/2310769/monde-accueille-nouvelle-annee-2027",
-   "desc": "Les foules ont accueilli l’année 2027 avec une ambiance de fête et l’espoir d’une année plus paisible.",
+   "desc": "Les foules ont accueilli l’année&nbsp;2027 dans une ambiance de fête et l’espoir d’une année plus paisible.",
    "ts": 1798784122000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/new-york-nouvel-an-26522.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »",
-   "link": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent",
-   "desc": "Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée.",
-   "ts": 1798773234000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-donald-melania-iran-nouvel-an.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba",
-   "link": "https://ici.radio-canada.ca/article/info/2310736/trump-exhume-loi-anticommuniste-guerre-froide-frappe-cuba",
-   "desc": "Le président américain a demandé à son secrétaire à la Justice d&#x27;appliquer cette&nbsp;loi.",
-   "ts": 1798771633000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-20592.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les grands disparus canadiens de 2026",
-   "link": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
-   "desc": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
-   "ts": 1798770847000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
-   "link": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
-   "desc": "La trêve était entrée en vigueur mercredi pour l&#x27;arrivée de la nouvelle année.",
-   "ts": 1798763741000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg"
   },
   {
    "cat": "Québec",
@@ -111,14 +127,6 @@
    "desc": "L’accident qui a coûté la vie à deux personnes sur l’autoroute Laurentienne à Québec samedi dernier continue de faire réagir. Un témoin de l’événement, Steeve Morin, a raconté comment il a vécu cet événement tragique sur",
    "ts": 1798758457000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/steeve-morin-accident-ceml.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les prix du pétrole ont bondi de plus de 40 % en 2026",
-   "link": "https://ici.radio-canada.ca/article/info/2310718/prix-petrole-plus-40-pour-cent-2026",
-   "desc": "La mise à contribution des stocks stratégiques de pétrole, entre autres, a permis au marché mondial de tenir.",
-   "ts": 1798757954000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/augmentation-prix-petrole-guerre-etats-unis-iran-detroit-ormuz--72957.jpg"
   },
   {
    "cat": "Québec",
@@ -137,28 +145,12 @@
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-de-soins.png"
   },
   {
-   "cat": "Grands titres",
-   "title": "Cyberattaques en santé : quand les données volées se retournent contre les patients",
-   "link": "https://ici.radio-canada.ca/article/info/2310685/donnees-medicales-piratees-arnaques-patients",
-   "desc": "Vos données de santé dérobées pourraient permettre à des escrocs de se faire passer pour votre médecin.",
-   "ts": 1798749896000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donnees-sante-informatique-vol-cybersecurite.jpg"
-  },
-  {
-   "cat": "Grands titres",
+   "cat": "Québec",
    "title": "Un skieur de 17 ans perd la vie au mont Adstock",
    "link": "https://ici.radio-canada.ca/article/info/2310678/mont-adstock-accident-ski-fermeture",
    "desc": "Pour permettre aux policiers d’enquêter, une partie des installations de la station de ski a été fermée.",
    "ts": 1798748192000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mont-adstock-ski.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
-   "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
-   "desc": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
-   "ts": 1798733966000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg"
   },
   {
    "cat": "Québec",
@@ -183,30 +175,6 @@
    "desc": "Émissions de fin d’année, célébrations familiales et décompte jusqu’à minuit, les traditions du nouvel An semblent être très ancrées, mais selon Laurent Turcot, historien et professeur à l’Université du Québec à Trois-Ri",
    "ts": 1798722482000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-celebrations-2027.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Au moins 28 personnes auraient péri dans une avalanche au Cachemire indien",
-   "link": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
-   "desc": "Certaines régions ont été ensevelies sous près de 4&nbsp;mètres de neige.",
-   "ts": 1798720843000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cachemire-indien-tempete-avalanche-catastrophe.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "L’Iran se dit « prêt » à toute éventuelle reprise de la guerre par les États-Unis",
-   "link": "https://ici.radio-canada.ca/article/info/2310557/trump-nouvelle-attaque-iran",
-   "desc": "Donald Trump envisage de lancer de nouveaux bombardements contre l&#x27;Iran, selon le New York Times et Axios.",
-   "ts": 1798720828000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-missiles-teheran.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
-   "link": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
-   "desc": "Impôts, retraite, coût de l’épicerie et frais de garde&nbsp;: découvrez comment 2027 influera sur vos finances.",
-   "ts": 1798707600000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/changement-portefeuille-2027-finances-personnelles.jpg"
   },
   {
    "cat": "Québec",
@@ -319,6 +287,38 @@
    "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
    "ts": 1798621200000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Les six entrevues coups de cœur de Bruno Savard",
+   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
+   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
+   "ts": 1798621200000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Une première tempête bien visible sur les routes de la région de Québec",
+   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
+   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
+   "ts": 1798589440000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
+  },
+  {
+   "cat": "Québec",
+   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
+   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
+   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
+   "ts": 1798589350000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Quatre vins effervescents pour le Nouvel An",
+   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
+   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
+   "ts": 1798585712000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
   }
  ]
 }
