@@ -2,19 +2,67 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Frappes américano-israéliennes en Iran : le guide suprême ciblé",
+   "title": "Guerre en Iran : « Nous ripostons pour gagner », déclare Trump",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
-   "desc": "Donald Trump a déclaré au New York Times qu’une des attaques visait le guide suprême iranien Mojtaba Khamanei.",
-   "ts": 1798869593000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-guide-supreme.jpg"
+   "desc": "Les États-Unis et Israël ont lancé vendredi une nouvelle attaque contre l&#x27;Iran.",
+   "ts": 1798903020000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-guerre-iran-82306.jpg"
   },
   {
    "cat": "Grands titres",
-   "title": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
+   "title": "Reprise des frappes israélo-américaines sur l’Iran : la guerre embrase le Moyen-Orient",
    "link": "https://ici.radio-canada.ca/article/info/2310840/iran-frappes-israel-etats-unis-explosions",
    "desc": "Ces frappes interviennent à la veille de la prise de contrôle du Congrès américain par les démocrates.",
-   "ts": 1798869543000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-missile.jpg"
+   "ts": 1798896546000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/decombres-guerre-iran-etats-unis.jpg"
+  },
+  {
+   "cat": "Québec",
+   "title": "Voici ce qui vous coûtera plus cher en 2027",
+   "link": "https://ici.radio-canada.ca/en-bref/1-10846536/voici-ce-qui-vous-coutera-plus-cher-en-2027",
+   "desc": "Taxes, immatriculation, épicerie : voyez tout ce qui vous coûtera plus cher en 2027 et, accessoirement, ce qui ne devrait pas bouger dans votre portefeuille.",
+   "ts": 1798887745000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-sophie-roy-finances-perso-perspectives-2027.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Le monde en 2027 : 5 événements internationaux à surveiller",
+   "link": "https://ici.radio-canada.ca/article/info/2310726/2027-international--trump-lepen-france-russie-ukraine-maduro",
+   "desc": "Trump face au Congrès, Ukraine, présidentielle en France, procès de Maduro et El Niño rythmeront l’année.",
+   "ts": 1798880400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/washington-gouvernement-capitol-congres-americain.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Royaume-Uni : les personnes nées après 2008 ne pourront plus acheter de cigarettes",
+   "link": "https://ici.radio-canada.ca/article/info/2310833/cigarettes-jeunes-royaume-uni-tabac-interdiction",
+   "desc": "Tout jeune britannique né après le 1er&nbsp;janvier 2009 ne pourra jamais acheter de cigarette légalement.",
+   "ts": 1798880400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/cigarette-tabac-action-collective-fumer-pdj.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Munitions dans le fleuve : le calme plat à Ottawa",
+   "link": "https://ici.radio-canada.ca/article/info/2304851/munitions-fleuve-federal-parc-marin-bombes-guerre",
+   "desc": "Pourtant, le temps presse pour se mettre en action, selon une scientifique.",
+   "ts": 1798880400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bergeronnes-quai-mer-parc-marin.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Dix films hollywoodiens attendus en 2027",
+   "link": "https://ici.radio-canada.ca/article/info/2310835/cinema-films-hollywood-2027",
+   "desc": "Entre suites attendues et adaptations de jeux vidéo, voici 10&nbsp;films à surveiller en&nbsp;2027.",
+   "ts": 1798880400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ian-mc-kellen-gandalf-seigneur-anneaux-traque-gollum.jpeg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Ce qui change en Alberta en ce début d’année 2027",
+   "link": "https://ici.radio-canada.ca/article/info/2308948/changement-alberta-2027",
+   "desc": "Des changements législatifs et réglementaires sont entrés en vigueur ou le seront très prochainement.",
+   "ts": 1798880400000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/assemblee-legislative-leg-alberta-politique-drapeau-54851.png"
   },
   {
    "cat": "Grands titres",
@@ -271,54 +319,6 @@
    "desc": "Le 3 janvier 1997, la Librairie Garneau, considérée comme la plus vieille librairie au pays, fermait ses portes après plus de 150 ans d'histoire. Fondée en 1844 par les frères Joseph et Octave Crémazie, elle était bien p",
    "ts": 1798648544000,
    "img": "https://rcavstaticstreaming.akamaized.net/img/bbd9f20f-5272-495c-8ef0-f2457bfb0c85/HR/2026-12-30_10_38_54_ARCHIVESWEB_0000_01.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Cocaïne prescrite en Suisse : une option pour le Canada?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566511/entrevue",
-   "desc": "En Suisse, un projet pilote a été lancé pour explorer l’idée de prescrire de la cocaïne médicale aux consommateurs de crack. Pour explorer l’efficacité de cette potentielle mesure et son applicabilité au Canada, la Dre J",
-   "ts": 1798636087000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pipe-crack-cocaine-cristaux-fentanyl.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Est-ce que l’ONU a réellement un impact dans les conflits?",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2566502/est-ce-que-onu-joue-encore-un-role-important-en-2026",
-   "desc": "Alors que de nombreux conflits armés font toujours rage sur la planète en cette fin d’année 2026, le poids et le rôle de l’Organisation des Nations unies (ONU) est remis en question par plusieurs de ses pays membres. Pou",
-   "ts": 1798632471000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/international-relations-79490.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "L’année 2026 en photos à Québec",
-   "link": "https://ici.radio-canada.ca/article/info/recit/17973/photos-annee-2026-quebec-capitale-nationale",
-   "desc": "Plusieurs clichés ont retenu l’attention de nos journalistes, caméramans et photographes en&nbsp;2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annee-2026-en-photos-quebec-chateau-frontenac.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "De l’équipement de camping pour faire face à l’itinérance rurale",
-   "link": "https://ici.radio-canada.ca/article/info/2309325/itinerance-lotbiniere-trousses-urgence-secours",
-   "desc": "L’organisme l’Oasis de Lotbinière dispose d’une vingtaine de trousses de secours pour les situations extrêmes.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trousse-survie-urgence-itinerance-lotbiniere.jpg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Les six entrevues coups de cœur de Bruno Savard",
-   "link": "https://ici.radio-canada.ca/article/info/2308883/entrevues-bruno-savard-quebec-preferees",
-   "desc": "L&#x27;animateur du Téléjournal Québec dresse la liste de ses six entretiens préférés de l&#x27;année 2026.",
-   "ts": 1798621200000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bruno-savard-99529.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Une première tempête bien visible sur les routes de la région de Québec",
-   "link": "https://ici.radio-canada.ca/videos/1-10845207/une-premiere-tempete-bien-visible-sur-routes-region-quebec",
-   "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
-   "ts": 1798589440000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
   }
  ]
 }
