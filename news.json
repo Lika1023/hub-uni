@@ -2,11 +2,35 @@
  "items": [
   {
    "cat": "Grands titres",
-   "title": "Les États-Unis et Israël lancent des frappes sur l’Iran",
+   "title": "Frappes américano-israéliennes en Iran : le guide suprême ciblé",
    "link": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
-   "desc": "Des explosions ont été entendues tôt samedi matin à Téhéran et dans plusieurs autres villes du pays.",
-   "ts": 1798847029000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-mojtaba-khameinei.jpg"
+   "desc": "Donald Trump a déclaré au New York Times qu’une des attaques visait le guide suprême iranien Mojtaba Khamanei.",
+   "ts": 1798869593000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-guide-supreme.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
+   "link": "https://ici.radio-canada.ca/article/info/2310840/iran-frappes-israel-etats-unis-explosions",
+   "desc": "Ces frappes interviennent à la veille de la prise de contrôle du Congrès américain par les démocrates.",
+   "ts": 1798869543000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-missile.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Pékin dévoile un projet de réglementation pour encadrer les « risques extrêmes » de l’IA",
+   "link": "https://ici.radio-canada.ca/article/info/2310952/chine-projet-reglementation-ia",
+   "desc": "Le Comité permanent de l&#x27;Assemblée populaire nationale a examiné le texte cette semaine.",
+   "ts": 1798867588000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chine-assemblee.jpg"
+  },
+  {
+   "cat": "Grands titres",
+   "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+   "link": "https://ici.radio-canada.ca/article/info/2310838/pluies-inondations-glissements-terrain-californie",
+   "desc": "Le sud de la Californie a débuté&nbsp;2027 avec jusqu&#x27;à 5&nbsp;centimètres de pluie par heure dans certains endroits.",
+   "ts": 1798865062000,
+   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/californie-inondations-el-nino.jpg"
   },
   {
    "cat": "Grands titres",
@@ -23,14 +47,6 @@
    "desc": "2500&nbsp;soldats salvadoriens participent aux offensives contre les groupes criminels.",
    "ts": 1798841702000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/haiti-deplaces-carrefour.jpg"
-  },
-  {
-   "cat": "Grands titres",
-   "title": "Les grands disparus canadiens de 2026",
-   "link": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
-   "desc": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
-   "ts": 1798838590000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png"
   },
   {
    "cat": "Grands titres",
@@ -303,22 +319,6 @@
    "desc": "Un mélange de neige, de verglas et de forts vents a compliqué les déplacements sur le réseau routier. Plusieurs milliers d'abonnés d'Hydro-Québec ont connu des pannes de courant. Voici le bilan de la journée.",
    "ts": 1798589440000,
    "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-trafic-voiture.png"
-  },
-  {
-   "cat": "Québec",
-   "title": "Plus de 150 boîtes à lunch pour combler un « creux » entre Noël et le jour de l’An",
-   "link": "https://ici.radio-canada.ca/videos/1-10845205/plus-150-boites-a-lunch-pour-combler-un-creux-entre-noel-et-jour-an",
-   "desc": "À l’aube du Nouvel An, sous l’impulsion d’une employée de Santé Québec Chaudière-Appalaches, ce sont 155 boîtes à lunch qui ont été préparées mardi pour des personnes en situation d’itinérance de la région. Louis-Philipp",
-   "ts": 1798589350000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chaudiere-appalaches-boites-lunch-itinerance-86997.jpeg"
-  },
-  {
-   "cat": "Québec",
-   "title": "Quatre vins effervescents pour le Nouvel An",
-   "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2566170/entrevue",
-   "desc": "Sans alcool, locales ou classiques, voici quatre vins mousseux pour trinquer à la nouvelle année.",
-   "ts": 1798585712000,
-   "img": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/karyne-duplessis-piche-ceml-54367.jpg"
   }
  ]
 }
